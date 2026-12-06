@@ -78,7 +78,7 @@ This book did not invent the method. The vendor-side FDE is the market's explici
 What did the AI era change, and why is the reorganization happening now? On the demand side, Chapter 1 covered it. Demo inflation packed the last mile with project corpses, and organizations need someone who stakes a professional identity on the production outcome. On the supply side, model capability is in surplus and landing capability is scarce, so all the valuable judgment moved to the field. The cost of a prototype collapsed too (Chapter 0), and one person with AI's help can cover the whole way from discovery (the stage after you take it on, finding out how things actually are and locking the scope, Part II of this book) to writing the code and shipping it. "Accountable from advice all the way to the production outcome" was four departments' work ten years ago. Today, for the first time, it is a workable one-person role. Palantir made the term FDE popular. What it named was this reorganization, not an invention. Inside a company you do not need the title. You need the reorganization.
 
 !!! note "One Question First, Does This Scene Need This Kind of Investment?"
-    Being pressed into an old slot is one kind of mismatch. There is another that happens earlier, where the scene itself does not need this kind of investment. Several practitioners who have built FDE teams at AI companies converged on one judgment in 2026 (paraphrased). FDE-style investment belongs to one quadrant only, a complex system needing deep customization, handed to a user organization without the capability to absorb it on its own.
+    Being pressed into an old slot is one kind of mismatch. There is another that happens earlier, where the scene itself does not need this kind of investment. There is one test. FDE-style investment belongs to one quadrant only, a complex system needing deep customization, handed to a user organization without the capability to absorb it on its own.
 
     A simple, configurable product needs only standard tooling. A user organization made of engineers needs only good documentation plus technical support. Force this method onto either scene and the cost structure will not hold.
 
@@ -101,9 +101,9 @@ One line of conclusion.
 > **This method = consulting's problem discipline + the SA's trade-off thinking + pre-sales' discovery skill + implementation's landing discipline + the engineer's production responsibility. It adds exactly one skill of its own, AI uncertainty management, meaning eval, human oversight, and drift (data and rules quietly shifting after launch, worked out in Chapters 11, 12, and 18).**
 
 !!! note "This Label Is Still Drifting"
-    Do not expect the title FDE to settle down. A practitioner mapped its four generations in 2026 (paraphrased). Within Palantir alone the word has meant four different kinds of people. In order, around 2008 it was the DevOps firefighting squad, around 2012 the data integration engineer, around 2016 the custom solution builder, and after 2020 the platform enabler.
+    Do not expect the title FDE to settle down. Within Palantir alone, what the word points at has changed. A former Palantir engineer recalled in a public talk in 2026 that around 2013 it was a way of discovering and building product, and later it became a go-to-market approach resting on the platform. In May 2026, OpenAI and Anthropic each announced a deployment services company that places engineers inside enterprises, so the market for this role is still moving (see [Sources](../appendices/sources.md)).
 
-    The skill stack turned over four times, and the four generations share exactly one thing, full accountability for the user's outcome. Another observation from the same mapping is that as code generation got cheap, the product engineer is increasingly user-facing too, and the two roles are converging (Chapter 26 returns to that trajectory).
+    The skill stack has turned over several times, and exactly one thing has not changed, full accountability for the user's outcome. As code generation got cheap, the product engineer is increasingly user-facing too, and the two roles are converging (Chapter 26 returns to that trajectory).
 
     So the answer to the question in the challenge box is this. Two years from now the label may hold different content or even carry a different name, and the matrix's five rows plus AI uncertainty management will not go out of date. What you are learning is the core, not the title. Your company having no such position does not stop you from doing all five rows. Section 3.9 of [Template 3](../appendices/template-03-capability.md) in the appendix says it more directly. Internal cross-department delivery is this capability set's home ground.
 
@@ -121,7 +121,7 @@ Role positioning gets demonstrated in every interaction. Announcing it in a meet
 
 **6:00 p.m., at the laptop (the engineer hat).** Three "days waiting" values in the queue prototype are computed wrong, and the root cause is the core system's status field lagging (one more line in the friction log, the list opened in Chapter 0 of the places where reality and paper do not match, the lead into Chapter 9). You have an AI agent draft the reconciliation script, change the judgment logic yourself, and wrap up in forty minutes.
 
-Four hats in one day. Two things are worth saying. First, this is a normal day in this role, and each hat solves a problem the other hats cannot (how four hats become a manageable daily routine, Chapter 3 unfolds it as the four identities). Second, in every interaction you were quietly correcting a name. Kevin's session corrected "here to take our requests." Linda's corrected "here to push a system." On Friday you freeze these alignments into one page, the role charter ([Template 2](../appendices/template-02-role-charter.md)), and put it at the front of next week's deployment charter negotiation (Chapter 4). Before you send it to Grant, walk Owen through it. He signs fourth on the charter, and he needs to know first what you are accountable for and whom you do not replace.
+Four hats in one day. Two things are worth saying. First, this is a normal day in this role, and each hat solves a problem the other hats cannot (how four hats become a manageable daily routine, Chapter 3 unfolds it as the four identities). Second, in every interaction you were quietly correcting a name. Kevin's session corrected "here to take our requests." Linda's corrected "here to push a system." On Friday you freeze these alignments into one page, the role charter ([Template 2](../appendices/template-02-role-charter.md)), and put it at the front of the week 3 deployment charter negotiation (Chapter 4). Before you send it to Grant, walk Owen through it. He signs fourth on the charter, and he needs to know first what you are accountable for and whom you do not replace.
 
 ## Failure Modes
 
@@ -150,6 +150,7 @@ and put the three boundary questions to me one at a time, filling in the draft a
 triangle and what each key person actually calls me are mine to say. Only record, do not guess names for me, mark anything
 missing as [TBD]. When the draft is done do exactly one thing, flag every sentence that takes more than one breath to read
 aloud so I can shorten it. This charter is meant to be read aloud to people. If any command errors, stop and show me the output.
+Everything I paste is de-identified. If you see what looks like a real name, ID number or phone number, stop and tell me.
 ```
 
 ---

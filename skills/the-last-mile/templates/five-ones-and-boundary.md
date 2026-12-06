@@ -38,6 +38,7 @@ Lock sentence: `<This user group>, making <this decision>, along <this data path
 - Moving up is a milestone decision, not routine tuning. "Let it just send this one automatically" is where the boundary starts to fall.
 - "Evidence needed to move up" takes two forms, a human acceptance record or a deterministic verification loop on that layer's output. Both are written as measurable facts, never as "once results stabilize."
 - Every move up reruns the three oversight questions. Does the overseer have time to look? The ability to judge? The authority to stop it?
+- A move up is written per action, not per layer. Four things for each action: the action's name (anything not listed may not be done), the tier (execute after confirmation / execute then notify / trail only), the daily cap, and how it is taken back. An action that cannot be taken back never leaves "execute after confirmation."
 - This map appears in at least three places, the scope decision log's attachment, the security review packet, and the memo to decision makers.
 
 **No slice self-check** (run after every narrowing; any ✗ means you cut too far)

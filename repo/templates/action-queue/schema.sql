@@ -29,3 +29,15 @@ CREATE TABLE decisions (
   decided_at    TEXT NOT NULL,        -- decision time (kept apart from suggestion time, two separate timestamps)
   CHECK(decision='accept' OR reason_code IS NOT NULL)  -- override requires reason_code, enforced at the database layer
 );
+
+-- Action table: used only when the act layer hands an action to the system (Chapter 17, Template 8.2). Append-only too.
+--   A take-back = append a new row with status='reverted', never edit the old row.
+CREATE TABLE actions (
+  action_id     TEXT PRIMARY KEY,
+  suggestion_id TEXT NOT NULL REFERENCES suggestions,
+  action_name   TEXT NOT NULL,   -- the name on the action list; an action outside the list should never appear here
+  action_args   TEXT NOT NULL,   -- call arguments, stored as is
+  authorized_by TEXT NOT NULL,   -- the authorization: the release rule number, or the real name of the person who confirmed
+  status        TEXT NOT NULL CHECK(status IN ('shadow','done','failed','reverted')),  -- shadow = recorded, not sent
+  acted_at      TEXT NOT NULL
+);

@@ -30,6 +30,7 @@ Standing agenda for the escalation decision meeting (30 minutes, rule). Fill the
 | 1 | Every concern-class item inside its threshold | <values> | |
 | 1 | Useless inside its threshold, trend not risen across three consecutive replays (rule) | <three values> | |
 | 1 | Version replayed = version entering the pilot (no "we tested the previous build") | <build id> | |
+| 1 | For a system that executes actions itself: a two-week shadow run (recorded, not sent), compared item by item with what people did, unsafe-class mismatches 0 | <mismatch count> | |
 | 2 Willingness to use it daily | Target group used it on its own ≥2 consecutive weeks (rule), no reminders, usage records as proof | <records> | |
 | 2 | At least one behavioral signal that taking it away would hurt (someone asks when it is missing) | <event, date> | |
 | 2 | Evidence from behavior records, not a satisfaction survey | <source> | |

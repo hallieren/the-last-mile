@@ -117,11 +117,22 @@ The case moves by week; the book is ordered by topic. Chapters 14 to 18 and 23 t
 
 ## The Book's Skeleton
 
-- Every chapter has the same structure: the field challenge → why this is hard → prior art → the AI-era method → the case moves forward → failure modes → next Monday's actions → the chapter kit.
+- Every chapter has the same structure: the field challenge → why this is hard → prior art and what AI changed → the framework → the case at Anchor & Helm → failure modes → next Monday's actions → the chapter kit.
 - The three ladders each measure one thing. The outcome ladder (Chapter 1) measures how high a system has climbed, the data fitness ladder (Chapter 9) measures how far a data source is from supporting action, and the action integration ladder (Chapter 17) measures how deep a deliverable is embedded in the workflow.
 - The skeleton is the table of four invisible mechanisms in Chapter 2. When a project is stuck, read it backwards. Nobody accountable for the goal, check row one. Cannot push back on an ask, row two. A pilot that will not stop, row three. Still catching alerts a year after launch, row four.
 - One rule runs through the whole book. Everything has a named owner and a fixed moment when its numbers are read. The four ledgers in Chapter 16, the decision trail review in Chapter 17, the metric tree in Chapter 18, the transfer ledger in Chapter 22, the asset register in Chapter 23, and the candidate register in Chapter 24 are all where it lands. The resource gates in Chapter 14, the three mandatory handoff mechanisms in Chapter 22, and the three recovery triggers in Chapter 24 are the same thing at three points in time, giving a project with no external deadline an action that fires automatically when the date comes due.
-- One scoring scale across the book: pass / concern / unsafe / useless, no numeric scores.
+- One scale for scoring a single output across the book: pass / concern / unsafe / useless, no numeric scores. Screening opportunities and intake use a separate 1 to 5 weakest-link score (Chapters 7 and 25), and the two are never mixed. The book has seven scales in all, each measuring one thing. When they blur, check the table below.
+
+| Scale | What it measures | Chapters |
+|---|---|---|
+| pass / concern / unsafe / useless | Whether a single output is good | 0, 11 |
+| 1 to 5, read by the weakest item | Whether an opportunity is worth doing and whether a project is taken (Chapters 7 and 25); the five axes of personal capability (Chapters 3 and 26) | 3, 7, 25, 26 |
+| The outcome ladder, L0 to L4 | Which level the project has reached | 1 |
+| F1 to F5 | The deliverer's own level | 3, 26 |
+| The data fitness ladder, seven rungs | Whether a piece of data is fit to support action | 9 |
+| The decision rights boundary, four layers | Which layer AI stops at | 8 |
+| The Action Integration Ladder, six levels | How deep the system sits in daily actions | 17 |
+
 - The 6 main-chain templates come with a counterexample (a wrong filling plus line-by-line annotations), so they teach you to judge a filled template, not just fill one.
 - Companion scaffold `repo/`: 22 Python standard-library scripts, zero third-party dependencies (MIT, free for commercial use).
 
@@ -143,6 +154,7 @@ Clone https://github.com/hallieren/the-last-mile, read repo/README.md and repo/C
 then under repo/ run python3 templates/self-assessment/radar.py and python3 templates/eval-spec/run_eval.py,
 using the built-in sample data to verify the scripts run as is, and show me the output verbatim. Python 3.9+, zero third-party dependencies, do not install any packages.
 If any command errors, stop and show me the output.
+Everything I paste is de-identified. If you see what looks like a real name, ID number or phone number, stop and tell me.
 ```
 
 Every chapter's "Next Monday" section is followed by a "let an agent get you started" block aimed at that chapter's actions. An agent can also read the whole book: [llms.txt](llms.txt) is the index, [llms-full.txt](llms-full.txt) is the full text. For offline reading there is the [EPUB](the-last-mile.epub).

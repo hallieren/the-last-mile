@@ -97,7 +97,7 @@ Document before meeting. Within 24 hours of the meeting, write the approval outc
 5. Options, hold and watch last with a ceiling. Ask with a date and an occasion.
 6. The day before, hand it to the executive's assistant; ask what question has chased him this week; rewrite the subject line and reorder the first evidence on that answer. Pull two words from the company strategy document into the conclusion and one comparable number from a neighboring department's system into the evidence.
 
-**Between memos, honor promises with no ask attached.** "You said to tell you the day the sixth point comes in. It came in today, still below the median. Six points on one side, a structural shift, not fluctuation. Chart attached." No request, no next step. Three weeks later (illustrative) that deposit is what a missed number trades on.
+**Between memos, honor promises with no ask attached.** "You said to tell you the day the sixth point comes in. It came in today, still below the median. Six points on one side, a structural shift, not fluctuation. Chart attached." No request, no next step. Two weeks later (illustrative) that deposit is what a missed number trades on.
 
 ## Detectors
 

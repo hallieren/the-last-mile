@@ -163,6 +163,7 @@ If I cannot write it, stop and do not write it for me. Then I will paste you my 
 and the one-page structure of Template 19.2 to rewrite it into a draft. The trade-off section must list at least two things given up and the revival condition for each.
 Anything not in the original plan you mark [TBD] instead of inventing. The closing "what I need from you + a date" is mine to fill in. When you are done, report the draft's word count to me.
 If it runs over one page, delete what you added first. If any command errors, stop and show me the output.
+Everything I paste is de-identified. If you see what looks like a real name, ID number or phone number, stop and tell me.
 ```
 
 ---

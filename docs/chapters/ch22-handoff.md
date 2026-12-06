@@ -42,7 +42,7 @@ This is the paradox you face. You cannot leave, and you must be able to leave. Y
 What did AI change? The handoff checklist gains three items, and the vocabulary of a traditional IT handoff does not have them.
 
 1. **The capability to keep the eval updated.** Who adds golden cases, who approves them? Who guards the thresholds? Who manages annotation guide versions? The eval is a living operating asset (Chapter 11). An eval frozen on handoff day means drift (the silent shift in input distribution or suggestion quality) goes undetected from then on.
-2. **The capability to re-verify on model and dependency changes.** When the model provider upgrades a model version or retires an endpoint, who runs the golden cases replay, who signs "safe to switch"? Miss this one and the first model retirement notice is the system's death sentence.
+2. **The capability to re-verify on model and dependency changes.** When the model provider upgrades a model version or retires an endpoint, who runs the golden cases replay, who signs "safe to switch"? Prompts, golden cases and the annotation guide each carry a version number and go into the handoff ledger together with the code. Miss this one and the first model retirement notice is the system's death sentence.
 3. **The capability to review decision trail data.** Who chairs the override review? Who analyzes the reason code distribution? The closed loop, the last level (Chapter 17), is fed by it.
 
 A traditional handoff checklist asks "are the documents complete, were the accounts handed over." It does not ask "who tests when the model changes." These three are the easiest to miss and the most fatal.
@@ -102,9 +102,9 @@ Which week each of the five passed, laid out as a table. All five pass in week 2
 | Evolve | Week 26 | Passed | Week 26 |
 | Teach | Week 26 | Passed | Week 26 |
 
-**Week 29, Tuesday, the ladder moves up a rung.** The older engineer brings a proposal. Claims that hit a rule and carry no long-tail signal (signals the rules cannot cover, which need the LLM's judgment) get assigned by the queue straight into a reviewer's personal list, with no wait for manual confirmation. Chapter 8 said "evidence" comes in two forms, and he has both ready. The human acceptance record, the assignment suggestions for this class of claim have run above 99% acceptance for eight consecutive weeks, with overrides near zero. The machine verification loop, this path runs on the rules layer, a hit is reproducible, the errors are enumerable, a wrong assignment is reassigned in one click, and the trail covers the whole way.
+**Week 29, Tuesday, the ladder moves up a rung.** The older engineer brings a proposal. Claims that hit a rule and carry no long-tail signal (signals the rules cannot cover, which need the LLM's judgment) get assigned by the queue straight into a reviewer's personal list, with no wait for manual confirmation. Chapter 8 said "evidence" comes in two forms, and he has both ready. The human acceptance record, the assignment suggestions for this class of claim have run above 99% acceptance for eight consecutive weeks, with overrides near zero. The machine verification loop, this path runs on the rules layer, a hit is reproducible, the errors are enumerable, a wrong assignment is reassigned in one click, and the trail covers the whole way. Before the proposal this path had already run recorded and not sent for two weeks, matching the reviewers' actual assignments item by item.
 
-The review follows that ladder. The three oversight questions are run through again, the scope decision log gains a line, Kevin signs. The unsafe row of the kill criteria is rewritten the same day, one claim of this class and it stops. The sentence written in week 9 in Chapter 14 is honored today.
+The review follows that ladder. The three oversight questions are run through again. The scope decision log gains a line, written for this one action, automatic assignment, with the daily cap set by each person's list capacity and reassignment as the take-back, demonstrated once in the meeting. Kevin signs. The unsafe row of the kill criteria is rewritten the same day, one claim of this class and it stops. The sentence written in week 9 in Chapter 14 is honored today.
 
 You ask only one question the whole way. What about the long-tail claims? The answer is right. Claims the LLM backstops all stay on the advise layer. No automated outbound messages, no payout decisions, both red lines untouched. The ladder on the whiteboard climbs a rung for real for the first time, and the proposer is not you.
 
@@ -144,6 +144,7 @@ with the built-in sample to show me the five self-sufficiency tests check output
 I dictate and you record. The four rows of the owner placement sheet (system owner, maintenance owner, eval guardian, AI dependency owner) get real names from me. Leave the ones I cannot fill blank and flagged red,
 do not guess names for me. Ask me about the three AI items one by one (who adds golden cases, who re-verifies when the model changes, who chairs the review). Which one gets the Show Me booking is my pick.
 If any command errors, stop and show me the output.
+Everything I paste is de-identified. If you see what looks like a real name, ID number or phone number, stop and tell me.
 ```
 
 ---

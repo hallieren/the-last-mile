@@ -29,6 +29,7 @@ One row per metric. **The owner and "action on deviation" columns may not be lef
 | Process | Override rate | Split by suggestion category (per-category measurement, no overall average) | You | Inside your team | A sudden change in one category → trace back that category's rule implementation and list version |
 | Process | Status-in-doubt list length | Count of claims the queue flags as status in doubt (Chapter 9's operating item) | Kevin Doyle | Business side, does not report to you | Continuous growth → re-check the review team's ten-minutes-a-day status cleanup discipline |
 | Balancing | Complaint rate | Complaints related to exception claims, shown on the same page as the outcome | Kevin Doyle | Business side, does not report to you | Rising → check chase scripts and frequency |
+| Balancing | Running cost per claim | Monthly call spend divided by claims handled, split by step (Chapter 16's cost ledger) | Kevin Doyle | Business side, does not report to you | Over the line → a cost review the same day |
 | Balancing | Reviewer overtime hours | Weekly overtime for Linda's team | Kevin Doyle | Business side, does not report to you | Rising → check the queue's daily volume setting |
 | Monitoring surface (fairness) | Override distribution spot check by segment | Override distribution by customer segment, once a quarter (Chapter 12's fairness row) | You + Victor Reyes | Inside your team + risk owner | Significant skew → trigger a fairness review |
 

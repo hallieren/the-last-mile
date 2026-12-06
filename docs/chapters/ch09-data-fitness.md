@@ -39,7 +39,7 @@ Kleppmann's *Designing Data-Intensive Applications* pushes the thinking up to th
 
 AI changed two things about this ladder, one up and one down.
 
-**Up, the ladder gained a new way to climb.** "Waiting on the customer's documents," the real status, is nowhere in the core system, but it is in the email traffic between the surveyor and the reviewer. In the past that unstructured data was stuck on the bottom rung, because nobody could afford to structure it by hand. LLMs made extraction usable, and email, notes and call records can for the first time be lifted into an interpretable, even same-day, data source. Anchor & Helm's merged view later ate the mailbox signal for exactly this reason. But what comes out of extraction is still derived data, with an error rate of its own. This ladder gets laid out below, and its most expensive rung is called validated. That source has to climb all the way to validated too. Extractable is not trustworthy.
+**Up, the ladder gained a new way to climb.** "Waiting on the customer's documents," the real status, is nowhere in the core system, but it is in the email traffic between the surveyor and the reviewer. In the past that unstructured data was stuck on the bottom rung, because nobody could afford to structure it by hand. LLMs made extraction usable, and email, notes and call records can for the first time be lifted into an interpretable, even same-day, data source. Anchor & Helm's merged view later ate the mailbox signal for exactly this reason. But what comes out of extraction is still derived data, with an error rate of its own. This ladder gets laid out below, and its most expensive rung is called validated. That source has to climb all the way to validated too. Extractable is not trustworthy. Email is also content an outsider can write, so extraction always treats it as data, never as instructions (Chapter 12).
 
 Down, AI itself became a new source of derived data. The queue generates dozens of "suggested next steps" a day, and three months on somebody will certainly cite them as "the record." If those outputs are written back into business fields, the next version of the model learns its own old output as fact. "Derived data must never feed back into the source" grew new teeth in the AI era. "Do fields written back by AI count as truth" is a question that did not exist before, and the first shape of the answer is that AI output may exist only as a decision trail, the suggestion, the reason, the Human Call, the timestamp, physically separated from the source fields (Chapter 17 works out the decision trail).
 
@@ -148,6 +148,7 @@ then copy reconcile-records.csv into my own reconciliation log. I fill in the sy
 and the handler's answer for the 50 records, and you only compute the total rate and the largest single class.
 The triage of inconsistency patterns (lagging, forgotten, semantic divergence) is mine to decide, do not judge for me.
 If any command errors, stop and show me the output.
+Everything I paste is de-identified. If you see what looks like a real name, ID number or phone number, stop and tell me.
 ```
 
 ---

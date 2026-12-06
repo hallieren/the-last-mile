@@ -86,11 +86,11 @@ Above F3 the road forks. Three common paths out, each with its own capability tr
 
 **Platform product owner.** Take Chapter 24's field-to-product translator all the way and you are the platform product owner, distilling what the business lines have in common into an internal platform. You take the seat carrying assets nobody else has, the field radar, the n≥2 discipline, and real usage evidence in the decision trail data, and every business line's decision trail data is yours to read on one sheet. What you have to add is a switch in the scale of trade-offs. From one business line's outcome to a platform roadmap, learning to say no to the field the way you once said no to the platform for the field. You used to say no to the platform on behalf of the front-line business. Now you sit on the platform side and have to learn to say no to a business line on behalf of the platform.
 
-**Head of AI for the Group.** Stay in the field and take F3 to F5 all the way. On one side, technical judgment the executives of every business line trust. On the other, the designer of the whole company's intake, eval, and delivery standards, and Chapter 25's mechanisms are the work sample for this seat. This path is the least glamorous and the scarcest. It demands fluency in both technology and organization, and both sides are short of people who have it.
+**Head of AI for the Group.** Stay in the field and take F3 to F5 all the way. On one side, technical judgment the executives of every business line trust. On the other, the designer of the whole company's intake, eval, and delivery standards, and Chapter 25's mechanisms are the work sample for this seat. This path is the least glamorous and the scarcest. It demands fluency in both technology and organization, and both sides are short of people who have it. In the last two years this seat has grown a branch, AI governance and risk, which settles for the company which actions may be handed to a system and how an incident gets investigated. The constraint baseline built with Victor Reyes in Chapter 12 is its work sample.
 
 Each of the three paths has an original outside the company, founder, product leader, field CTO. The capability transfer maps are the same, and only the market where you cash them in differs. All three share one hole card, the judgment banked by walking the whole distance. All three are ways of cashing in F-level assets, and none of them counts as escaping this role.
 
-There is one more direction, not a path out but still a variable career design has to account for. Titles are drifting. Across the industry the boundary between field delivery roles and product engineering is thinning, and some companies have already merged the two hiring bars and reporting lines (from what two AI companies' deployment teams shared in 2026, paraphrased). Product engineers increasingly face users directly, and field delivery people go increasingly deep into product. Job names inside a company drift the same way. The day your title becomes product engineer or platform engineer, or the reverse, is not a change of career. Chapter 2 said it. The label drifts, the core does not move. The five axes travel with you, and the complexity you have carried is never zeroed out.
+There is one more direction, not a path out but still a variable career design has to account for. Titles are drifting. Across the industry the boundary between field delivery roles and product engineering is thinning, and some companies have already merged the two hiring bars and reporting lines. Product engineers increasingly face users directly, and field delivery people go increasingly deep into product. Job names inside a company drift the same way. The day your title becomes product engineer or platform engineer, or the reverse, is not a change of career. Chapter 2 said it. The label drifts, the core does not move. The five axes travel with you, and the complexity you have carried is never zeroed out.
 
 ## At Anchor & Helm: The F2 Graduation Exam and the Next Map
 
@@ -99,7 +99,7 @@ There is one more direction, not a path out but still a variable career design h
 | Axis | Behavioral Evidence | Verdict |
 |----|----------|------|
 | Engineering depth | On a ten-year-old system under strict security constraints, took the merged view from design through to handing over lead-writer rights | F2 solid |
-| AI engineering | Wrote the five-part eval spec (Chapter 11) alone, designed the monitoring surface alone, closed the loop on incidents and drift (Chapter 16) | F2 solid, close to F3 |
+| AI engineering | Wrote the five-part eval spec (Chapter 11) alone, designed the monitoring surface alone, closed the loop on incidents and drift (Chapters 16 and 18) | F2 solid, close to F3 |
 | Business grasp | Dug out the fourteen-step real workflow; -31% converted into money and taken to the board | F2 solid |
 | Narrative | The three-memo system; bad news volunteered within 24 hours; argued "the evidence says not yet" until it was accepted | F2 solid, close to F3 |
 | Field judgment | The red lines held, but the team lead's pushback was not anticipated, the cost blowout was handled by repair, and the Victor Reyes thread had a component of luck | F2 barely |
@@ -154,6 +154,7 @@ with the built-in sample to show how historical radars map to F levels, then cop
 I will dictate axis by axis, and you only record it. The rating follows the lowest axis, and the level is mine to set, not yours to compute. Build the skeleton of the annual growth
 agreement from Template 3.8, and if I write an adjective in the "six-month checkpoint" hand it back and make me replace it with verifiable behavior. Archive today's radar CSV by date,
 side by side with my Chapter 3 one. If any command errors, stop and show me the output.
+Everything I paste is de-identified. If you see what looks like a real name, ID number or phone number, stop and tell me.
 ```
 
 ---

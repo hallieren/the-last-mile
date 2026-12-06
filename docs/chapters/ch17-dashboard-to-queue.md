@@ -95,6 +95,8 @@ Turn the upper half of the ladder into a table and you have the action queue, th
 - Every suggestion gets one trail row, matching the six decision trail fields of Chapter 12 item for item. The six are input snapshot and rule/model version, suggestion and reason, Human Call with the decider's real name, and timestamp.
 - On override, one more field, a reason code, a few enumerated values plus an optional note, chosen in two seconds. Anchor & Helm's version has six. Risk judgment differs, priority judgment differs, information outdated, already handled offline, suggested action not feasible, other. The reason code is the easiest to skip and the one that must not be skipped. It is the entrance to level six.
 
+Once the act layer hands any action to the system (week 29 in Chapter 22), the trail gains an action table. It records which action was called and with what arguments, which authorization released it or who confirmed it, what the result was, and whether it was taken back. The action table is append-only too. Without it, after an incident you can find "the system suggested" and you cannot find "the system did."
+
 ## At Anchor & Helm: The Big Screen, the Fourteen Steps, and the Decision Trail's First Catch
 
 ### The Big Screen, Translated Live
@@ -170,8 +172,8 @@ The next four are pits you fall into after the queue is up.
 
 **6. Stopping at level five, a trail nobody reviews.** Reason codes get filled in for months, and the trail table is never opened once. The front line paid the cost as designed, and nobody is at the receiving end. Review needs an owner and a cadence, neither of which writing code can produce, so it is the easiest thing to postpone indefinitely after launch. Anchor & Helm's first catch came from the act of reviewing, not from the trail table's existence. The test. Ask on what date the trail last changed a rule or the golden cases. No date, and the ladder stops at level five.
 
-!!! note "Frontier Sketch: The Ladder Is Being Climbed"
-    The act layer will not stay empty forever. A team building autonomous software engineering agents shared one test in 2026 (paraphrased). How long an agent can run unattended in a given step depends on the density of deterministic checks. The denser the loops that settle right or wrong on the spot, linters (code checkers), type checks, automated tests, the farther an agent goes without a human stepping in, and their internal processes with the clearest error shapes are already fully autonomous. This is the same principle as "put the LLM where its output can be checked" (Chapter 10). The upper half of the ladder is paved with verification loops, not with smarter models. The two forms of evidence for moving up are in Chapter 8, and Anchor & Helm's first move up is in Chapter 22.
+!!! note "How the Act Layer Moves Up"
+    The act layer will not stay empty forever. What moves it up is not a smarter model. It is whether this step's output can be settled right or wrong on the spot. The denser the checks, the farther the system goes without a human stepping in, the same principle as "put the LLM where its output can be checked" (Chapter 10). A move up does five things, action by action. List the actions, and outside the list the system has no permission. Run in shadow first, recorded and not sent, compared item by item with what people actually did (Chapter 14). Set the tier, execute after a person confirms, execute then notify, execute with only a trail, one tier at a time. Set a daily cap, and anything over it goes back to the human queue. Demonstrate the take-back before release, and an action that cannot be taken back stops at the first tier. The two forms of evidence for moving up are in Chapter 8, and Anchor & Helm's first move up is in Chapter 22.
 
 ## Next Monday
 
@@ -188,6 +190,7 @@ with the built-in sample to show me an override weekly report, then open schema.
 Then I will name the metric displayed most often on the dashboard I delivered recently. You ask only the three questions, you see the change then what, who handles it,
 how does he know which to handle first, and the three answers are mine to write. The reason code values are mine to define, no more than seven, and you check the count and mutual exclusivity.
 If any command errors, stop and show me the output.
+Everything I paste is de-identified. If you see what looks like a real name, ID number or phone number, stop and tell me.
 ```
 
 ---

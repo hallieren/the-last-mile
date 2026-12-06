@@ -76,6 +76,8 @@ Standing in the audience you think back to Chapter 0. Her first feedback on this
 
 When an adoption curve drops, the first thing to suspect is not the system. It is the manager's attention. Whether team members use it depends first on whether their own boss looks at it, and how good the system is comes second. The fix sits with Kevin, not with the system. You added no feature and sent no email. You put the curve and the sign-in record side by side in front of Kevin. He read them and said one thing. "This is on me." In week 22, attendance at the retrospective goes into the team lead's job description. In week 23, team three's daily actives climb back above 80%. You did not change a line of code.
 
+The diagnosis has one more question in its order, whether team members are getting the job done somewhere else. Everyone has a general AI assistant, and pasting an email into it to ask what documents are still missing is faster than opening the queue. The check is the share of the "already handled offline" reason code in the trail (Chapter 17), then ten minutes beside a desk. When you find it, do not ban it first. It says the queue is slower than the assistant at this step, which is a product problem. Pasting customer information into an unapproved tool is a compliance problem (Chapter 6). Handle the two separately.
+
 Inside a company this step needs one more calculation. Handing the sign-in record to Kevin means reporting on the attendance of a team lead who works for the head of a peer department, across a reporting line that is not yours, and it reads easily as tattling. The steadier order is to let the number walk into his view on its own. Per-team daily actives and retrospective attendance belong in claims operations' own monthly operating data anyway, and Kevin will see them when he turns the page of his own report. Or let Linda raise it at the retrospective as a super-user, because coming from the front line it is a peer's opinion and coming from you it is the department next door passing judgment. Only when neither road works do you lay the two sheets side by side, and even then you put down the data only, with no conclusion.
 
 **Also week 21, something nobody announced.** Thursday evening you are on site and walk past Linda's desk. For six years the last thing she did before leaving was back up that Excel, step 14 of Chapter 6's fourteen steps, one of the three steps Chapter 17 ruled "Kept." Today she closes the laptop and goes. You catch up and ask her. She says, "It is all in the queue." She pauses, then adds, "I stopped the day before yesterday. You are only noticing now?"
@@ -126,6 +128,7 @@ on the built-in sample to show me a one-page queue retrospective, then open week
 you only run the queries and draw the tables, and which team is "Linda's team" and which is "team three" is my call. The three super-user names are mine to write, you only check them against
 the org chart and flag whether all three are team leads. Build the operating cadence sheet per Template 21.3, and the name of the standing meeting and how to negotiate its last 30 minutes are mine to handle.
 If any command errors, stop and show me the output.
+Everything I paste is de-identified. If you see what looks like a real name, ID number or phone number, stop and tell me.
 ```
 
 ---

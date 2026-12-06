@@ -64,6 +64,6 @@ Every chapter's "Next Monday" section is followed by a block you can paste strai
 | 25 | [When to Say No](docs/chapters/ch25-saying-no.md) | [Template 25](docs/appendices/template-25-intake-redlines.md) |
 | 26 | [The Deliverer's Career Path](docs/chapters/ch26-career-path.md) | / |
 
-**Templates**: [Field Template Library (24 templates)](docs/appendices/template-library-index.md) · **Appendix**: [Vendor Crosswalk](docs/appendices/internal-fde-mapping.md) · **Companion scaffold**: [repo/](repo/README.md)
+**Templates**: [Field Template Library (24 templates)](docs/appendices/template-library-index.md) · **Appendix**: [Vendor Crosswalk](docs/appendices/internal-fde-mapping.md) · [Sources](docs/appendices/sources.md) · **Companion scaffold**: [repo/](repo/README.md)
 
 Prose CC BY-NC-SA 4.0 · code MIT ([LICENSE.md](LICENSE.md)) · [Contributing](CONTRIBUTING.md) · [How to cite](CITATION.cff)

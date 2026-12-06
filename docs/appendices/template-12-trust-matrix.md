@@ -47,8 +47,8 @@ Interview output, a first draft of the matrix's first column plus an open questi
 
 **Common qualifying mechanisms (material for column two, numbered by constraint)**:
 
-1. **Privacy**. De-identification and placeholder substitution at the extraction layer; the de-identification boundary drawn on the data flow diagram; the minimum-fields principle.
-2. **Security**. Permissions inherit existing system roles (no separate account system); externally writable content (emails, attachments) is handled as data, never as instructions.
+1. **Privacy**. De-identification and placeholder substitution at the extraction layer; the de-identification boundary drawn on the data flow diagram; the minimum-fields principle; the four items on the model's side (where it runs, input retention, use for training, data region) written from the wording of the service terms.
+2. **Security**. Permissions inherit existing system roles (no separate account system); externally writable content (emails, attachments) is handled as data, never as instructions; when the system holds a tool that can write, state the identity it calls under, that the identity's permissions stop at the action list, and that outside content cannot trigger an action on the list.
 3. **Audit**. A trail the whole way, including input snapshot, rule and model version, suggestion, reason, Human Call, timestamp; derived views purely read-only, AI output not written back to the source (Chapter 9's trail form).
 4. **Human oversight**. The Human Call column carries a real name; every suggestion carries its reason; risk ranking with a daily volume cap.
 5. **Fairness**. Ranking and suggestion logic use no identity attribute; the override distribution is spot-checked by customer segment (Chapter 18 monitoring).

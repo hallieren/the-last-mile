@@ -45,7 +45,7 @@ Second, red lines acquired an external source of hardness. In traditional projec
 
 > **Intake rubric, the organization's ruling structure at the door of a project. Clear the three red lines first (any one of them vetoes), then score the five dimensions, and rule on a candidate project, take it, do not take it, or take it with conditions, before any demo.** (Intake, the review that decides which asks the team takes on.)
 
-The three verdicts turn on two things, whether the red lines were cleared and whether any dimension is a weak link. All three red lines clear and no weak dimension, take it. Any red line touched, do not take it, and however high the other dimensions score, nobody looks. Red lines all clear with exactly one dimension at the floor, that is take it with conditions. Taking it with conditions means writing three things down on the spot, which dimension is short, who closes it by when, and who re-scores it once it is closed. If those three cannot be written, record it as not taken then and there. Do not leave an ownerless candidate sitting in the sheet.
+The three verdicts turn on two things, whether the red lines were cleared and whether any dimension is a weak link. All three red lines clear and no weak dimension, take it. Any red line touched, do not take it, and however high the other dimensions score, nobody looks. Red lines all clear with exactly one dimension stuck at 3, that is take it with conditions. Taking it with conditions means writing three things down on the spot, which dimension is short, who closes it by when, and who re-scores it once it is closed. If those three cannot be written, record it as not taken then and there. Do not leave an ownerless candidate sitting in the sheet.
 
 Its relation to the five-question framework of Chapter 7 fits in one line. The five questions assess "is this use case any good," the deliverer's personal tool in the field. The intake rubric assesses "can this organization carry it, is it worth carrying," the gate at the team's door. These five dimensions are intake's five, and what they grade is a project. They are not the same set as the five-axis capability radar that grades people in Chapters 3 and 26. You can see the five questions' shadow in the five dimensions, but there are two upgrades, taken up after the table.
 
@@ -54,7 +54,7 @@ Its relation to the five-question framework of Chapter 7 fits in one line. The f
 | **Strategic value** | Win it, and what does the organization get? One department's thanks, or agenda power and standard-setting power over a class of problem? (the organizational version of Pain + ROI) |
 | **Data readiness** | How far do the key data exist, how reachable are they, how far can they be trusted? Have they been reconciled? (inherited straight from the Data question) |
 | **Owner in place** | Is there someone on the business side who signs for the outcome? Who backstops the errors, who maintains it after launch? (the ownership gap at the door) |
-| **Production path** | From demo to production, do review, oversight, and change discipline get through? Or can only the demo live? |
+| **Production path** | From demo to production, do review, oversight, and change discipline get through? Or can only the demo live? For a system that acts on its own, can the action list, the daily cap and the take-back be written down? |
 | **Reuse potential** | What can go into the pattern library (Chapter 23)? How much cheaper is the second delivery? (Maister's leverage) |
 
 Scoring follows the weakest-link logic of Chapter 7. 1 to 5, any dimension ≤2 does not enter the schedule, and a re-evaluation condition gets written. No weighting, no averaging. The same rule bites harder in Chapter 7, where a question at the floor eliminates the use case. Here it only keeps the project out of the schedule. That notch is deliberately looser. Assessing whether an organization can carry something runs one notch wider than assessing a single use case.
@@ -101,7 +101,7 @@ Grant studies the page for a while. His first sentence is, "The last ladder you 
 
 After the meeting he holds you back at the door for one more line. "We go with the steps you laid out. But the window with the board, I can only hold it two quarters. When the time comes, the estimate assist numbers had better be presentable."
 
-There is no loser in the room, but the steps now carry a clock. This no could be said because of money saved up over half a year, and the script is only the wrapping. The honest report in Chapter 18, "one point short does not count," is why he does not doubt your evidence for a second. Self-orientation in the denominator of the Trust Equation (Chapter 5), how visibly you are working for yourself, is as low as it can go at the moment you push away a fully funded project.
+There is no loser in the room, but the steps now carry a clock. This no could be said because of money saved up over half a year, and the script is only the wrapping. The honest report in Chapter 18, "two points short does not count," is why he does not doubt your evidence for a second. Self-orientation in the denominator of the Trust Equation (Chapter 5), how visibly you are working for yourself, is as low as it can go at the moment you push away a fully funded project.
 
 The relationship took no damage, because the way you refused proved you were carrying the judgment on his behalf. What he wants is someone who can hold off a wrong decision for him. Executors who agree to everything, he has plenty of. The moment you say no is both a withdrawal against the trust balance and the next deposit.
 
@@ -150,6 +150,7 @@ with the built-in sample to show the reminder for a revival condition coming due
 took on most recently I score myself on the five dimensions plus three red lines. You only build the sheet and keep the record, and which one should not have been taken is
 mine to judge. The three red lines are mine to write, and you check whether they are listed separately and marked "any one vetoes." Build the kill register per 25.4. The
 revival condition on each row is mine to fill in, and who it goes back to is mine to decide. If any command errors, stop and show me the output.
+Everything I paste is de-identified. If you see what looks like a real name, ID number or phone number, stop and tell me.
 ```
 
 ---

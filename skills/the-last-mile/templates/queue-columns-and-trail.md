@@ -59,6 +59,7 @@ Absorbed = pure information hauling (find, copy, move, watch). Transformed = hau
 - Layers AI owns get columns, layers people own get columns, and the red line layer gets no column.
 - Must be a named person, with the basis for assignment written down, one of SOP clause / job responsibility / supervisor assignment. Blank equals failure mode 2 (suggestions left hanging, a suggestion with no responsible person is not a suggestion).
 - Suggestions and facts are stored separately. The fact table records only the world and what people did. The suggestion table is append-only, never updated, and not one word of AI output is written back to the source.
+- Once the act layer hands an action to the system, add an append-only action trail: the action's name and arguments, the authorization (rule number or the person who confirmed), the result, whether it was taken back and by whom.
 - Is everything absorbed pure information hauling? A judgment absorbed = the decision rights boundary is drawn wrong.
 - Does the "person does the second half" of each transformed step land on a queue column (Human Call / review), not in another system?
 - Are the kept steps written down explicitly? "What the system does not touch" matters as much as "what the system does." It is the boundary promise to the front line.

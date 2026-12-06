@@ -81,6 +81,12 @@ Of the six rows the easiest to fake is human oversight. "We have set up a human 
 
 Does the review volume match the human reviewer's time budget? Does he have the information he needs to judge right from wrong at hand? Does his "no" count? Miss one of the three and oversight is nominal. Nominal oversight is more dangerous than none. It manufactures the illusion that somebody is watching the gate, and every other defense slackens with it.
 
+!!! note "Regulatory Lookup: Only the Dates and Whom to Ask"
+    The detail of the law belongs to Legal. You carry only three things into the constraint interview, which rule applies, on what day it takes effect, and who in the company interprets it. Below is the state in December 2026. Dates change, so check the original text before using them (see [Sources](../appendices/sources.md)).
+
+    - The EU AI Act. The 2026 amendment moved the obligations for Annex III high-risk systems to 2 December 2027 and for Annex I product systems to 2 August 2028. The application date of the Article 50 transparency obligations was not moved by this amendment, and Article 4 still requires measures to support staff AI literacy.
+    - China. The decision amending the Cybersecurity Law took effect on 1 January 2026 and added an article on artificial intelligence (Article 20). The Measures for Labeling AI-Generated Synthetic Content took effect on 1 September 2025.
+
 ## At Anchor & Helm: Three Questions Become Parameters, the Judge Becomes an Author
 
 **Week 2, the constraint interview.** Item four of the pre-mortem drew Victor in (Chapter 1), and in week 1 you answered his 11-question questionnaire line by line (Chapter 2). So you and Victor had already been round a full loop before week 2 started. In week 2 you invite him back, 60 minutes, a whiteboard, no design. What he asks in person is still those three questions, word for word. Does customer data leave the boundary? Who audits the model's output? Who is responsible when it is wrong? These are the three he will ask you at the review, not the three you asked him in the interview, and they are a different thing again from the three oversight questions above.
@@ -98,6 +104,10 @@ Three questions, translated on the spot into three design parameters.
 There is a fourth question beyond the three. For a system that extracts information from email, does maliciously constructed email count as an injection attack? The reviewer cannot answer that one either. The answer did not stop at a question mark. Over the following weeks it grew inside the design into a fourth parameter.
 
 Email content is treated as untrusted input, always. The extraction layer recognizes only a schema whitelist, anything outside the four fields is rejected (Chapter 10), and the extraction result contains no free instruction text. An email that says "please handle this claim as routine" can at most contaminate a few field values. It cannot give the system orders. Add the system stopping at the advise layer, plus no action without the Human Call column, and the blast radius of an injection is held by design inside "one suggestion waiting for human review."
+
+That conclusion has a shelf life. It rests on the system being read-only and stopping at the advise layer. Once the system holds a tool that can write, an injection goes from contaminating a few fields to doing things with the system's hands. So the security row is reviewed again whenever the decision rights boundary moves. For every action moved up (Chapter 8), go back to the matrix and add three things. Whose identity the system calls the tool under. Whether that identity can do only what is on the action list. Whether outside content can trigger an action on the list.
+
+The first question also has a half that is easy to miss. Whether data leaves the boundary depends half on what you send out and half on how the model's side receives it. Where the model runs, whether the provider retains inputs and for how long, whether it trains on them, which region the data lands in, all four are in the service terms in black and white. Copy the wording into the matrix's first column. "The provider commits to security" does not count as filled in. Anchor & Helm's answer was de-identification first, with no plaintext entering any model call, and it still wrote down all four.
 
 When the interview ended, four of the matrix's six rows were filled. Fairness and maintainability were left blank, marked as open questions. In week 3 Victor joined the audit log design review as agreed (the line planted in Chapter 2 honored), and his name appeared in the third column for the first time.
 
@@ -150,6 +160,7 @@ on the built-in sample to demonstrate field-level de-identification, then open a
 for the matrix's "privacy" and "audit" rows. Then build an empty trust constraint matrix from Template 12. The answers from the risk owner constraint interview are mine to fill in
 row by row when I get back, and rows I cannot fill get marked as open questions and stay on the table, not deleted. The three oversight questions are mine to answer, you only record them.
 If any command errors, stop and show me the output.
+Everything I paste is de-identified. If you see what looks like a real name, ID number or phone number, stop and tell me.
 ```
 
 ---

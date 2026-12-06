@@ -171,6 +171,7 @@ for me. Then copy sample/radar.csv into my own self-assessment file. I score the
 anchors. You only ask me for the behavioral evidence on each axis and record it, you do not score for me. Once the scores are in,
 rerun radar.py pointed at my file. The 30-day shoring-up action for my lowest axis is mine to write. You only check whether it can
 be verified, and send adjectives back. If any command errors, stop and show me the output.
+Everything I paste is de-identified. If you see what looks like a real name, ID number or phone number, stop and tell me.
 ```
 
 ---

@@ -9,7 +9,7 @@
   "epub_lang": "en",
   "author": "Hallie Ren",
   "llms_labels": ["Site", "Full text, single file"],
-  "llms_sections": [["Chapters", "chapters/*.md"], ["Field Template Library", "appendices/template-*.md"], ["Appendix", "appendices/internal-fde-mapping.md"]],
+  "llms_sections": [["Chapters", "chapters/*.md"], ["Field Template Library", "appendices/template-*.md"], ["Appendix", "appendices/internal-fde-mapping.md"], ["Sources", "appendices/sources.md"]],
   "template_word": "Template",
   "vendor_block": "!!! note \"Vendor View\""
 }

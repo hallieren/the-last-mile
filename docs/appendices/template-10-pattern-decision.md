@@ -58,8 +58,8 @@ The six patterns are ordered from dumbest to smartest by how clear the error sha
 
 ### Card Five · Agentic Workflow
 
-- **Error tolerance**. Errors compound and amplify across steps (95% on one step leaves 77% over five). If any step sends an action outside, the whole chain is reviewed as zero tolerance.
-- **Verifiability**. Many intermediate states and the path varies. Failures are hard to locate and hard to reproduce, and the same input may take a different path.
+- **Error tolerance**. Errors compound and amplify across steps (95% on one step leaves 77% over five). First sort every tool into read-only or able to write. A read-only tool that errs gives one wrong suggestion, and a tool that can write or send outside gives an action that cannot be taken back. If any step sends an action outside, the whole chain is reviewed as zero tolerance.
+- **Verifiability**. Many intermediate states. A multi-step flow fixed in code can be located step by step. An agent where the model picks its own next step has a path that varies, failures are hard to locate and hard to reproduce, and the same input may take a different path.
 - **Data requirements**. The data each step consumes has to pass fitness on its own, each step's output needs its own eval, and the cost multiplies by the number of steps.
 - **Latency and cost**. Multiplied by hops, and the number of steps is settled only at run time, so latency and spend are both unpredictable (Chapter 16 does this arithmetic).
 - **Maintainability by the receiving side**. The hardest to hand off. Debugging requires understanding every agent's intent and interactions, and "only the builder can fix it" means, inside a company, that you are locked in, because the maintainer is often your own team.

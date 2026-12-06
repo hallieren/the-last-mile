@@ -104,7 +104,7 @@ Inside a company, what stands between you and the front line is usually your own
 
 **Minute 15, workflow claim, first version.** "When a claims reviewer handles an exception claim, the system gives a priority and a next action." The sentence has already narrowed. In those 20 minutes at the screen, 7 of the 10 claims were stuck in "exception handling" status, and on that you bet the real pain is in exception claims, not routine ones.
 
-**Minute 35, the case table.** You feed the hand-copied field structure and case summaries to AI and rebuild 10 structured cases with fields for claim number (pseudonymized), line of business, reason stuck, days waiting, chase count, and missing material. The rebuild exposes the first data fact at once. The core system's "claim status" field does not match what the screen actually described. Three claims show "in progress" while the handler's note says "waiting two weeks for the customer's documents." You record that in the friction log, a running list of the places where reality and paper do not match. It becomes the lead in Chapter 9.
+**Minute 35, the case table.** You feed the hand-copied field structure and case summaries to an AI tool the company has approved (with no approved tool, feed only the field structure and make the case summaries up yourself) and rebuild 10 structured cases with fields for claim number (pseudonymized), line of business, reason stuck, days waiting, chase count, and missing material. The rebuild exposes the first data fact at once. The core system's "claim status" field does not match what the screen actually described. Three claims show "in progress" while the handler's note says "waiting two weeks for the customer's documents." You record that in the friction log, a running list of the places where reality and paper do not match. It becomes the lead in Chapter 9.
 
 **Minute 60, queue design.** Columns are claim number / reason stuck / missing item / days waiting / suggested priority / suggested next action / owner / reason / Human Call. The last column, Human Call, is the soul of the table. It declares that this system advises people, it does not decide for them.
 
@@ -119,7 +119,7 @@ Chase priority ≠ risk priority. That sentence also answers a bigger question i
 > 1. Direction viable. Exception handling is a real pain point, and the queue form is accepted by the front line (5/10 pass).
 > 2. Key finding. Priority judgment must separate chase pressure from business risk. Linda's tacit rules need to be captured.
 > 3. Data risk. The core system's status field cannot be trusted. Reconcile during discovery.
-> 4. Recommend narrowing to auto exception claims and entering formal discovery. No general-purpose chatbot.
+> 4. Recommend narrowing to auto exception claims (auto insurance claims that fall outside the standard flow) and entering formal discovery. No general-purpose chatbot.
 
 Tuesday afternoon you take the scored table and the four lines to Grant. You have no deck, but you have a front-line user's handwritten annotations and three unsafe cases. He does not react at once. He asks two questions first.
 
@@ -184,6 +184,7 @@ guide me from the de-identified requirements conversation I paste to you toward 
 through the template's three self-checks myself, do not choose for me. Once I give you the claim and de-identified samples, draft
 a case table per prompt-case-table.md, marking every place you are unsure, and wait for me to check line by line. The scorer, the
 red line, and the readout memo's conclusion are mine to write, do not make them up for me. If any command errors, stop and show me the output.
+Everything I paste is de-identified. If you see what looks like a real name, ID number or phone number, stop and tell me.
 ```
 
 ---

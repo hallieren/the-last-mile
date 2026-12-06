@@ -146,6 +146,7 @@ cell I cannot answer as [TBD] and remind me that cell may be the person who has 
 filled in, run python3 templates/stakeholder-map/remind.py to see the reminder output on the built-in sample, then run it
 again pointed at my file. I answer the 12-question self-check myself, do not judge the weakest variable for me.
 If any command errors, stop and show me the output.
+Everything I paste is de-identified. If you see what looks like a real name, ID number or phone number, stop and tell me.
 ```
 
 ---

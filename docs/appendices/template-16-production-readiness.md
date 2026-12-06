@@ -103,6 +103,7 @@ One row per AI dependency point. A fallback has to be able to run the core proce
 - [ ] "Expensive" is a failure shape too. Write the degradation action for a cost breach (route to a smaller model, lower the sampling frequency, narrow the scope) in advance.
 - [ ] The three elements of a drill, really cut the dependency, production data, real users present. Ask users afterward "did you notice." The best degradation is the one users did not notice.
 - [ ] Every dependency point is drilled at least once every 90 days, and a change to a dependency point (a model swap, a change to the call path) makes a rerun mandatory.
+- [ ] Calls pin a specific model version; the retirement date of the version in use is registered, with a named owner; the budget for each change (a golden cases rerun plus a rerun of the degradation drill) is set aside.
 - [ ] Chapter 10's line is honored on this sheet. Do not delete the dumbest thing that works. It is your degradation path. The rules layer needs an owner, tests, and updates as business rules change, or the fallback itself has already collapsed.
 
 ---

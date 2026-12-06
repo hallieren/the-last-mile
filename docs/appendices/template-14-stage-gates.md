@@ -34,6 +34,7 @@ Standing agenda for the escalation decision meeting. Go through the three gates 
 - [ ] Every concern-class item inside its threshold
 - [ ] The useless class inside its threshold, and the trend has not risen across three consecutive replays
 - [ ] The version replayed = the version that will enter the pilot (no "we tested the previous build")
+- [ ] For a system that executes actions itself: a shadow run (recorded, not sent) of two full weeks, compared item by item with what people actually did, unsafe-class mismatches **0**
 
 ### Gate Two: Willingness to Use It Daily
 

@@ -131,6 +131,8 @@ Grant looks at the drawing. "This ladder goes into the next memo you write me. T
 
 The "evidence" in that line takes two forms. One is the human acceptance record, which suggestions get accepted as is and which get overridden often. The other is a machine verification loop. Can this layer's output be verified on the spot, with errors automatically detectable, enumerable, and reversible? Where verification is automatic, an error is caught at once, and you need not wait for people to accumulate usage records before you can relax. Where the output is verifiable, moving up need not rely entirely on an acceptance rate slowly building. Where the output cannot be verified, however high the acceptance rate, go slow (Chapter 10 unfolds "verifiable output" into a pattern selection criterion, and Chapter 22 uses this distinction to deliver the first move up).
 
+Moving up is negotiated per action, not per system. Inside the same act layer, assigning a claim and sending a chase text are two different things. For every action to be handed to AI, the scope decision log states four things. Which action it is, and anything not listed may not be done. Which tier it runs at, executed only after a person confirms, executed first with the person notified after, or executed with only a trail. How many times a day at most. How a wrong one is taken back, and an action that cannot be taken back stays at the tier where a person confirms.
+
 **The general-purpose platform. Five counter-questions.**
 
 The engineers' architecture sketch has no technical errors, which is exactly what makes it dangerous. You do not evaluate the design. You ask one question. "Remember the five gaps (Chapter 1)? Let's walk through them. Which gap does the platform narrow?"
@@ -188,6 +190,7 @@ Then run python3 templates/thin-slice/scope_log.py --help to see how the scope d
 with the built-in sample, then enter, one by one, the extension proposals I turned down verbally in the past month. I
 supply the cost and revival condition for each. The decision rights boundary diagram is mine to draw.
 If any command errors, stop and show me the output.
+Everything I paste is de-identified. If you see what looks like a real name, ID number or phone number, stop and tell me.
 ```
 
 ---

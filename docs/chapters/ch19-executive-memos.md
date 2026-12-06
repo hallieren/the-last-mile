@@ -77,11 +77,11 @@ There is another half page only you have. The day before the memo goes out, hand
 
 ## At Anchor & Helm: One Short Notice and Two Pages
 
-**Monday of week 15, one line.** The weekly numbers come out, and the run chart's sixth weekly point falls below the baseline median. "Six points on one side," a special cause holds (Chapter 18), and -18% turns from "one point short" into a shift that stands up. That day you send Grant a one-line short notice with one chart attached.
+**Monday of week 16, one line.** The weekly numbers come out, and the run chart's sixth weekly point falls below the baseline median. "Six points on one side," a special cause holds (Chapter 18), and -18% turns from "two points short" into a shift that stands up. That day you send Grant a one-line short notice with one chart attached.
 
 > You said to tell you the day the sixth point comes in. It came in today, still below the median. Six points on one side, which by the rule is a structural shift, not fluctuation. Chart attached.
 
-No request, no next step, nothing asked for. Ten minutes later the reply comes. "Noted." But it honored a promise made the previous Friday, and the reliability term in the Trust Equation's numerator is built up exactly this way (Chapter 5). Three weeks later you will see what that deposit is for.
+No request, no next step, nothing asked for. Ten minutes later the reply comes. "Noted." But it honored a promise made two Fridays earlier, and the reliability term in the Trust Equation's numerator is built up exactly this way (Chapter 5). Two weeks later you will see what that deposit is for.
 
 **Monday of week 18, the impact memo.** The raw material is all ready-made, Chapter 18's run chart page, the incident retrospective record, and the kill criteria check records. Here it is in full.
 
@@ -152,7 +152,7 @@ Put the three artifacts side by side, the week 19 kickoff, the week 8 ADR (full 
 
 **2. Expectations left unmanaged.** The memo carries only numbers and requests and never calibrates "what AI can actually do." On acceptance day the executive measures your system against the AI in the media, and -22% gets read as "so much for AI." An executive's AI expectations are not a blank sheet. The media pre-calibrated them into a diode, and calibrating him is on nobody's task list. The fix is already sitting in the three expectation management slots, the pre-mortem summary, the decision rights ladder, and the honest gap. Calibrating once per memo beats one reconciliation on acceptance day.
 
-**3. Showing up only when you want resources.** Zero contact outside the three memos, every appearance carrying a request, and the executive starts guarding the budget by reflex. Contact with no ask "produces nothing," so it is the first thing cut when you get busy. But honoring a promise mostly comes with no request attached. The short notice in week 15 asked for nothing. It only honored the line "tell me the day the sixth point comes in." Three weeks later the impact memo traded a number that missed target for renewed funding, and that short notice was the interest landing. One test. If every item in the communication record carries a request, you are the person who wants resources, not a partner.
+**3. Showing up only when you want resources.** Zero contact outside the three memos, every appearance carrying a request, and the executive starts guarding the budget by reflex. Contact with no ask "produces nothing," so it is the first thing cut when you get busy. But honoring a promise mostly comes with no request attached. The short notice in week 16 asked for nothing. It only honored the line "tell me the day the sixth point comes in." Two weeks later the impact memo traded a number that missed target for renewed funding, and that short notice was the interest landing. One test. If every item in the communication record carries a request, you are the person who wants resources, not a partner.
 
 ## Next Monday
 
@@ -169,6 +169,7 @@ executives on this project so far. You only classify, information or decision re
 templates/memo-suite/prompt-memo-scaffold.md and draft the skeleton of the next memo for the moment I name (kickoff, decision, impact). The numbers
 and the conclusion are mine to fill in, you invent none. Run python3 templates/memo-suite/remind_milestones.py and runchart_signal.py on the
 built-in samples and tell me which moment each one is useful in. Before sending, check one thing only, whether the ending carries "what I need from you" with a date. If any command errors, stop and show me the output.
+Everything I paste is de-identified. If you see what looks like a real name, ID number or phone number, stop and tell me.
 ```
 
 ---

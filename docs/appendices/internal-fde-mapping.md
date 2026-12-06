@@ -23,6 +23,7 @@ Read it this way. Learn the mechanism from the text, then use this table to land
 | Your team's commitment and protection conditions | Staffing clauses in contract | Chapter 4 |
 | Three tiers of resource reassessment | Exit clauses, "if the client's committed input goes unmet two weeks running, we may propose a pause" | Chapters 4, 13, 18 |
 | Launch release conditions | Acceptance clauses tied to the eval | Chapters 4, 11 |
+| Rerunning golden cases on a model version change, the four items on the model's side | The contract states the notice period for model changes and the data use terms | Chapters 4, 12, 16 |
 | Three resource gates (named commitments claimed / renewed funding tied to the gates / fixed reassessment date) | Three money gates (paid pilot / payments tied to thresholds, not dates / expiry exit in contract) | Chapter 14 |
 | The two claims-ops IT engineers, co-build engineers | Client engineers | Chapters 8, 10, 15 |
 | Module CODEOWNERS, merge rights, oncall ownership | Code in client's repo, external collaborator accounts | Chapter 15 |

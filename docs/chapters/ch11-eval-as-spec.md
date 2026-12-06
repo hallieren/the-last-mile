@@ -53,6 +53,8 @@ What did AI change? This is a new discipline, with three things the old traditio
 
 Three rules of use. **First, golden cases must be co-built with the actual user.** The correct answer is in Linda's head, not in your reasoning. And the by-product of co-building, annotation disagreement, is itself requirements discovery (the field section demonstrates it). **Second, reconcile the answers first.** Every fact a golden case's "correct answer" cites must stand at validated or above on the data fitness ladder. Why, the next section will lay out Chapter 9's reconciliation numbers and do the arithmetic. **Third, set thresholds per error category.** The costs of different errors differ by orders of magnitude. One averaged line guarantees nothing.
 
+When the system runs in several steps or acts on its own, the five parts stay the same and the golden cases record two more things. One is the process, which tools were called and whether the order was right. Looking only at the final answer lets through the case where the answer happened to be right and the road was wrong. The other is the consequence of an action, with action errors as a category of their own, managed as unsafe. When review volume is large enough that a model has to help judge, calibrate it first on a human-annotated sample, read the disagreement rate by error category, and on the unsafe class the model may only report, never release (Chapter 16). Treat a change of model version as an acceptance, with the same golden cases rerun in full.
+
 ## At Anchor & Helm: How Fifty Golden Cases Grew
 
 In weeks 7 and 8, you and Linda's team did this. The time was not ready-made. The charter line "Linda's team, 2 hours a week, for case annotation and rule confirmation" (the business-side commitment line, Chapter 4) is one line of text, and nothing turns it into Linda's team's calendar on its own. You did three things. First, no new meeting. The annotation session was attached to the review team's existing weekly, run straight after it, so Linda did not have to fight for a new slot on your behalf. Second, state the exchange plainly. Your twenty years of rules get written down for the first time, and once written, the guide belongs to the review team, not to the system. Third, the fulfillment rate is reported monthly at Grant's weekly (Chapter 4). Two hours this month or zero, both sides can see it.
@@ -151,6 +153,7 @@ then run python3 templates/eval-spec/threshold_report.py, and show me the replay
 eval-spec-template.md into the working directory I name. The unsafe row is mine to write. If I cannot write it, remind me to go talk to the actual user about consequences first,
 do not make it up for me. The 20 golden cases are mine to dig out by the collection list. You only build the table and count disagreements. Rulings on the two annotators' disagreements and the written rules are
 written by someone with decision rights, not you. If any command errors, stop and show me the output.
+Everything I paste is de-identified. If you see what looks like a real name, ID number or phone number, stop and tell me.
 ```
 
 ---

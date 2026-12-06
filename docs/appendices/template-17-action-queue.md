@@ -53,6 +53,8 @@
 | Timestamp | Suggestion time + decision time, both | When |
 | **Reason code** | Required on override: enumerated value + optional note | Loop entrance |
 
+**Action trail** (added only when the act layer hands an action to the system; DDL in the actions table of `schema.sql`): the action's name and arguments, the authorization (rule number or the person who confirmed), the result, whether it was taken back and by whom. Append-only.
+
 **Sample reason code values** (Anchor & Helm's version, rewrite in the front line's own language for each project; no more than seven values):
 
 1. Risk judgment differs (the word that keeps showing up in the notes is the name of the next rule)

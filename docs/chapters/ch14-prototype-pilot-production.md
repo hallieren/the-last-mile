@@ -42,7 +42,7 @@ Timing the change of stage has a second trap, using time and gut feel in place o
 
 **The lean tradition (Eric Ries).** The discipline of pivot or persevere, keep-or-kill decisions made on a fixed cadence and on evidence, not on mood. "Let us watch a while longer" does not count as a decision. It is the absence of one.
 
-The AI era changed two things. First, eval makes escalation criteria fully objective for the first time. In the stage-gate tradition most gate criteria are still judgment calls at a review meeting, market attractiveness, technical feasibility, scored by people in the end. An AI system has golden cases and per-category thresholds (Chapter 11). Over the line is over the line, and for the first time a gate can exist apart from the mood in the review room.
+The AI era changed two things. First, eval gives escalation criteria a written yardstick for the first time. In the stage-gate tradition most gate criteria are still judgment calls at a review meeting, market attractiveness, technical feasibility, scored by people in the end. An AI system has golden cases and per-category thresholds (Chapter 11). Over the line is over the line, and for the first time a gate can exist apart from the mood in the review room.
 
 Second, an AI system's pilot carries a layer of duty traditional software never had. Model behavior only reveals its real error rate under the real data distribution. A traditional pilot mainly validates "will users use it." An AI pilot also has to validate "is the system still right across the full distribution." Fifty golden cases are a carefully proportioned sample. Eight weeks of real claim flow are the distribution itself. So the pilot is eval scaled up, not production scaled down. Clearing the eval line is only the ticket in. Every override during the pilot (a person changing the AI's suggestion) and every human correction is an error sample the golden cases could not catch (Chapter 18 hardens all of this into live monitoring).
 
@@ -69,6 +69,8 @@ Mapped onto the outcome ladder (Chapter 1), the prototype sits between L0 and L1
 | 3. Owner in place | The person accountable for operating it in the next stage claims it by name, on the spot | "We will assign someone when the time comes" |
 
 The three each test one thing. Eval tests the system, willingness tests workflow embedding, owner tests responsibility. All three are required, and there is no "basically passed."
+
+A system that acts on its own gets one more item under gate one, a shadow run. Actions are recorded and not sent, for two full weeks, and what the system would have done is compared item by item with what people actually did, with every mismatch booked under the eval's error categories. An action that has not been through its shadow period does not enter the pilot.
 
 **Pilot kill criteria**, the stop standard written hard before entering the pilot. What data, once it appears, means stop, with no "assess as the situation warrants." It has to be written in the same meeting as the escalation resolution and signed the same day. Kill criteria are written during the excited period. They cannot be written during the disappointed one (failure mode 4 does that math).
 
@@ -149,6 +151,7 @@ with the built-in sample to show the gate one check output, then copy kill-crite
 claims, and you go line by line through Template 14's stage rules table asking which discipline it actually keeps, marking the cells that do not match.
 The graduation criteria and the kill criteria are one sentence each, written by me. You only check whether each sentence can be ruled on by a number or an event, and send back the ones that cannot.
 If any command errors, stop and show me the output.
+Everything I paste is de-identified. If you see what looks like a real name, ID number or phone number, stop and tell me.
 ```
 
 ---
