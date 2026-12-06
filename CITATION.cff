@@ -8,12 +8,12 @@ type: software
 url: "https://hallieren.github.io/the-last-mile/"
 repository-code: "https://github.com/hallieren/the-last-mile"
 license: CC-BY-NC-SA-4.0
-version: "1.0"
-doi: 10.5281/zenodo.22543659
+version: "1.1"
+doi: 10.5281/zenodo.22543658
 identifiers:
   - type: doi
     value: 10.5281/zenodo.22543658
     description: "Concept DOI, resolves to the latest version"
-date-released: 2026-09-06
+date-released: 2026-12-05
 year: 2026
 abstract: "How Does an AI Demo Become Something People Actually Use? 27 chapters, 24 field templates, and 22 zero-dependency scripts, following one delivery cycle from a vague one-line ask to the day you step out of the daily."

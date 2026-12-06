@@ -84,7 +84,7 @@ Does the review volume match the human reviewer's time budget? Does he have the 
 !!! note "Regulatory Lookup: Only the Dates and Whom to Ask"
     The detail of the law belongs to Legal. You carry only three things into the constraint interview, which rule applies, on what day it takes effect, and who in the company interprets it. Below is the state in December 2026. Dates change, so check the original text before using them (see [Sources](../appendices/sources.md)).
 
-    - The EU AI Act. The 2026 amendment moved the obligations for Annex III high-risk systems to 2 December 2027 and for Annex I product systems to 2 August 2028. The application date of the Article 50 transparency obligations was not moved by this amendment, and Article 4 still requires measures to support staff AI literacy.
+    - The EU AI Act. The 2026 amendment moved the obligations for Annex III high-risk systems to 2 December 2027 and for Annex I product systems to 2 August 2028. The general application date of the Article 50 transparency obligations, 2 August 2026, was not moved, and systems already on the market had until 2 December 2026 to meet the marking duty in Article 50(2). Article 4 was reworded and now requires measures to support staff AI literacy.
     - China. The decision amending the Cybersecurity Law took effect on 1 January 2026 and added an article on artificial intelligence (Article 20). The Measures for Labeling AI-Generated Synthetic Content took effect on 1 September 2025.
 
 ## At Anchor & Helm: Three Questions Become Parameters, the Judge Becomes an Author

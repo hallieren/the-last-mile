@@ -4,10 +4,10 @@
 
 | Chapter | Where it is used | Source | Publisher and date |
 |---|---|---|---|
-| Chapter 1 | The gap between individual productivity and company profit | [The state of AI in 2026: On the road to ROI](https://www.mckinsey.com/capabilities/quantumblack/our-insights/the-state-of-ai) | McKinsey, 2026-08 |
+| Chapter 1 | The gap between individual productivity and company profit | [The state of AI in 2026: On the road to ROI](https://www.mckinsey.com/capabilities/quantumblack/our-insights/the-state-of-ai) | McKinsey, 2026-08. The McKinsey page did not load on the access date, and the two figures are as quoted from the report by [diginomica](https://diginomica.com/were-road-roi-mckinseys-verdict-ai-2026), 2026-11-04 |
 | Chapters 2 and 26 | How the meaning of the role changed inside one company | [How Forward Deployed Engineering is done at Kepler (Vinoo Ganesh)](https://www.ai.engineer/talks/1OMHGsUZiqA-forward-deployed-engineering-is-done-kepler) | AI Engineer World's Fair, 2026 |
-| Chapters 2 and 26 | Deployment services companies | [OpenAI launches the OpenAI Deployment Company to help businesses build around intelligence](https://openai.com/index/openai-launches-the-deployment-company) | OpenAI, 2026-05-11 |
-| Chapters 2 and 26 | Deployment services companies | [Building a new enterprise AI services company with Blackstone, Hellman & Friedman, and Goldman Sachs](https://www.anthropic.com/news/enterprise-ai-services-company) | Anthropic, 2026-05-04 |
+| Chapters 2 and 26 | Deployment and AI services companies | [OpenAI launches the OpenAI Deployment Company to help businesses build around intelligence](https://openai.com/index/openai-launches-the-deployment-company) | OpenAI, 2026-05-11 |
+| Chapters 2 and 26 | Deployment and AI services companies | [Building a new enterprise AI services company with Blackstone, Hellman & Friedman, and Goldman Sachs](https://www.anthropic.com/news/enterprise-ai-services-company) | Anthropic, 2026-05-04 |
 | Chapter 10 | The distinction between a flow on fixed code paths and an agent that directs itself | [Building effective agents](https://www.anthropic.com/engineering/building-effective-agents) | Anthropic, 2024-12-19 |
 | Chapter 10 | Model interfaces that constrain the output format | [Structured model outputs](https://developers.openai.com/api/docs/guides/structured-outputs) | OpenAI API documentation |
 | Chapter 10 | Model interfaces that constrain the output format | [Structured outputs](https://platform.claude.com/docs/en/build-with-claude/structured-outputs) | Anthropic API documentation |
@@ -21,4 +21,6 @@
 | Chapter 12 | Labeling of generated synthetic content | [Measures for Labeling AI-Generated Synthetic Content (in Chinese)](https://www.cac.gov.cn/2025-03/14/c_1743654685899683.htm) | Cyberspace Administration of China, 2025-03-14 |
 | Chapters 16 and 22 | Notice periods for model retirement | [Model deprecations](https://platform.claude.com/docs/en/about-claude/model-deprecations) | Anthropic API documentation |
 | Chapters 16 and 22 | Notice periods for model retirement | [Deprecations](https://developers.openai.com/api/docs/deprecations) | OpenAI API documentation |
-| Chapter 16 | A reference for trace field names | [Semantic conventions for generative AI systems](https://opentelemetry.io/docs/specs/semconv/gen-ai/) | OpenTelemetry |
+| Chapter 16 | A reference for trace field names | [OpenTelemetry GenAI semantic conventions](https://github.com/open-telemetry/semantic-conventions-genai/tree/main/docs) | OpenTelemetry |
+| Chapter 23 | Agents that extend what a delivery engineer can carry | [AI tools for Forward Deployed Engineering](https://ai.engineer/talks/ai-tools-for-forward-deployed-engineering) | AI Engineer World's Fair, 2026 |
+| Chapter 26 | Where the field function sits in the company | [The Rise of the Forward Deployed Engineer, and How To Do the Job Right (Vinoo Ganesh)](https://latent.space/p/forward-deployed-engineer-best-practices) | Latent Space, 2026-09-12 |
