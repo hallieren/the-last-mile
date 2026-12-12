@@ -44,6 +44,7 @@ Score one column per "data source × target action" pair. **Judge upward from ex
 - "Unknown" is not a middle state. It is the polite way of writing fail. A launch decision treats it as fail.
 - exists and accessible are the two cheapest rungs, and an organizational assurance or a successful demo proves only this far.
 - validated has no shortcut. It goes only through the reconciliation in 9.3.
+- Where you stop decides the next step. Stuck at exists, ask the front line where else they record it outside the system. accessible, get the business owner to push the approval. interpretable, write a value dictionary or hold an alignment meeting. timely, swap to a faster source. traceable, fix the join key or demote the signal. validated, run the 9.3 reconciliation. actionable, trial-run the target action on a small scale.
 - Date the scorecard. **Fitness is a state, not a property, and a scoring conclusion has a shelf life** (retest triggers in 9.4).
 
 ---
@@ -86,46 +87,47 @@ Score one column per "data source × target action" pair. **Judge upward from ex
 
 One class of business fact, one source of truth. Every row is a defensible decision, formatted after the scope decision log (Template 8):
 
-| Business Fact | Source of Truth | Fallback Source | Reason for the Decision (Cite Reconciliation Evidence) | Is the Derived View Read-Only | Retest Cadence | Owner (Name + Date Claimed) |
-|----------|--------|--------|--------------------------|------------------|----------|----------------------------|
-| e.g. claim status | Review team Excel | Core system | Reconciliation, 61/200 system statuses lagging; Excel updated same day | Yes, writes back to no source | Monthly during the pilot | You (during the pilot) → claims-ops IT after handoff (note the date claimed, Chapter 15) |
-| e.g. payout amount | Core system | / | Runs through finance reconciliation, covered by audit discipline | / | Quarterly spot check after launch | Director of Claims Operations (note the date claimed) |
+| Business Fact | Source of Truth | Fallback Source | Reason for the Decision (Cite Reconciliation Evidence) | Retest Cadence | Business-Side Owner (Name + Date Claimed) |
+|----------|--------|--------|--------------------------|----------|----------------------------|
+| e.g. claim status | Merged view, with the review team Excel as the authority | Core system | Reconciliation, 61/200 system statuses lagging; Excel updated same day | Retest in pilot week 4, spot checks after launch | Kevin Doyle, claimed Friday of week 6; operating action is the review team clearing status before leaving each day |
+| e.g. payout amount | Core system | / | Runs through finance reconciliation, covered by audit discipline | Quarterly spot check after launch | Kevin Doyle (note the date claimed) |
+
+Do not write yourself into the owner column. Your name there announces that the operating half will not be fixed (Chapter 9). If nobody will claim it, write "no operating owner" as it stands, and have the engineering side design for the worst case.
 
 **Rules**:
 
 - [ ] **Derived views are read-only without exception**, writing back to no source system. AI output exists as a decision trail (suggestion + reason + Human Call + timestamp), physically separated from the source fields (Chapter 17 works it out).
 - [ ] Operating-side repair items (such as "status write-back") name the business-side owner and the action. That half is not something your system can fix.
 - [ ] **Retest triggers** (any one of them hit reruns 9.3, without waiting for the retest date):
-  - Rotation in a key role (the maintainer of the source of truth changes)
-  - Team staffing change (the engineer on your team who owns this line changes, an internal-only trigger, counted separately from the business-side rotation above)
+  - A staffing change (the maintainer of the source of truth changes, or the person on your team who owns this line changes)
   - A source system upgrade or a process revision
   - Your system has been live for a month (it changes the front line's motivation to maintain the private source of truth, and your system will kill its own source of truth with its own hands)
   - The override rate or the length of the "status in doubt" list rises abnormally (Chapter 18's monitoring signal)
 
 ---
 
-## 9.5 Counterexample: A Tidy-Looking Wrong Answer
+## 9.5 Side by Side: A Tidy Wrong Answer and a Correct One
 
-Scoring target: the core system's "claim status" × exception queue ordering. The table is full, not one cell blank:
+Scoring target: the core system's "claim status" × exception queue ordering. The left column is full, not one cell blank. The right column is what it should look like after the reconciliation on Tuesday of week 6.
 
-| Rung | Verdict | Evidence Record |
+| Rung | Tidy Wrong Answer | Correct Answer (Scored Tuesday, Week 6) |
 |---|---|---|
-| exists | pass | The core system has this field, and the data platform says it is all synced over |
-| accessible | pass | IT confirmed verbally that read-only access can be opened |
-| interpretable | under confirmation | Emails already sent to the departments asking about the value meanings |
-| timely | under confirmation | Waiting for IT to reply on update frequency |
-| traceable | pass | Kevin says every change goes through approval |
-| validated | pass | The demo ran on last month's export with no errors |
-| actionable | pass | Kevin thinks the approach is workable |
+| exists | pass, the data platform says it is all synced over | pass, the claim status field in the core claims system, table and field named |
+| accessible | pass, IT confirmed verbally that read-only access can be opened | pass, the read-only de-identified view opened Monday of week 6, readable repeatedly |
+| interpretable | under confirmation, emails sent to the departments asking about the value meanings | **fail**, "in progress" means "on my desk" in Claims and "answered the customer, waiting for a reply" in the customer service ticketing system, with 9 mutually exclusive claims as evidence. Stop here |
+| timely | under confirmation, waiting for IT to reply on update frequency | Not scored (already stopped). Note, the reconciliation shows lag by the week, 61/200 |
+| traceable | pass, Kevin says every change goes through approval | Not scored. Note, claim report numbers keyed by hand, claims and tickets will not join |
+| validated | pass, the demo ran on last month's export with no errors | Not scored. Note, three-way reconciliation 87/200 inconsistent |
+| actionable | pass, Kevin thinks the approach is workable | Not scored |
 
-Item by item:
+Conclusion: stuck at interpretable. Next step, align the meaning of "in progress" first. Queue ordering moves to the merged view (with the Excel as the authority), and the core system field becomes the fallback. The retest goes into the pilot period.
 
-1. accessible: a verbal confirmation is an organizational assurance, not evidence. The bar is "permission is in hand, and it is not a one-off export."
-2. The two "under confirmation" entries: unknown is not a middle state, it is the polite way of writing fail, and a launch decision treats it as fail. And the rule is to stop at the first rung that cannot produce evidence. interpretable did not pass, so the four rows below it should carry no verdict at all.
-3. traceable and actionable substitute a title's endorsement ("Kevin says," "Kevin thinks") for evidence. The qualifying evidence for actionable is a trial run of the target action, not anyone's opinion.
-4. validated is scored pass on the strength of a demo running. A successful demo proves only as far as accessible, and validated has no shortcut, only the three-way reconciliation in 9.3. Chapter 9's lesson is exactly this. After the reconciliation, nearly half of this field cannot be used at face value.
-5. No scoring date anywhere on the table. Fitness is a state, not a property, and a conclusion with no date has no shelf life and no retest to speak of.
-6. The exists evidence, "the data platform says it is all synced over," is equally an organizational assurance, not field-level evidence. A data platform solves the hauling. Permission approvals, definition dictionaries, update latency and cross-system keys are equally unsolved (Chapter 9).
+What the left column gets wrong:
+
+1. A verbal confirmation, "the platform says it is synced," "Kevin says," "Kevin thinks" are all organizational assurances or a title's endorsement, not evidence. A data platform solves only the hauling.
+2. "Under confirmation" is the polite way of writing fail. The rule is to stop at the first rung that cannot produce evidence. interpretable did not pass, so the four rows below it should carry no verdict.
+3. A demo running proves only as far as accessible. validated comes only from the three-way reconciliation in 9.3, and after it nearly half of this field cannot be used at face value.
+4. With no scoring date, the conclusion has no shelf life and no retest can be scheduled.
 
 ---
 

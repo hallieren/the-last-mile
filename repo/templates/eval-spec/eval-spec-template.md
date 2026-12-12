@@ -33,17 +33,17 @@ Rules:
 
 ## 3. Error Taxonomy (11.1.3)
 
-| Error Category | Definition | Business Consequence | Error Severity Vocabulary (unsafe / concern / useless) | Tolerance |
-|----------|------|----------|-----------------------------------|--------|
-| | | | | |
+| Error Category | Definition | Business Consequence | Error Severity Vocabulary (unsafe / concern / useless) |
+|----------|------|----------|-----------------------------------|
+| | | | |
 
 Rules: derive the unsafe category by first asking the actual user "which kind of error can you not accept even once." Write the "consequence" for each category, not the "technical reason." The taxonomy is layered by cost, not by bug type.
 
 ## 4. Per-Category Thresholds and Acceptance Line (11.1.4)
 
-| Error Category | Threshold (on golden cases) | Acceptance Line | Retest Cadence |
-|----------|------------------------|--------|----------|
-| | | | |
+| Error Category | Threshold (on golden cases, also the release line) | Retest Cadence |
+|----------|------------------------|----------|
+| | | |
 
 Rules: **no overall score**. Thresholds and the charter's acceptance clause cite each other (Chapter 4). The machine-readable threshold table is at `sample/thresholds.json` (CONVENTIONS §2.4 format, unsafe always 0).
 
@@ -52,6 +52,6 @@ Rules: **no overall score**. Thresholds and the charter's acceptance clause cite
 | Item | Fill In |
 |----|----|
 | Trigger condition | ____ |
-| Destination and owner | ____ |
+| Destination and who looks | ____ |
 | Time limit (how soon the review must happen) | ____ |
-| Flow-back mechanism (review conclusions are added to the golden cases monthly; suspected unsafe-class errors are reviewed weekly) | ____ |
+| Flow-back (who adds, how often, on which existing meeting; suspected unsafe cases reviewed weekly) | ____ |

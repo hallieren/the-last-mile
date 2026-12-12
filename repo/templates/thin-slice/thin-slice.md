@@ -21,6 +21,8 @@
 - The five cells must lock together into one readable sentence: "**This user group, making this decision, along this data path, inside this risk boundary, improves this metric.**" Wherever it does not read smoothly is where the cut is not clean.
 - Review it at every milestone (prototype, pilot, launch): check whether any of the Five Ones has quietly become plural.
 
+Anchor & Helm's sentence (for comparison): Linda Marsh's auto claims review team, when deciding for each exception claim whom to chase first and what is missing, works from the merged read-only view of the three reconciled sources, with AI only advising, never touching payout decisions and never sending outbound messages on its own, and improves first-touch handling time for auto exceptions.
+
 Lock-together sentence (write yours in the same form): ____
 
 ---
@@ -29,7 +31,7 @@ Lock-together sentence (write yours in the same form): ____
 
 | Date | Expansion | Proposed By | Rejection Reason (cost, one sentence) | Revival Condition (a checkable event) | Status |
 |------|----------|--------|--------------------------|------------------------|------|
-| | | | | | shelved / revived / abandoned |
+| | | | | | shelved / revived / abandoned / transferred |
 | | | | | | |
 
 **Rules for using this**:

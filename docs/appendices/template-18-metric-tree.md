@@ -59,16 +59,16 @@ One row per metric. **The owner and "action on deviation" columns may not be lef
 
 ### 18.2.2 The Four Retrospective Questions
 
-Go layer by layer. Wherever the fault is located, that is where the repair goes. **Attribution decides the repair path. Attribute it to the wrong layer and the repair fixes the wrong place.**
+Before asking, check whether the model version, the prompt or the rule version changed around the incident. If one did, replay the same batch of claims first. Then go layer by layer in the table's order, ask all four questions every time, and do not stop at the first layer that looks guilty. Wherever the fault is located, that is where the repair goes. **Attribution decides the repair path. Attribute it to the wrong layer and the repair fixes the wrong place.**
 
 | Layer | Test Question | Typical Repair Path |
 |----|----------|--------------|
 | **Model layer** | The input signal was sufficient and the model still judged wrong? | Switch pattern / add a human review gate / lower the decision rights layer |
-| **Data layer** | The input itself was wrong (list not updated, fields distorted, source drift)? | Fix the data + add operating discipline (give the data asset an owner and an update cadence) |
 | **Rule layer** | A rule missing, or the implementation inconsistent with the annotation guide? | Change the rule, release a new dated version of the annotation guide |
 | **Interaction layer** | A person saw it but had no time / no basis / no authority to stop it? | Change the queue design (fix the three oversight questions item by item, Chapter 12) |
+| **Data layer** | The input itself was wrong (list not updated, fields distorted, source drift)? | Fix the data + add operating discipline (give the data asset an owner and an update cadence) |
 
-Note: the table is in definition order of the four layers. For the order of investigation see Chapter 18's four retrospective questions (model → rule → interaction → data).
+The data layer comes last in the order of investigation, not last in likelihood. It is the one most easily skipped.
 
 The attribution walkthrough for Anchor & Helm's misclassification incident: model layer (no usable signal in the input, not a model capability problem); rule layer (implementation consistent with the guide); interaction layer (all three questions pass, the catch succeeded); **data layer hit** (the repair shop list did not cover a newly registered entity). Repair: the list promoted to an operating asset with an owner (monthly update, dated version, config item changeable), not a model swap.
 

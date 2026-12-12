@@ -13,3 +13,7 @@
 | `sample/run-chart.svg` | Sample output: the special cause segment already flagged | Open it in a browser to view |
 
 Data format (cross-directory interface): CSV header `period,value`, defined by this directory and reused by memo-suite. See CONVENTIONS §2.2.
+
+**Check**: run with no arguments, the sample should print "Points 12, baseline median (first 6 points) = 40.8" and "special cause: Week 7–Week 12, 6 points in a row below the median". The sample's first 6 weeks are the baseline. For your own data, pass `--baseline` with your actual number of baseline weeks (Anchor & Helm used 8). With only 4 pilot points the script prints "No special cause signal detected", which is the chapter's Friday "two points short" situation. If the run starts inside the baseline, the change began before launch and cannot be credited to the system.
+
+**Done when**: every row of `metric-tree.md` has a named owner and an action on deviation, with anything you cannot fill marked [TBD] and a person booked to fill it; at least two balancing metrics; `run_chart.py` has run once on your own baseline data.

@@ -20,6 +20,18 @@ One card per candidate use case. Score each question 1–5. **Any score with a b
 | Risk | | |
 | ROI | | |
 
+**Filled example** (Anchor & Helm, the service chatbot. The CSV version is `repo/templates/five-questions/sample/chatbot.csv`):
+
+| Question | Score (1–5) | Evidence (numbers / users' own words / data samples) |
+|---|---|---|
+| Pain | 3 | Call volume is climbing, but complaints cluster on "nobody tells me where it is stuck," a downstream symptom of the exceptions backlog; the inquiry share has not been broken out |
+| Data | 1 | The claim status field lies (minute 35 of the MVP, first line of the friction log); no standard-answer library exists |
+| Decision | 2 | Real-time customer replies; there is no standard-answer library and no human review before sending, so a backstop cannot land |
+| Risk | 1 | Worst single output, imagined: "Your loss assessment payment is expected within three business days." Goes straight to the customer and cannot be taken back |
+| ROI | 3 | Call cost can be computed, the slice the chatbot would save cannot, and nobody has confirmed owning the bill |
+
+Lowest score 1, eliminated. Re-evaluation condition, re-measure the call mix after exception handling is cured, and the standard-answer library gets built. Note that the evidence column holds no adjectives.
+
 ### Question 1 · Pain
 
 **Test question.** Whose action is bleeding? Is the bleed rate (loss per unit of time, hours, complaints, fines, churn) measurable? The implication follow-up. If it goes unfixed for three months, what happens? Who suffers?
@@ -27,7 +39,7 @@ One card per candidate use case. Score each question 1–5. **Any score with a b
 | Score | Anchor |
 |----|------|
 | 5 | A specific person + a specific action + a measured bleed rate; leave it and someone keeps taking blame or paying out |
-| 3 | The pain is real, but the bleed rate has not been measured. Measure it first, then come back and score |
+| 3 | The pain is real, but the bleed rate has not been measured, or the leverage sits upstream. A conditional pass, with the measuring action and its deadline written down |
 | 1 | Cannot name the person or the action; or after the follow-up "what happens if it is not fixed," the answer is "not much" |
 
 **What the evidence column requires.** Users' own words / ticket volume / waiting time / complaint records. "Everyone feels that way" is not allowed.
@@ -85,29 +97,27 @@ One card per candidate use case. Score each question 1–5. **Any score with a b
 
 ## 7.2 Elimination Table
 
-All candidates summarized on one table:
+All candidates summarized on one table (this is the table `onepager.py` prints):
 
-| Candidate | Proposed By | Proposer's Rank / Does He Control Your Budget | Pain | Data | Decision | Risk | ROI | Lowest Score (Which Question) | Conclusion | Referral Route (Fill In When the Conclusion Is Elimination) | Condition / Re-evaluation Condition (Who Rechecks It, at Which Standing Meeting) |
-|------|--------|--------------------------------|------|------|----------|------|-----|------------------|------|------------------------------|----------------------------------------|
-| | | | | | | | | | Winner (conditional) / Eliminated / Needs more evidence | Refer to a standard tool / Refer to self-serve / Refer to an outside purchase (with ops ownership) | |
+| Candidate | Proposed By | Pain | Data | Decision | Risk | ROI | Lowest Score (Which Question) | Conclusion | Condition / Re-evaluation Condition |
+|------|--------|------|------|----------|------|-----|------------------|------|------------------|
+| | | | | | | | | Winner (conditional) / Eliminated | |
 
-**Seven hard rules:**
+**Five hard rules:**
 
-1. **Any question scoring ≤2 is eliminated outright.** No weighting, no averaging, no "considering it in the round." The five questions stand in a multiplying relationship. One factor close to zero makes the product zero whatever it multiplies. Wherever you see a "weighted total" row, delete it.
+1. **Any question scoring ≤2 is eliminated outright.** No weighting, no averaging, no "considering it in the round." Wherever you see a "weighted total" row, delete it.
 2. **A 3 = a conditional pass.** The condition (what evidence to add, what validation to run) goes into the table with a deadline. Not met by the deadline, it drops to 2.
-3. **Elimination ≠ never.** Every eliminated candidate gets one line of re-evaluation condition, what evidence, if it appears, makes it worth running the five questions again. A team running intake for several departments can also give the re-evaluation condition a recheck owner and a place to be rechecked (optional). Writing it down is not the same as being remembered, and a re-evaluation condition nobody rechecks is a politely worded permanent refusal. The default is to hang the elimination table on the team's quarterly ask review and read it out each quarter. "Not now" needs an exit before elimination can be enforced at all.
+3. **Elimination ≠ never.** Every eliminated candidate gets one line of re-evaluation condition, what evidence, if it appears, makes it worth running the five questions again. Hang the elimination table on the team's quarterly ask review and read it out each quarter. A re-evaluation condition nobody rechecks is a politely worded permanent refusal.
 4. **The evidence column is all that counts.** In 7.1, any score with a blank evidence column is treated as a 2. Imagined scores are this table's most common forgery.
 5. **Eliminating everything is a legitimate result.** Write the conclusion as "back to discovery to find an opportunity," not "loosen the standard and screen again."
-6. **Do not mix the scales.** This table's 1–5 screens opportunities (you are the scorer, the logic is finding the weakest link). The Field MVP's pass / concern / unsafe / useless is for real users testing a single output. The two scales are not interchangeable.
-7. **Elimination needs an exit (optional, for a team running intake for several departments).** Every row concluding in elimination also gets a referral route, refer it to a standard tool, refer it to self-serve, or refer it to an outside purchase with ops ownership written down. Leave it blank and the one who feeds it from then on is you.
 
 **Worked example** (the three Anchor & Helm candidates, the full working is in Chapter 7):
 
-| Candidate | Proposed By | Proposer's Rank / Does He Control Your Budget | Pain | Data | Decision | Risk | ROI | Lowest Score (Which Question) | Conclusion | Referral Route | Condition / Re-evaluation Condition |
-|------|--------|--------------------------------|------|------|----------|------|-----|------------------|------|----------|------------------|
-| Service chatbot | The board (forwarded by Grant Whitmore) | Top level, does not directly control your team's schedule | 3 | 1 | 2 | 1 | 3 | 1 (Data / Risk) | Eliminated | / (none of the three ready-made routes applies, gather evidence first) | Re-measure the call mix after exception handling is cured; the standard-answer library gets built (recheck owner, you; where, the team's quarterly ask review) |
-| Automated monthly reports | Kevin Doyle | Business unit head, does not control your team's budget | 1 | 3 | 4 | 4 | 2 | 1 (Pain) | Eliminated | Refer to self-serve (turned into a favor done in passing, forty minutes' worth) | No project approval (recheck owner, you; where, the team's quarterly ask review) |
-| Exceptions action queue | The Field MVP readout | Not applicable (produced inside the team, not an individual's proposal) | 5 | 3 | 4 | 4 | 4 | 3 (Data, conditional) | Winner | / | Finish reconciling the core system against actual progress during discovery (recheck owner, you; where, a precondition for pilot launch) |
+| Candidate | Proposed By | Pain | Data | Decision | Risk | ROI | Lowest Score (Which Question) | Conclusion | Condition / Re-evaluation Condition |
+|------|--------|------|------|----------|------|-----|------------------|------|------------------|
+| Service chatbot | The board (forwarded by Grant Whitmore) | 3 | 1 | 2 | 1 | 3 | 1 (Data / Risk) | Eliminated | Re-measure the call mix after exception handling is cured; the standard-answer library gets built |
+| Automated monthly reports | Kevin Doyle | 1 | 3 | 4 | 4 | 2 | 1 (Pain) | Eliminated | No project, turned into a favor done in passing (forty minutes' worth) |
+| Exceptions action queue | The Field MVP readout | 5 | 3 | 4 | 4 | 4 | 3 (Data, conditional) | Winner (conditional) | Finish reconciling the core system's status against actual progress during discovery, met before the pilot starts |
 
 ---
 
@@ -129,22 +139,26 @@ For each eliminated candidate, three lines.
 Next step. The winning candidate's time box, the data access and staffing it needs
         (this column is the input to the charter negotiation, see Chapter 4).
 
-Opportunity cost, the other things this team is not doing because of it (the candidates ranked behind, which row each is stuck on, which quarter each waits for, written for the sponsor and for the department that ranked behind).
+(Optional) Opportunity cost. The candidates ranked behind, which row each is stuck on, which quarter each waits for.
 ```
 
 **Facilitation rules:**
 
-- **Language.** Do not say "I do not recommend it." Say "the evidence says not yet." A position gets haggled over, and evidence can only be rebutted by better evidence.
-- **When eliminating an executive's proposal.** Let the table speak and read only the evidence column, and give him one sentence he can repeat upward (example, "treat the source of the calls first, and the foundation for service automation gets laid along the way"). What he needs is not to be persuaded. It is a reason he can pass on.
+- **Say "the evidence says not yet," not "I do not recommend it."** Read only the evidence column. When eliminating an executive's proposal, also give him one sentence he can repeat upward (example, "treat the source of the calls first, and the foundation for service automation gets laid along the way").
 - **Say it in person. Do not fire the table off by email.** Eliminating someone's idea is a trust event, not an information transfer (Chapter 5).
-- **One page, no more**, and the most an attachment may be is the 7.1 scorecard itself.
-- File the elimination table after the report. An internal elimination table has to live for years, not three months, so when the subject comes back up, what you open is the evidence and the re-evaluation condition from the time, not your memory.
+- **One page, no more**, and the most an attachment may be is the 7.1 scorecard. File the elimination table afterward, so when the subject comes back up you open the evidence from the time, not your memory.
 
 ---
 
-## 7.4 Optional: Cross-Department Ranking
+## 7.4 Optional: When You Run Intake for Several Departments
 
-Optional. Use it only when you run intake for several departments and two candidates both passed 7.2 in the same quarter. A single project does not need it.
+A single project does not need this. Skip it.
+
+**Referral route.** For every row concluding in elimination, write where it goes instead, a standard tool, self-serve, or an outside purchase with ops ownership written down. Leave it blank and the one who feeds it from then on is you.
+
+**Recheck owner.** Give each re-evaluation condition a person and a place to recheck it (example, you, at the team's quarterly ask review).
+
+**Cross-department ranking.** When two candidates both passed 7.2 in the same quarter, use these three rows to set the order:
 
 | Dimension | Question | How the Order Gets Set |
 |---|---|---|

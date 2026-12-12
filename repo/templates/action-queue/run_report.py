@@ -32,6 +32,8 @@ def main():
     ap.add_argument("--db", default=":memory:",
                     help="SQLite file path (default is an in-memory database, discarded when the run ends)")
     args = ap.parse_args()
+    if args.db != ":memory:" and pathlib.Path(args.db).exists():
+        ap.error(f"{args.db} already exists, use a new file name or delete it first (the sample rows would collide with the old ones)")
 
     con = sqlite3.connect(args.db)
     con.executescript((HERE / "schema.sql").read_text(encoding="utf-8"))

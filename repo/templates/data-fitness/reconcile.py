@@ -13,7 +13,7 @@ parser.add_argument("file", nargs="?", default=str(pathlib.Path(__file__).parent
 args = parser.parse_args()
 
 with open(args.file, encoding="utf-8-sig") as f:
-    rows = list(csv.DictReader(f))
+    rows = [r for r in csv.DictReader(f) if r["claim_id"].strip()]  # skip the blank template's instruction row
 assert rows, f"no records in {args.file}"
 
 bad = []

@@ -1,7 +1,7 @@
 # Template 21 · Adoption Plan, Super-user Agreement, Operating Cadence Sheet
 
 > Companion chapter(s): Chapter 21. The three tools are in order of use. Do the plan first (21.1), then sign the agreement with your first super-user (21.2), and last lay the cadence into the calendar (21.3).
-> When to use: Use when usage after launch falls short of what the kill criteria require.
+> When to use: Fill in 21.1 through 21.3 once the system is in production and before it spreads to more teams. When usage after launch falls short of what the kill criteria require, come back and check with the 21.1 three checks and Chapter 21's "where you are stuck" table.
 > License: Every template in this book may be modified freely and used in your work, no attribution needed.
 
 ## 21.1 Adoption Plan Template (One Row Per Mechanism)

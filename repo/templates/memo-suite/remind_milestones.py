@@ -22,9 +22,9 @@ for r in csv.DictReader(open(a.csv_path, encoding="utf-8-sig")):
     due = meet - datetime.timedelta(days=2)
     left = (due - today).days
     if left < 0:
-        state = f"! {-left} days past the delivery deadline"
+        state = f"! {-left} day(s) past the delivery deadline"
     elif left == 0:
         state = "→ must go out today"
     else:
-        state = f"{left} days left"
+        state = f"{left} day(s) left"
     print(f'{r["memo"]:<8}| {r["meeting"]} ({meet}): delivery deadline {due} (48 hours before the meeting), {state}')

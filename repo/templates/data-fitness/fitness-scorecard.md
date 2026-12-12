@@ -21,3 +21,5 @@ Data source: ____ Target action: ____ Scored by: ____ Score date: ____ (fitness 
 - "Unknown" is not a middle state. It is the polite way of writing fail. A launch decision treats it as fail.
 - exists and accessible are the two cheapest rungs, and an organizational assurance or a successful demo proves only this far.
 - validated has no shortcut. It goes only through the three-way reconciliation in 9.3.
+- Where you stop decides the next step. Stuck at exists, ask the front line where else they record it outside the system. accessible, get the business owner to push the approval. interpretable, write a value dictionary or hold an alignment meeting. timely, swap to a faster source. traceable, fix the join key or demote the signal. validated, run the 9.3 reconciliation. actionable, trial-run the target action on a small scale.
+- For a filled side-by-side example, see Template 9.5.

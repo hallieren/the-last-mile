@@ -19,11 +19,12 @@ Conclusion: [continue / narrow / redirect / get more data / stop] (one sentence 
 4. Unvalidated hypotheses: what this MVP did not cover (synthetic data → data feasibility unvalidated, mandatory)
 
 5. Recommended next step: scope: ____; people needed: ____; data access needed: ____; time box: ____
+   Inside a company add three more: whose schedule gives way: ____; how many people at how many hours a week: ____; by when it gets reassessed: ____
 ```
 
 ## Rules
 
-- [ ] "Stop" is a legitimate conclusion, and a high-return one. You spent two hours saving the company three months.
+- [ ] "Stop" is a legitimate conclusion, and a high-return one. You spent two hours saving the company three months. Stopping goes into the kill register with revival conditions (Chapter 25).
 - [ ] Every conclusion comes with evidence (score numbers, the user's own words). Never write "overall feedback was positive."
 
 ## Appendix Note: Red Line Declaration (Template 0.6, set before 0:00, confirmed in writing with the business side and the risk owner before the clock starts and recorded in this note)

@@ -1,6 +1,6 @@
 candidate,proposed_by,question,score,evidence,condition_or_reevaluation_condition
-exceptions action queue,Field MVP readout,Pain,5,"About six tenths of the waiting time is ""waiting on documents with nobody chasing."" Backed by the review team's own words and ticket volume.",Reconcile the core system against the Excel data during discovery.
-exceptions action queue,Field MVP readout,Data,3,"The data exists, the owner is named, and a sample is in hand, but the core system and the review team's Excel have not been reconciled for trustworthiness.",
-exceptions action queue,Field MVP readout,Decision,4,"Enters at the advise layer (queue ordering). Linda Marsh's team is the backstop, and an error can be overridden on the spot.",
-exceptions action queue,Field MVP readout,Risk,4,"The worst single output is a ranking error, the loss stays inside and can be closed out.",
-exceptions action queue,Field MVP readout,ROI,4,Waiting time × per-claim cost as the conversion. Grant Whitmore is willing to own that bill in his own reporting.,
+exceptions action queue,Field MVP readout,Pain,5,"The first payment cycle runs at 1.6 times the industry average. About six tenths of the waiting time across the ten cases is ""waiting on documents with nobody chasing, stuck with nobody claiming it.""","Finish reconciling the core system's status against actual progress during discovery, met before the pilot starts"
+exceptions action queue,Field MVP readout,Data,3,"The data exists and has a business owner. The ten cases were copied by hand at a screen. The status field is confirmed untrustworthy (first line of the friction log), not yet reconciled.",
+exceptions action queue,Field MVP readout,Decision,4,"Enters at the advise layer (ranking, missing items, next action). Linda Marsh's team is the backstop, every suggestion has a Human Call column, and an error can be overridden on the spot.",
+exceptions action queue,Field MVP readout,Risk,4,"The worst single output is one wrong ranking suggestion being followed. The loss stays inside and can be closed out. Not one word goes outside, and it does not touch payout decisions.",
+exceptions action queue,Field MVP readout,ROI,4,"First-touch handling time converts into reviewer hours, chase calls, and complaint handling cost. Kevin Doyle's operating budget owns that money.",

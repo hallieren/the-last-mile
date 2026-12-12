@@ -2,15 +2,11 @@
 # Machine-readable handoff checklist (Template 22). Flat key: value; the standard library has no YAML parser, so the validation script hand-parses it. Do not add nesting.
 # Sample data comes from the book's Anchor & Helm case (week 25 snapshot: the exception capability test failed and has a rework attached).
 
-# ---- Four owners (22.1.1, one real name per line; an empty name is an alarm) ----
+# ---- The owner sheet's five rows (22.1.1, one real name per line; an empty name is an alarm): two owners + the three AI items ----
 system_owner: Kevin Doyle
 maintenance_owner: claims-ops IT engineer A
 eval_guardian: Linda Marsh
 ai_dependency_owner: Linda Marsh + Kevin Doyle (the younger one runs the replay)
-
-# ---- Three AI handoff items (22.1.2, missing from the traditional IT handoff vocabulary, easiest to miss) ----
-ai_eval_update: Linda Marsh
-ai_model_revalidation: Linda Marsh + Kevin Doyle
 ai_trace_review: Linda Marsh
 
 # ---- Five self-sufficiency capability state machine (22.2): pending / failed / passed

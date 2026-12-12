@@ -13,7 +13,7 @@
 - **Who to book**: the actual user, the person whose daily moves the system will change after launch, not their supervisor. If the supervisor arranges it, name the person explicitly.
 - **Opening script** (three elements: apprentice posture + capped duration + zero-interruption promise):
   > "I would like to sit with you for half a day and watch how you normally handle these claims. I am here to learn. I am not here to evaluate you, and I am not here to sell a system. Work as you normally do, no need to explain anything to me. I will sit to the side and take notes, save my questions, and ask when you have a free moment. I will take at most 30 minutes of your wrap-up time."
-- **When you get rescheduled**: wait, book again, do not escalate to a superior to apply pressure. The reschedule itself is information, and front-line time is the most expensive. The test is the reason, not the count. If the reason changes every time, you are being brushed off and escalation is warranted. If the reason is backlog every time, the place you want to look is exactly where it hurts most, so wait. Consider escalating only after three or more in a row, and when you do, talk about schedule protection, not attitude, and land it in the business-side commitment line of the charter (Chapter 4).
+- **When you get rescheduled**: look at the reason, not the count. If it is backlog every time, wait and book again. Escalate only if the reason changes every time or after three in a row, and then talk about schedule protection, not attitude, and land it in the business-side commitment line of the charter (Chapter 4).
 
 ### Prep Checklist for the Day Before
 
@@ -61,16 +61,25 @@
 
 > friction log (defined in Chapter 0): a running list of friction, "the places where reality and paper do not match." During shadowing it is the main recording tool. After discovery it is the upstream of the data reconciliation checklist and the eval material.
 
-| # | Time | Paper version (what the SOP / system / report says) | Field version (what actually happened) | Type | Follow-up |
-|---|--------|--------------------------------------|----------------------------|------|----------|
-| 1 | | | | data / tool / process / judgment | reconcile / probe / into eval / report risk |
+| # | Time | Paper version (what the SOP / system / report says) | Field version (what actually happened) | Follow-up |
+|---|--------|--------------------------------------|----------------------------|----------|
+| 1 | | | | reconcile / into the flowchart / probe / report risk |
 
-**The four-way type split**:
+**Pick one follow-up per row** (it decides who this line goes to):
 
-- **Data**: a field does not match reality (status "in progress," actually "waiting two weeks for documents") → follow-up is usually reconciliation
-- **Tool**: a workaround tool carries the function of the formal system (Excel is the source of truth) → follow-up is usually bringing it into the data source inventory
-- **Process**: real steps added to, removed from, or changed against the SOP (official 5 steps, actual 14) → goes into the real flowchart
-- **Judgment**: a human judgment that cannot be derived from rules (the ten-second red flag) → switch on the three-layer probe
+- **Reconcile**: a field or system does not match reality, or a workaround tool carries the function of the formal system (status "in progress," actually "waiting two weeks for documents"; Excel is the source of truth) → into the Chapter 9 data source inventory
+- **Into the flowchart**: real steps added to, removed from, or changed against the SOP (official 5 steps, actual 14) → into the real flowchart
+- **Probe**: a human judgment that cannot be derived from rules (the ten-second red flag) → the three-layer probe in the wrap-up window (6.3)
+- **Report risk**: you hit the Chapter 6 reporting red line (data that can be matched to an individual sitting somewhere personal, outbound sending that bypasses approval, using someone else's account, a required record skipped) → tell the person first, then report
+
+**A filled example** (Anchor & Helm, week 3 Wednesday, at Linda's desk, excerpt):
+
+| # | Time | Paper version (what the SOP / system / report says) | Field version (what actually happened) | Follow-up |
+|---|--------|--------------------------------------|----------------------------|----------|
+| 1 | 08:35 | Work in the system's assignment order | Enters new claims one by one into the Excel file on the shared drive, sorts today's order by the sheet's color codes | reconcile |
+| 2 | 09:05 | System shows documents missing | The documents arrived in the inbox long ago, nobody attached them; she searches the claim number, downloads and attaches them, flips the Excel mark from yellow to green | reconcile |
+| 3 | 09:20 | Step 3, "notify for missing documents" | Calls surveyors she knows; for the rest sends a chase email copying the supervisor and adds 1 to the Excel "Chases" column | into the flowchart |
+| 4 | 11:20 | None (the SOP has no such step) | Pauses under ten seconds on a claim and flags it red, "you see enough of them and you know" | probe |
 
 **Recording rules**:
 
@@ -94,7 +103,7 @@
 
 > "That claim just now, you looked at [action 1] first, then went through [action 2], and then you [judgment]. Right?"
 
-- Principle: ask "why" straight out and you get an on-the-spot rationalization or "I can tell at a glance." Replay **the concrete action that just happened** and the person cannot answer with a stock phrase. A stock phrase does not match actions.
+- Principle: ask "why" straight out and you get an on-the-spot rationalization or "I can tell at a glance." Replay **the concrete action that just happened** and a stock phrase does not match actions.
 - Key points: it must be a real instance observed in this session; hypothetical questions ("if one came in that was..., how would you judge it?") are banned throughout the script.
 
 ### Layer Two: Compare, Find the Difference Between Two Similar Claims
@@ -109,7 +118,7 @@
 > "When would you not [judge it this way], no matter how [extreme the indicator]?"
 > "Have you ever [judged it this way] and then found you were wrong? What did you change after that?"
 
-- Principle: the boundary of a rule and its failure cases are the part experts themselves are rarely asked about; "what did you change after that" also digs out the **rule's update mechanism**. That is the key evidence against hardcoding a snapshot.
+- Principle: the boundary of a rule and its failure cases are the part experts themselves are rarely asked about; "what did you change after that" also digs out the **rule's update mechanism**.
 - Key points: when asking for counterexamples the tone is curiosity, not challenge; if the person answers "never been wrong," switch to "when you train new people, what mistake do they make most often on this kind of claim?"
 
 ### Wrap-up: Restate as Rule Sentences, Have the Person Correct Them
@@ -117,6 +126,10 @@
 Write every judgment you dig out in one uniform sentence form:
 
 > **When [observable signal] appears, I [action], because the risk of not doing so is [consequence].** (Boundary: [when it does not apply]; source: [name + date + instance claim number]; stability: stable / changes with [X])
+
+**A filled example** (Linda's rule 5):
+
+> **When** the repair shop is on my list of shops that "come up a lot," **I** flag it red and send it for review, **because the risk of not doing so is** missing inflated claims from the same few shops again and again. (Boundary: dealer service centers and major-intersection claims with a police report are not flagged on this rule; source: Linda, week 3 Wednesday, claim 4471 and the comparison claim from that morning; stability: changes with the list, she crossed one shop off last month; destination: an eval error category in Chapter 11, Human Call kept)
 
 Three disciplines:
 

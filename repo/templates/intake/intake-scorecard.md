@@ -16,7 +16,7 @@ Red line discipline: additions and removals are not decided by a project team vo
 
 ## Step Two: Five-Dimension Scorecard (25.1, Reached Only If No Red Line Triggered)
 
-Scoring rule: 1 to 5, weakest-link logic. Any dimension at 2 or below does not enter the schedule, write a re-evaluation condition instead. A 3 is a conditional pass, with the condition and the deadline written into the table. No weighting, no averaging. The evidence column takes only numbers, users' own words, and samples.
+Scoring rule: 1 to 5, weakest-link logic, no weighting, no averaging. Any dimension at 2 or below means do not take it. It goes into `kill-log.csv`, and what would count as closing that dimension becomes the revival condition. A 3 is a conditional pass, and the condition column takes three things, what is short, who closes it by when, and who re-scores it once it is closed. Everything at 4 or above, take it. The evidence column takes only numbers, users' own words, and samples.
 
 | Dimension | Test Question | Score (1–5) | Evidence (Numbers / Users' Own Words / Samples) | Condition and Deadline (Required at a Score of 3) |
 |------|----------|-----------|------------------------|--------------------------|
@@ -26,6 +26,6 @@ Scoring rule: 1 to 5, weakest-link logic. Any dimension at 2 or below does not e
 | Production path | Do review, oversight, and change discipline get through? Or can only the demo live? | _ | ____ | ____ |
 | Reuse potential | What gets banked into the pattern library? How much cheaper is the second delivery? | _ | ____ | ____ |
 
-**Verdict**: Take it / Take it with conditions (condition and deadline: ____) / Do not take it (goes into `kill-log.csv`, write the revival condition as an event, not a date).
+**Verdict**: Take it / Take it with conditions (what is short, who closes it by when, who re-scores it: ____) / Do not take it (goes into `kill-log.csv`, write the revival condition as an event, not a date).
 
-See Template 25.1 for the Anchor & Helm worked example (full automation, week 28, red lines 1 and 3 triggered first, scoring used only to see the alternative path).
+See Template 25.1 for the Anchor & Helm worked examples. Example one is full automation (week 28, red lines 1 and 3 triggered first, scoring used only to see the alternative path). Example two is estimate assist (two dimensions at 2, not taken, what would close them written as the revival condition).

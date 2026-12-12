@@ -19,6 +19,6 @@ ____
 ## Output Requirements
 
 - Output a Markdown table with columns: `# | Case ID | Current Status | Reason Stuck | Time Waiting | Key Context Fields | Source (real, de-identified / synthetic)`. Add or remove key context fields to fit the scenario, and add one line after the table explaining what you added or removed and why.
-- Follow the case selection rule: 6–7 typical claims + 2–3 edge cases + 1 case "even the front line finds hard." Note after the table which category each case belongs to and why you picked it.
+- Follow the case selection rule: 6–7 typical cases + 2–3 edge cases + 1 case "even the front line finds hard." Note after the table which category each case belongs to and why you picked it.
 - Label the source for every case. If the sample data has fewer than 10 cases, fill the rest with synthetic cases and mark them clearly as "synthetic". Also flag: **all synthetic data = the data feasibility hypothesis is entirely unvalidated, and that must go into the readout memo**.
 - Red line: keep no identifiable customer information. If you find a field that looks like it was not de-identified (a name, an ID number, a phone number, etc.), replace it with a placeholder and list a separate warning.

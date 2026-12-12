@@ -2,7 +2,9 @@
 
 # Deliverer Role Charter (Template 2) · One-Pager
 
-Project: ____ Filled in by: ____ Date: ____ Aligned with sponsor on: ____
+Project: ____ Filled in by: ____ Date: ____ Aligned with manager on: ____ Aligned with sponsor on: ____
+
+Three lines: schedule and review (your manager) ____ people and data (the business side) ____ mandate (the sponsor) ____
 
 ## 1. What I Am Accountable For (and to Which Level)
 
@@ -37,18 +39,17 @@ What I do not promise:
 |----------------|----------------|
 | A one-page sync every week, answer first, bad news said right away | A sponsor who can make the call, 15 minutes a week |
 | Every AI recommendation in the system comes with a reason, can be questioned, and can be overridden by a human | Real users' time (scoring, shadowing, co-building the eval) |
-| I am present during a production incident: response, rollback, post-mortem | De-identified data access and clear data boundaries |
-| I teach your people to run and improve the system, instead of leaving behind a black box | A security / compliance reviewer joins the project team from week 2 |
+| I am present during a production incident, and I teach your people to take over, leaving no black box | A named person to take it over, settled before launch |
 | I say stop when it is time to stop. When the data or the value does not support it, I recommend scaling down or ending it | A consistent way to introduce me (see below); do not call me an "AI expert" |
-| Committed effort is written into the charter, with a monthly report on the fulfillment rate | Named commitment and schedule protection from the business side (a person, hours a week, written into their calendar) |
-| How the handover works is spelled out before launch, with no gap left | Named post-launch ops ownership and on-call arrangements |
+
+Data access, the security review date, both sides' commitments, and ops ownership go in the deployment charter (Template 4), not here.
 
 **Introduction Line** (a repeatable line for the sponsor to introduce you): ____
 (Example: "They are accountable for taking this project from an idea to launched and used, working alongside our people the whole way.")
 
 ## 4. Alignment Record (Template 2.4 Rules)
 
-- [ ] In week 1, book 15 minutes with the sponsor to go through it item by item. Record disagreements on the spot, do not leave a "default agree": ____
+- [ ] In week 1, book your manager first, then the sponsor, 15 minutes each, to go through it item by item. Record disagreements on the spot, do not leave a "default agree": ____
 - [ ] This charter is attached ahead of the deployment charter. The charter negotiation takes it as a precondition
 - [ ] When someone falls back on the old mold ("come do a demo," "just build this ask"), cite the matching item and correct it in one sentence. Do not argue, do not escalate it
 - [ ] Review it three times: when the charter is signed (date: ____), before launch (date: ____), and at post-launch ops handoff (date: ____). Confirm the role's center of gravity shift (builder → teacher) explicitly, do not rely on assumed understanding

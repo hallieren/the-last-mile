@@ -37,7 +37,7 @@ One page of body text; the full pre-mortem and the plan attachments are there fo
 
 ## 19.2 Decision Memo / ADR Memo (the Midpoint)
 
-The decision memo is Chapter 13's ADR memo, the midpoint piece of the three-memo system (kickoff at the open / decision at the midpoint / impact at the close). Three tools work together. Fill the template (19.2.1) once at every point where an executive has to call something. Run the self-check list (19.2.2) before sending. Use the anti-pattern table (19.2.3) to diagnose when a memo comes back or gets read with nothing following.
+The decision memo is Chapter 13's ADR memo, the midpoint piece of the three-memo system. Use the anti-pattern table (19.2.3) to diagnose when a memo comes back or gets read with nothing following.
 
 **When to use it**. Any midpoint where an executive has to call something (a plan settled, added investment, a scope change, stay or go after kill criteria trigger). The test is the pyramid apex test. If you can say "who I want and what I want him to call" in one sentence, it is a decision moment.
 
@@ -99,16 +99,14 @@ Rules. Put it the way a non-technical decision maker hears it. Promise no "it wi
 
 Rules. Three at most. Each one is **his** action (call it, approve it, confirm it), not your plan. Dates down to the day. Without this section the memo is a report, not a request.
 
-- **Anchor & Helm example** (the ADR memo in Chapter 13): 1. Call the pilot's scope and start at next Monday's weekly; 2. By next Wednesday, approve the development effort for the merged view, two people from the Digital Center and two from claims-ops IT, six weeks; 3. By next Friday, confirm with Kevin Doyle that Linda's team's 2 hours a week keeps running through the pilot, with the business-side owner confirmed down to a name, and the landing action and the person accountable written out.
+- **Anchor & Helm example** (the ADR memo in Chapter 13): 1. Call the pilot's scope and start at next Monday's weekly, and confirm that the owner of this queue after launch is Kevin Doyle; 2. By next Wednesday, approve the people for the merged view build, two from the Digital Center and two from claims-ops IT, six weeks, and ask Owen Hartley to write those four people's schedule protection into this quarter's plan; 3. By next Friday, confirm with Kevin Doyle that Linda's team's 2 hours a week keeps running during the pilot, with Kevin writing it into the review team's schedule sheet and copying Grant Whitmore.
 
 ### 19.2.2 SCQA Writing Self-Check List (Run It Before Sending)
 
 Ask yourself item by item. Any "no" and you go back and fix it, you do not send:
 
 - [ ] **The pyramid apex test**. Can you say in one sentence what you want him to call? (If you cannot → you have not thought it through, and AI cannot think it through for you)
-- [ ] Is S a fact he already accepts? Does it smuggle in new information that needs arguing?
-- [ ] Does C use the single hardest piece of evidence? Will Q rise in him on its own after reading it?
-- [ ] Is Q his question, or your question with the subject swapped?
+- [ ] Is S a fact he already accepts, with no new information smuggled in? Does C use the single hardest piece of evidence? Is Q his question, not yours with the subject swapped?
 - [ ] Is the conclusion on the first screen? Delete the rest of the body, keep only SCQA plus the conclusion, and does he know what you want?
 - [ ] Do the three pillars cover his three "can I answer for it" questions (why believe it / what does it cost / what happens when it goes wrong)? Are any two of them overlapping?
 - [ ] Is every piece of evidence a verifiable noun? Do "significant," "solid," or "basically" appear?
@@ -116,7 +114,6 @@ Ask yourself item by item. Any "no" and you go back and fix it, you do not send:
 - [ ] AI system item. Is the decision rights boundary drawn in? Are errors put as categories and thresholds, or as one vague accuracy number?
 - [ ] Does the backstop path have specific people and steps? Do the resource reassessment conditions cite the three tiers of resource reassessment (Chapter 4)?
 - [ ] Do all three things carry dates? Are they all his actions?
-- [ ] Is the body inside one page? (attachments unlimited)
 - [ ] The four-minute test. Give it to someone who does not know the project for 4 minutes. Can he repeat back "what is the decision, what is the cost, what happens when it goes wrong"?
 
 ### 19.2.3 Anti-pattern Table
@@ -144,7 +141,7 @@ One page of body text; the full run chart, the incident retrospective record, an
 |----|--------|------|
 | ① SCQA | S = the phase and scope in one sentence / C = the hardest result number (including a missed target) / Q = was it worth it, what next | Write the number straight into C, target hit or missed. A gap you hide ends up found for you by the reader |
 | ② The conclusion in one sentence | Whether the validation holds + which option is recommended | In bold; carries scope and duration |
-| ③ Evidence | The run chart cited + the mechanism explained + the defense's field record | See "run chart citation rules" below |
+| ③ Evidence | The run chart cited + the mechanism explained + the defense's field record + net value and where the hours went | See "run chart citation rules" below. Net value subtracts the running cost per claim (Chapter 16); the business-side owner fills in where the hours went (Chapter 18) |
 | ④ The honest gap | Target number against actual number; attributed to verifiable events; levers started but not run through; a void condition of its own | See "the three parts of an honest gap" below |
 | ⑤ Next-step options | 2–4 of them, each with content / investment / when to choose it | See "option rules" below |
 | ⑥ What I need from you | Call one of the options, with a date and an occasion | Mark the recommendation as "we recommend N" |
@@ -159,6 +156,7 @@ One page of body text; the full run chart, the incident retrospective record, an
 
 - ① C: the North Star finished at -22%, short of the charter's -30%.
 - ③ One piece of evidence, as an example: all eight weekly points below the eight-week baseline median, and "six points on one side" holds. A shift, not fluctuation.
+- ③ The two lines the original memo still owes (Chapter 19): the reduction stated net of running cost per claim; where the freed hours went, filled in by Kevin Doyle, or "not yet known" if it is not settled.
 - ④ The gap: the chase-side people covered only half the stretch and the list's weak-signal prompt went live only in week 15, so neither lever has run a full cycle; void condition = if it stops falling four weeks into the expansion, we go back to option three.
 - ⑤ Options: expand and go deeper (recommended) / start home property (revival condition = "the first extension after the pilot North Star hits target" · exclusive; the -30% target line against -22% today, condition not ripe) / hold and watch (four more weeks, cost = stopping the scale-up just as the levers start working).
 
@@ -170,7 +168,7 @@ One page of body text; the full run chart, the incident retrospective record, an
 - [ ] The expectation management slot is in place. The kickoff has the pre-mortem summary / the decision memo has the decision rights ladder / the impact memo has the honest gap
 - [ ] Numbers match the charter and the run chart, with no orphan numbers (every number traces back to an attachment)
 - [ ] The "I will tell you the moment X shows up" promised in the last memo, has it been honored? (the message that honors it = one line plus one chart, carrying no request)
-- [ ] Is the copy line complete (your manager / the business-side owner / the PMO)? If the investment needed means going over a peer department to ask for people, does that need cross-department administrative coordination, and is it marked?
+- [ ] Is the copy line complete (your manager / the business-side owner / the PMO)? Is every item that needs people from a peer department written under "who gives the word," and does the sponsor know he has to say it?
 
 **Send timing table**:
 
@@ -187,5 +185,5 @@ The shared rule on timing. **Document before meeting.** The executive reads the 
 The companion repo provides (this repository's `repo/` directory):
 
 - [`templates/memo-suite/`](https://github.com/hallieren/the-last-mile/tree/main/repo/templates/memo-suite/): outline scaffolding for the three memos (ADR memo included), with sample prompts that take phase data (charter metrics, run chart, pre-mortem items) and generate draft SCQA and evidence sections; the conclusion sentence is forced to stay empty, because only a person places the apex
-- [`templates/memo-suite/`](https://github.com/hallieren/the-last-mile/tree/main/repo/templates/memo-suite/): the run chart plotting script plus the generator for the one-line "point N" short notice (it takes the metric tree data source of Template 18)
+- [`templates/memo-suite/`](https://github.com/hallieren/the-last-mile/tree/main/repo/templates/memo-suite/): the run chart "N points on one side" check plus the generator for the one-line "point N" short notice (it takes the metric tree data source of Template 18)
 - [`templates/memo-suite/`](https://github.com/hallieren/the-last-mile/tree/main/repo/templates/memo-suite/): a send timing reminder sample, generating the three memos' deadline reminders from the phase calendar (worked back from 48 hours before the meeting)

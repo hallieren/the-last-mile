@@ -7,16 +7,18 @@ Last updated: ____-__-__ (format YYYY-MM-DD, update this line every time)
 
 ## Six-Role Map (Table 5.1)
 
-| Role | Real Name | What They Fear | What They Win | Trust Balance (- / 0 / +) | Contact Plan |
-|------|------|----------|----------|------------------------|----------|
+| Role | Real Name | What They Fear | What They Win | Trust Balance (- / 0 / +) | What to Bring Next Time (What He Wants) |
+|------|------|----------|----------|------------------------|------------------------|
 | Decision-maker | | | | | |
 | Actual user | | | | | |
 | Data owner | | | | | |
 | Risk owner | | | | | |
 | Maintainer | | | | | |
 | Blocker | | | | | |
+| Peer competitor (extra) | | | | | |
+| Predecessor's legacy (extra) | | | | | |
 
-Rules for filling this in: use **real names** (a department name counts as a blank); one person can fill more than one cell, mark repeats with an asterisk (*); **a blank cell is a project risk**, not "no one yet."
+Rules for filling this in: use **real names** (a department name counts as a blank); one person can fill more than one cell, mark repeats with an asterisk (*); **a blank cell is a project risk**, not "no one yet"; the last column holds something useful to him, since contact empty-handed spends trust.
 
 ## Fear/Win Prompt Library (Prompts, Not Answers, Replace Every Line With Field Evidence)
 

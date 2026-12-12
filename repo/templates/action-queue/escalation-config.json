@@ -1,24 +1,24 @@
 {
   "_license": "Companion template from The Last Mile. Modify freely and use at work, no attribution needed.",
-  "_note": "Sample config for the rollup view and exception escalation rules (Template 17.1's two companion pieces, sample data comes from the book's Anchor & Helm case). Escalation thresholds are backed out from how many items a recipient is willing to look at each day (the 'time' leg of the three oversight questions); keep signal categories to three or fewer to avoid alert fatigue.",
+  "_note": "Sample config for the rollup view and exception escalation rules (Template 17.1's two companion pieces, sample data comes from the book's Anchor & Helm case, where Chapter 17 escalates three kinds of signal to the owner, Kevin Doyle). Day-to-day handling stays in the queue. Only exceptions worth interrupting the owner go here. Escalation thresholds are backed out from how many items a recipient is willing to look at each day (the 'time' leg of the three oversight questions); keep signal categories to three or fewer to avoid alert fatigue. daily_max_items null means no cap, so no unsafe event is held back.",
   "aggregate_view": {
     "group_by": ["team", "category", "aging bucket"],
     "drill_down": "Clicking into any number lands on the queue itself. The rollup view is the entrance to the queue, not a parallel big screen."
   },
   "escalation_rules": [
     {
-      "signal_category": "aging exceeded",
-      "condition": { "metric": "business days in queue", "gt": 3 },
-      "recipient": "Linda Marsh (review team lead)",
-      "daily_max_items": 10,
-      "action": "claim and clear same day"
+      "signal_category": "queue aging exceeded",
+      "condition": { "metric": "business days in queue", "gt": 5 },
+      "recipient": "Kevin Doyle (owner)",
+      "daily_max_items": 5,
+      "action": "same day, confirm the blocker with Linda Marsh (review team lead); Kevin steps in when it needs another department"
     },
     {
-      "signal_category": "high risk unaddressed",
-      "condition": { "metric": "business days in queue for risk-flagged items", "gt": 1 },
-      "recipient": "Linda Marsh (review team lead)",
-      "daily_max_items": 5,
-      "action": "escalate to manual review first"
+      "signal_category": "unsafe interception",
+      "condition": { "metric": "unsafe interception events today", "gt": 0 },
+      "recipient": "Kevin Doyle (owner)",
+      "daily_max_items": null,
+      "action": "read the trail the same day and grade it per the runbook (unsafe is P1, Chapter 18)"
     },
     {
       "signal_category": "status in doubt",

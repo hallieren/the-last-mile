@@ -8,7 +8,7 @@
 
 ## 4.1 The Deployment Charter One-Pager (Seven Elements)
 
-> Rules: **one page maximum; you draft it, it gets changed together in the meeting, and both sides sign**. Every cell must be changed by the business side at least once during the contracting meeting. A charter with no business-side fingerprints on it is not an agreement. The charter and the project approval form are two documents. The approval form governs budget and process compliance, the charter governs the work and the expectations.
+> Rules: **one page maximum; you draft it, it gets changed together in the meeting, and both sides sign**. Every cell must be changed by the business side at least once during the contracting meeting. A charter with no business-side fingerprints on it is not an agreement. The charter and the project approval form are two documents. The approval form governs budget and process compliance, the charter governs the work and the expectations. A filled example is the Anchor & Helm charter table in Chapter 4.
 
 ```
 Deployment Charter · [project name]
@@ -69,7 +69,7 @@ Version: v[ ]  Date: [ ]  Drafted by: [ ]  Signed by: [business-side decision-ma
 | [the owner in person] | [the weekly meeting plus a decision response time] | [ ] | [ ] | [ ] |
 | **Your team's commitment and protection conditions** | [you and your team members, x days a week, by name] | [discovery, co-build and handoff] | [from discovery through the completion of handoff] | [countersigned by your manager, stating whose weekly must clear it before anyone is pulled] |
 
-**Self-Check**: This cell left blank = a one-sided love letter. "What you want" (element 1) and "what you are willing to put in" (this element) must be settled in the same room, and if you cannot agree you do not sign. The hours written down have to enter the other side's calendar system, not stay in their wishes. Your team's commitment row cannot be blank either. Your schedule is a resource too, and it only counts once your manager countersigns.
+**Self-Check**: This cell left blank = a one-sided love letter. "What you want" (element 1) and "what you are willing to put in" (this element) must be settled in the same room, and if you cannot agree you do not sign. The hours written down have to enter the other side's calendar system, not stay in their wishes.
 
 ### Element 6, Launch Release Conditions (Tied to the Eval)
 
@@ -82,15 +82,15 @@ Version: v[ ]  Date: [ ]  Drafted by: [ ]  Signed by: [business-side decision-ma
 
 **Self-Check**: Sign the mechanism now, fill in the numbers later. "Release criteria to be determined" is unacceptable. "Release mechanism settled, thresholds per the attachment" is acceptable. How to build the eval spec is in Chapter 11.
 
-### Element 7, Exit and Resource Reassessment Conditions (Three Parties)
+### Element 7, Exit and Resource Reassessment Conditions (Two-Way)
 
 | Direction | Trigger | Action |
 |---|---|---|
+| Either side may propose termination | [e.g., two consecutive evaluation cycles miss the threshold and no workable path to improvement exists] | [raise it at the sponsor weekly; the sponsor makes the call] |
 | The delivery side may call a resource reassessment | [e.g., the business side's promised data access / staffing goes unmet two weeks running] | [three tiers: escalate to the sponsor weekly / the project turns to "awaiting inputs" on the PMO register / your team's people are released and it is recorded openly, see the three tiers of resource reassessment (Chapter 4)] |
 | The business side may call a resource reassessment | [e.g., a key risk event; a change in compliance requirements] | [escalate to the sponsor weekly, where the sponsor decides between cutting scope, going manual, or adding input] |
-| The sponsor may call a re-prioritization | [e.g., a higher-priority project appears; the budget cycle shifts] | [re-place this project in the schedule, and both sides reconfirm the delivery cadence against the new schedule] |
 
-**Self-Check**: All three parties can raise it. A charter written for the business side only is a disclaimer. One written for the delivery side only is a one-sided contract. Inside a company there is no pause card (Chapter 4), salaries get paid either way, so all three rows are about reassessment and re-prioritization, and none of them says who may pause. The function of exit and resource reassessment conditions is to make sure the person who calls a stop does not have to be the villain. The full judgment on kill criteria is in Chapter 14.
+**Self-Check**: Both sides can raise it. A charter written for the business side only is a disclaimer. One written for the delivery side only is a one-sided contract. Inside a company there is no pause card (Chapter 4), salaries get paid either way, so the rows say only who may propose termination and who may call a reassessment, the sponsor makes the call, and none of them says who may pause. The function of exit and resource reassessment conditions is to make sure the person who calls a stop does not have to be the villain. The full judgment on kill criteria is in Chapter 14.
 
 ---
 
@@ -98,7 +98,7 @@ Version: v[ ]  Date: [ ]  Drafted by: [ ]  Signed by: [business-side decision-ma
 
 **Before the meeting** (missing any one item, reschedule):
 - [ ] The decision-maker has confirmed attendance (someone who can settle metrics and commitments on the spot)
-- [ ] The role charter (Template 2) is aligned with the sponsor (say who you are first, then talk about what the project does)
+- [ ] The role charter (Template 2) is aligned with your manager and the sponsor (say who you are first, then talk about what the project does)
 - [ ] The Field MVP evidence pack, the original scoring results, the readout memo, the key data breakdown analysis
 - [ ] The charter draft (all seven elements pre-filled, with the cells you expect to be contested marked)
 - [ ] Extracts of the acceptance and scope wording from any existing project approval form or ticket (if it conflicts with the charter, say so in the meeting and agree how to handle it)
@@ -123,7 +123,7 @@ Version: v[ ]  Date: [ ]  Drafted by: [ ]  Signed by: [business-side decision-ma
 
 ---
 
-The pre-mortem memo below sits in the same template unit as the charter, and not by accident. The pre-mortem is written around the time the charter is signed. Writing down the causes of death the night before signing is a stress test of the seven elements. The causes of death and defenses it lists are the best raw material for element 7's exit conditions (and for the self-checks in every cell). Draft the two documents together and put them in front of the sponsor together, and only then is contracting complete.
+The pre-mortem memo sits here because it is written around the time the charter is signed, and the causes of death it lists are the best raw material for element 7's exit conditions.
 
 > Companion chapter(s): Chapter 1. Write it at project kickoff (around when the charter is signed), 15–30 minutes. The method comes from Gary Klein's pre-mortem (a post-mortem done in advance). This template adapts it for the deliverer's setting.
 
@@ -201,7 +201,7 @@ Item by item:
 4. "Strong support" has no named approver and no date. This is that week 9 email nobody answers.
 5. The commitment cell, "the business department strongly supports this and agreed verbally at its weekly," has no name, no hours, and has entered nobody's calendar system. That is a one-sided love letter.
 6. "Criteria to be determined" is exactly the wording element 6 declares unacceptable. What is acceptable is "the release mechanism is signed, thresholds to follow in the eval spec attachment."
-7. The exit clause is one-way with no trigger condition. That is a disclaimer, not a mechanism for making sure the person who calls a stop does not have to be the villain. Only when all three parties are equal and each trigger condition is written down explicitly do you have workable resource reassessment conditions.
+7. The exit clause is one-way with no trigger condition. That is a disclaimer, not a mechanism for making sure the person who calls a stop does not have to be the villain. Only when it runs both ways and each trigger condition is written down explicitly do you have workable exit and resource reassessment conditions.
 
 ---
 
@@ -209,5 +209,5 @@ Item by item:
 
 The companion repo provides (this repository's `repo/` directory):
 
-- [`templates/deployment-charter/`](https://github.com/hallieren/the-last-mile/tree/main/repo/templates/deployment-charter/): the document scaffolding for this template and the AI prompt script that turns meeting minutes into a charter
+- [`templates/deployment-charter/`](https://github.com/hallieren/the-last-mile/tree/main/repo/templates/deployment-charter/): the document scaffolding for this template and the AI prompt that turns meeting minutes into a charter
 - [`templates/premortem/`](https://github.com/hallieren/the-last-mile/tree/main/repo/templates/premortem/): the pre-mortem facilitation prompt

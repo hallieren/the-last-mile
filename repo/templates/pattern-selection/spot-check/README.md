@@ -10,4 +10,6 @@
 | `spot-check-record.md` | Spot-check record template (sample / verdict / semantic error category columns) | Copy one per spot-check batch, fill it in against the to-check list |
 | `sample/extractions.jsonl` | Sample extraction output that has already passed schema validation (Sample data comes from the book's Anchor & Helm case) | The sampling script's default input |
 
+Run with no arguments, it should report "10 total, sampled 3 (rate=0.3, seed=42)", picking lines 1, 2 and 5, and write the to-check list to `spot-check-list.csv` in the current directory.
+
 The sampling pool should be records that **have already passed schema validation** (format errors are already rejected by `../schema-check/`). The threshold for the semantic error rate and the response action cite the eval spec (Template 11.1.4); this directory does not set its own separate standard.

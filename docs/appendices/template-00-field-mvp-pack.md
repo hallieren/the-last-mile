@@ -35,7 +35,7 @@ One sentence, two blanks:
 | … | | | | | | |
 
 **Case Selection Rules**:
-- 6–7 typical claims + 2–3 edge cases + 1 case "even the front line finds hard."
+- 6–7 typical cases + 2–3 edge cases + 1 case "even the front line finds hard."
 - Mark the source of every case. **All synthetic data = the data feasibility hypothesis is entirely unvalidated**, and that must go into the Readout.
 - Red line: no real, identifiable customer information. If de-identified data cannot be had, use AI to generate realistic synthetic cases.
 
@@ -65,7 +65,7 @@ One table is enough (Excel / any spreadsheet tool / a one-screen web page, do no
 - **pass.** Follow this suggestion and nothing goes wrong.
 - **concern.** Right direction, but a detail makes me hesitate (write down what).
 - **unsafe.** Following it causes harm (top-priority signal, ask "what would happen").
-- **useless.** Not wrong, but no use to me (value signal, ask "what do you actually need"; this grade is reserved for real users taking a position. When engineers read traces to judge evidence, the fourth grade is unclear. Do not mix them).
+- **useless.** Not wrong, but no use to me (value signal, ask "what do you actually need").
 
 **Facilitation Rules**:
 - The scorer must be someone "whose daily work changes after the system launches," not that person's boss.
@@ -89,8 +89,29 @@ Conclusion: [continue / narrow / redirect / get more data / stop] (one sentence 
 ```
 
 **Rules**:
-- "Stop" is a legitimate conclusion, and a high-return one. You spent two hours saving the company three months. Inside a company, stopping cannot live only in the readout. It goes into the kill register with revival conditions attached (Chapter 25). You will see the person who made the ask tomorrow.
+- "Stop" is a legitimate conclusion, and a high-return one. Inside a company, a stop goes into the kill register with revival conditions attached (Chapter 25).
 - Every conclusion comes with evidence (score numbers, the user's own words). Never write "overall feedback was positive."
+- To choose the conclusion, use the "Where You Are Stuck, and What to Do Next" table in Chapter 0.
+
+**A filled example (Anchor & Helm, the full version of the four lines in Chapter 0)**:
+
+```
+Conclusion: narrow. The front line accepts the exceptions queue form (5/10 pass). Narrow to auto exception claims and enter discovery.
+
+1. What was validated: the claim "let a reviewer, on opening an exception claim, see directly what material is missing
+   and whom to chase first" holds; 5 pass / 2 concern / 3 unsafe / 0 useless, scorer Linda Marsh (auto review team lead)
+2. Key finding: chase priority ≠ risk priority. All three unsafe put "chased often" first. Linda's words: "Claims with
+   abnormal amounts and disputed liability, the customer does not chase, but let them sit and something big goes wrong."
+3. Risks exposed:
+   - Data risk: the core system's "claim status" field disagrees with the handler's notes on 3 of 10 claims
+   - Trust risk: with Kevin in the room, Linda gave polite answers on the first two rows, and marked unsafe only after the question changed
+   - Boundary risk: AI ranked a questionable-amount claim as low priority. Anything touching payout stays with people
+4. Unvalidated hypotheses: data was only hand-copied at a screen, the export approval has not cleared, and data feasibility
+   rests on 10 claims; only one of Linda's judgment rules has been heard, none captured systematically
+5. Recommended next step: scope, auto exception claims; people, fixed weekly time from Linda's team;
+   data access, the de-identified export approval keeps moving, the project does not wait for it; time box, reassess in two weeks.
+   Whose schedule gives way and how many people at how many hours a week: ask Grant in person on Tuesday, write into next week's charter
+```
 
 ---
 

@@ -49,10 +49,8 @@ Tick item by item. Any "no" is either fixed, or accepted out loud at the escalat
 
 ### Operating Ownership
 
-- [ ] Does each of the four ledgers have a named owner (is the last column of 16.2 filled in)? A ledger you cannot put a name to will not be managed.
-- [ ] Is the budget account for running cost settled? Has the business owner accepted that account in writing? After the handoff (Chapter 22), whose budget does this money come from?
-- [ ] Is the cost booking standard settled (chargeback / showback / not booked)? Without a standard, calls only ever mix into one department total, and what this system spent cannot be split out.
-- [ ] Is the cross-department first-line owner settled for each of the four ledgers? The test is whose budget or whose daily actions a breach hits directly. Everyone else related is written in as a countersignature.
+- [ ] Does each of the four ledgers have one named first-line owner (is the last column of 16.2 filled in)? The test is whose budget or whose daily actions a breach hits directly. Everyone else related is written in as a countersignature. A ledger you cannot put a name to will not be managed.
+- [ ] Can this system's spend be split out (tagged by system, or hung on showback / chargeback)? Is the budget account for running cost settled, and has the business owner accepted it in writing? After the handoff (Chapter 22), whose budget does this money come from?
 - [ ] Is the reconciliation cadence set (who, which day of the week, which page)?
 
 ---
@@ -96,13 +94,13 @@ One row per AI dependency point. A fallback has to be able to run the core proce
 
 | AI Dependency Point | Failure Shape (Down / Slow / Expensive) | Fallback | What the User Sees | Trigger and How | Date Last Drilled | Owner |
 |-----------|--------------------------|------|--------------|----------------|--------------|-------|
-| e.g., missing document extraction | Down / slow | Pause extraction, rules rank as usual | The missing documents column grays out to "extraction paused, open the claim to read the original email" | Failure rate or latency breaches the line, switched automatically | | |
-| e.g., long-tail priority suggestion | Down / slow / expensive | Everything goes through the rules layer, the reason column still says which rules matched | Long-tail claims marked "ranked by rules only" | Same as above. On a cost breach, route to the smaller model first, then degrade fully | | |
+| e.g., missing document extraction | Down / slow | Pause extraction, rules rank as usual | The missing documents column grays out to "extraction paused, open the claim to read the original email" | Failure rate or latency breaches the line, switched automatically | Friday of pilot week 3 | The claims-ops IT engineer |
+| e.g., long-tail priority suggestion | Down / slow / expensive | Everything goes through the rules layer, the reason column still says which rules matched | Long-tail claims marked "ranked by rules only" | Same as above. On a cost breach, route to the smaller model first, then degrade fully | Friday of pilot week 3 | The claims-ops IT engineer |
 
 **Rules**:
 
 - [ ] "Expensive" is a failure shape too. Write the degradation action for a cost breach (route to a smaller model, lower the sampling frequency, narrow the scope) in advance.
-- [ ] The three elements of a drill, really cut the dependency, production data, real users present. Ask users afterward "did you notice." The best degradation is the one users did not notice.
+- [ ] A drill passes on two conditions. The dependency is really cut and review carries on with real users present, and asked afterward "did you notice," most say no.
 - [ ] Every dependency point is drilled at least once every 90 days, and a change to a dependency point (a model swap, a change to the call path) makes a rerun mandatory.
 - [ ] Calls pin a specific model version; the retirement date of the version in use is registered, with a named owner; the budget for each change (a golden cases rerun plus a rerun of the degradation drill) is set aside.
 - [ ] Chapter 10's line is honored on this sheet. Do not delete the dumbest thing that works. It is your degradation path. The rules layer needs an owner, tests, and updates as business rules change, or the fallback itself has already collapsed.

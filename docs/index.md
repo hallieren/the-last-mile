@@ -16,23 +16,34 @@ Written for the people inside a company who are accountable for taking an AI pro
 
 | Who You Are | Entry Point |
 |--------|------|
-| An AI deliverer inside a company | Chapters 0 to 2, then straight into Part II (Chapter 4); if the project is on fire, check the table below first |
+| An AI deliverer inside a company | Chapters 0 to 2, then straight into Part II (Chapter 4); if the project is stuck, check the table below first |
 | A reader who does not build (business-side owner, digital transformation lead) | Chapters 0, 1, 2, 4, 5, 7, 8, 14, 19, 20, 21, 22, 25; read Chapters 9, 10, 11, 16 together with an engineering colleague |
 | A manager running a delivery team | Chapters 0, 14, 22, 23, 25 plus all 24 templates; the minimum pack for a new hire is Chapters 0, 9, 12 |
 | An engineer who wants to move into this work | Chapters 0 → 1 → 2 → 3 → 26, then section 3.9 of Template 3 (an internal cross-department project is the proving ground; how to word your resume, plus an interview-question-to-chapter index) |
 | Vendor-side FDE / delivery engineer | Read the [Vendor Crosswalk](appendices/internal-fde-mapping.md) first, then follow the first row; Chapters 4, 14, 15, 22, 23, 26 each carry a "Vendor View" sidebar |
 
-## Project on Fire? Look Here
+## Where You Are Stuck, and What to Do Next
 
-| Symptom | Go To |
-|------|------|
-| Data will not come out / access deadlock | Chapters 5, 9 |
-| Pilot stuck in place | Chapter 14 |
-| Nobody uses the system | Chapters 20, 21 |
-| Not sure whether to stop | Chapter 25 |
-| An executive wants one page | Chapter 19 plus Template 19 |
-| Costs out of control | Chapter 16 |
-| Handoff will not hand off | Chapter 22 plus Template 22 |
+Find where the project sits on the outcome ladder, then look up the signal you see. Each row gives only the first step. The detail is in that chapter's "where you are stuck" section or its Chapter Kit.
+
+| Position | The Signal You See | Next Step | Chapter |
+|---|---|---|---|
+| Opening | The ask is one sentence, "build an AI assistant" | Build a Field MVP inside 48 hours and have real users score it line by line | 0 |
+| Opening | Not sure whether to take this on | Rule on it with the intake rubric's five scores and three red lines, before any demo | 25 |
+| Before L0 | The business side nodded, but nobody has said what success is or who supplies people | Run a 60-minute contracting meeting and sign a one-page charter | 4 |
+| Before L0 | The data will not come out, access is deadlocked | Find the named owner and ask for a read-only view in their language of power | 5, 9 |
+| Before L0 | Many candidate use cases, each with a fan | Score them on the five questions; the weakest score decides | 7 |
+| L0 to L1 | The scope keeps growing | Cut a thin slice with the Five Ones; new proposals go to the scope decision log | 8 |
+| L0 to L1 | Someone wants multi-agent or fine-tuning | Pick the dumbest pattern that works; upgrades need eval evidence | 10 |
+| L0 to L1 | Nobody can say what accuracy counts as a pass | Label golden cases with real users and set thresholds per category | 11 |
+| L0 to L1 | Security or compliance review will not clear | Run a constraint interview in week 2 and build what the signers need into the design | 12 |
+| L1 | The pilot neither stops nor moves up | Write kill criteria and rule with the three gates | 14 |
+| L1 to L2 | Cost or latency out of control | Set up the four ledgers of the run budget, one owner each | 16 |
+| L1 to L2 | Cannot say whether the system is improving | A metric tree plus a run chart on an eight-week baseline | 18 |
+| L2 to L3 | Launched and nobody uses it, or someone attacks it in public | Decode which kind of resistance it is, then find where the adoption curve drops | 20, 21 |
+| Any time | An executive wants one page | Pick the kickoff, decision or impact memo by the moment | 19 |
+| L3 to L4 | The handoff will not hand off, alerts still find you | Run the five self-sufficiency tests and put a named owner on each item | 22 |
+| After L3 | An executive asks for full automation | The three steps of saying no, and a line in the kill register | 25 |
 
 ## If You Can Only Do Seven Things
 
@@ -170,7 +181,7 @@ Clone https://github.com/hallieren/the-last-mile, read repo/README.md and repo/C
 then under repo/ run python3 templates/self-assessment/radar.py and python3 templates/eval-spec/run_eval.py,
 using the built-in sample data to verify the scripts run as is, and show me the output verbatim. Python 3.9+, zero third-party dependencies, do not install any packages.
 If any command errors, stop and show me the output.
-Everything I paste is de-identified. If you see what looks like a real name, ID number or phone number, stop and tell me.
+Everything I paste is de-identified. People appear as code names or job titles, and I swap in real names locally at the end. If you see what looks like a real name, ID number or phone number, stop and tell me.
 ```
 
 Every chapter's "Next Monday" section is followed by a "let an agent get you started" block aimed at that chapter's actions. An agent can also read the whole book: [llms.txt](llms.txt) is the index, [llms-full.txt](llms-full.txt) is the full text. For offline reading there is the [EPUB](the-last-mile.epub).

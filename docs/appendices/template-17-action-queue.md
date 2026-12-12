@@ -6,42 +6,38 @@
 
 ## 17.1 Action Queue Column Structure Checklist
 
-**Design rule**: The column structure is the projection of the four layers of the decision rights boundary (Template 8.2). Layers AI owns get columns, layers people own get columns, and the red line layer **gets no column**. Go through column by column, and for each answer "which layer, who writes, who consumes." Longer design points move to numbered notes below the table, and the table keeps a phrase.
+**Do the three-question translation first** (Chapter 17, Next Monday item 2). Take the metric you display most often and ask three questions. You see the change, then what? Who handles it? How does he know which to handle first? If you cannot fill all three, do not design the queue yet. Here is the filled version from Anchor & Helm.
+
+| Metric | Owner | Next Action | Reason |
+|------|-------|--------|------|
+| Auto exceptions backlog | Team lead Linda Marsh, who assigns to reviewers on her team | Handle first the claims with a risk signal that have waited more than 3 business days | Each row lists the missing items and the source of the risk signal |
+
+**Design rule**: The column structure is the projection of the four layers of the decision rights boundary (Template 8.2). Layers AI owns get columns, layers people own get columns, and the red line layer **gets no column**. Go through column by column, and for each answer "which layer, who writes, who consumes."
 
 | Layer | Column | Who Writes | Who Consumes | Design Point |
 |----|----|--------|--------|----------|
 | Sense | Claim ID / business primary key | System | Everyone | Matches the source system's primary key, can be traced back |
-| Sense | Reason stuck / missing item | AI extraction | Handler | Output can be checked (note 1) |
+| Sense | Reason stuck / missing item | AI extraction | Handler | Output can be checked. This is where the LLM belongs (Chapter 10) |
 | Sense | Days waiting / aging flag | System | Handler, escalation rules | Counted in business days, not calendar days |
-| Sense | Risk signal | Rules + AI | Handler | Signal traceable to its source (note 2) |
-| Sense | Status-in-doubt flag | Reconciliation logic | Handler, owner | Lights up on mismatch (note 3) |
-| Advise | Suggested priority | Rules + AI | Handler | Chase ≠ risk (note 4) |
-| Advise | Suggested next action | Rules + AI | Handler | Starts with a verb, executable (note 5) |
-| Advise | Reason | Rules + AI | Handler | The "ability" of the three questions (note 6) |
-| Act | Owner | Pick up / assign | Everyone | Real name, never blank (note 7) |
-| Act | Human Call | Handler | Trail, downstream actions | The "authority" of the three questions (note 8) |
-| Decide | **(no column)** | / | / | The physical form of the red line (note 9) |
+| Sense | Risk signal | Rules + AI | Handler | Every signal traces to a source rule or model version |
+| Sense | Status-in-doubt flag | Reconciliation logic | Handler, owner | Lights up when the source system and the source of truth disagree (Chapter 9) |
+| Advise | Suggested priority | Rules + AI | Handler | Ranked by the front line's real trade-offs, chase ≠ risk. The "time" of the three questions |
+| Advise | Suggested next action | Rules + AI | Handler | Starts with a verb, executable as is. Outbound sending produces a draft only |
+| Advise | Reason | Rules + AI | Handler | The information for judging right or wrong is in the same row. The "ability" of the three questions |
+| Act | Owner | Pick up / assign | Everyone | A named person, never blank (note) |
+| Act | Human Call | Handler | Trail, downstream actions | Without this column the system takes no action. The "authority" of the three questions |
+| Decide | **(no column)** | / | / | The payout decision has no place on the table. This is the physical form of the red line |
 
-**Design point notes**:
-
-1. Output can be checked. Put the LLM where its output can be checked (Chapter 10).
-2. Every signal traces to a source rule or model version.
-3. Lights up when the source system and the source of truth disagree (the in-row form of Chapter 9's status-in-doubt list).
-4. The ranking logic eats the front line's real trade-offs. Chase ≠ risk.
-5. Starts with a verb and can be executed directly. Outbound sending actions produce a draft only.
-6. The "ability" of the three oversight questions. The information for judging right or wrong is in the same row.
-7. Must be a named person, with the basis for assignment written down, one of SOP clause / job responsibility / supervisor assignment. Blank equals failure mode 2 (suggestions left hanging, a suggestion with no responsible person is not a suggestion).
-8. The "authority" of the three oversight questions. Without this column the system takes no action.
-9. The physical form of the red line. The payout decision has no place on the table.
+Note: write down the basis for assignment, one of SOP clause, job responsibility, or supervisor assignment. Blank equals failure mode 2, suggestions left hanging.
 
 **Two companion pieces** (Chapter 17, At Anchor & Helm):
 
-- **Rollup view**: a page of numbers summed by team / category / aging, where every number clicks through to the queue itself. It is the entrance to the queue, not a parallel big screen.
+- **Rollup view**: a page of numbers summed by team / category / aging, where every number clicks through to the queue itself, never a parallel big screen.
 - **Exception escalation rules**: set how many rows the recipient is willing to look at per day (the "time" of the three oversight questions), then derive the escalation thresholds backward. Keep signal categories to three or fewer, against alert fatigue.
 
 ## 17.2 Decision Trail Schema
 
-**Guiding principle**: **Suggestions and facts are stored separately**. The fact table records only the world and what people did. The suggestion table is append-only, never updated, and not one word of AI output is written back to the source (Chapter 9's trail form, turned into a schema). Fields align item for item with Chapter 12's "six end-to-end decision trail fields."
+**Guiding principle**: **Suggestions and facts are stored separately**. The fact table records only the world and what people did. The suggestion table is append-only, never updated, and not one word of AI output is written back to the source. The first seven rows expand Chapter 12's "six end-to-end decision trail fields" (Human Call and decider take two rows), plus the reason code.
 
 | Field | Content | Aligns With |
 |------|------|------|
@@ -49,7 +45,7 @@
 | Rule / model version | Version number of the rule hit, model and prompt version | Based on what |
 | Suggestion content | Priority + next action | What it said |
 | Reason | The reason sentence shown to the handler, stored as is | What it said |
-| Human Call | accept / override / hold | Who made the call |
+| Human Call | accept / override | Who made the call |
 | Decider | Real name, inherited from the source system identity | Who made the call |
 | Timestamp | Suggestion time + decision time, both | When |
 | **Reason code** | Required on override: enumerated value + optional note | Loop entrance |
@@ -75,9 +71,9 @@
 |------|------|---------------------|
 | **Absorbed** | Pure information hauling: find, copy, move, watch | Scan new claims, enter into the sheet, the Tuesday and Thursday manual filter of overdue claims |
 | **Transformed** | Information hauling + human confirmation: the system does the first half, the person does the second | Pre-generated missing list reviewed by a person, drafted chase sent by a person |
-| **Kept** | Judgment and relationships: persuade, coordinate, decide | Calling the surveyor, backing up Excel before leaving |
+| **Kept** | Judgment and relationships, or a step the front line has not yet trusted the system with | Calling the surveyor, backing up Excel before leaving |
 
-Template table:
+Template table (the filled example is Chapter 17's fourteen-step table):
 
 | # | Real Step (Before) | Where It Goes | After Form | Notes (Red Line / Dependency) |
 |---|--------------------|------|-----------|---------------------|
@@ -93,6 +89,4 @@ Template table:
 
 The companion repo provides (this repository's `repo/` directory):
 
-- [`templates/action-queue/`](https://github.com/hallieren/the-last-mile/tree/main/repo/templates/action-queue/): trail table DDL (fact table / suggestion table split) + sample reason code enumeration config
-- [`templates/action-queue/`](https://github.com/hallieren/the-last-mile/tree/main/repo/templates/action-queue/): sample weekly report query splitting the override rate by category
-- [`templates/action-queue/`](https://github.com/hallieren/the-last-mile/tree/main/repo/templates/action-queue/): sample config for the rollup view and escalation rules (thresholds, recipients, signal categories)
+- [`templates/action-queue/`](https://github.com/hallieren/the-last-mile/tree/main/repo/templates/action-queue/): DDL for the three trail tables (suggestions, human decisions, actions), sample reason codes, a weekly query splitting the override rate by category, and sample config for the rollup view and escalation rules

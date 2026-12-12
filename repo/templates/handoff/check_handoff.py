@@ -19,8 +19,7 @@ def load(path):
 
 NAMES = {"system_owner": "the system owner", "maintenance_owner": "the maintenance owner",
          "eval_guardian": "the eval guardian", "ai_dependency_owner": "the AI dependency owner",
-         "ai_eval_update": "AI: ongoing eval upkeep",
-         "ai_model_revalidation": "AI: model/dependency change revalidation", "ai_trace_review": "AI: decision trail review"}
+         "ai_trace_review": "the decision trail review owner"}
 CAPS = {"run": "run", "config": "configure", "exception": "exceptions", "evolve": "evolve", "teach": "teach"}
 
 p = argparse.ArgumentParser(
@@ -49,4 +48,4 @@ print(f"Five capabilities: {passed}/5 passed; response window closes {d.get('win
 if alarms:
     print(*alarms, sep="\n")
     sys.exit(1)
-print("PASS: all four owners and the three AI items are named, and every failed item has a rework action and a retest date attached.")
+print("PASS: all five rows of the owner sheet are named, and every failed item has a rework action and a retest date attached.")

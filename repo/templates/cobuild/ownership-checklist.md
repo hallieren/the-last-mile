@@ -32,7 +32,7 @@ Fill-in order is disciplined: fill "maintainer after handoff" first, then work b
 
 Anchor & Helm sample fill-in (Template 15.1.5, the week-9 signed version): the extraction pipeline, maintained by claims-ops IT / led by claims-ops IT / paired with the Digital Center; the queue core, maintained by claims-ops IT (longer term) / led by the Digital Center / paired with claims-ops IT; the merged view, led by the Digital Center, with lead-writer rights handed over before handoff; rules and de-identification as configuration, led by claims-ops IT.
 
-## 3. Health Self-Check (Three Numbers Every Beat, Template 15.2.3)
+## 3. Health Self-Check (Three Numbers Every Beat, Template 15.2.2)
 
 - [ ] The receiving side's engineers' share of commits (should rise)
 - [ ] Number of modules your team still holds gatekeeping rights on (should fall)

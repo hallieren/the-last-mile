@@ -5,20 +5,20 @@
 
 Recorded by: ____ Date: ____ Subject observed: ____ (actual user, real name) Occasion: ____
 
-| # | Time | Paper version (what the SOP / system / report says) | Field version (what actually happened) | Type | Follow-up |
-|---|--------|--------------------------------------|----------------------------|------|----------|
-| 1 | | | | | |
-| 2 | | | | | |
-| 3 | | | | | |
+| # | Time | Paper version (what the SOP / system / report says) | Field version (what actually happened) | Follow-up |
+|---|--------|--------------------------------------|----------------------------|----------|
+| 1 | | | | |
+| 2 | | | | |
+| 3 | | | | |
 
-**The four-way type split** (pick one per row):
+**Pick one follow-up per row** (it decides who this line goes to):
 
-- **Data**: a field does not match reality (status "in progress," actually "waiting two weeks for documents") → follow-up is usually reconciliation
-- **Tool**: a workaround tool carries the function of the formal system (Excel is the source of truth) → follow-up is usually bringing it into the data source inventory
-- **Process**: real steps added to, removed from, or changed against the SOP (official 5 steps, actual 14) → goes into the real flowchart
-- **Judgment**: a human judgment that cannot be derived from rules (the ten-second red flag) → switch on the three-layer probe (6.3)
+- **Reconcile**: a field or system does not match reality, or a workaround tool carries the function of the formal system (status "in progress," actually "waiting two weeks for documents"; Excel is the source of truth) → into the data source inventory
+- **Into the flowchart**: real steps added to, removed from, or changed against the SOP (official 5 steps, actual 14) → into the real flowchart
+- **Probe**: a human judgment that cannot be derived from rules (the ten-second red flag) → the three-layer probe in the wrap-up window (6.3)
+- **Report risk**: you hit the reporting red line (data that can be matched to an individual sitting somewhere personal, outbound sending that bypasses approval, using someone else's account, a required record skipped) → tell the person first, then report
 
-**The four follow-up actions**: reconcile / probe / into eval / report risk.
+For a filled example, see Template 6.2.
 
 **Recording rules**:
 

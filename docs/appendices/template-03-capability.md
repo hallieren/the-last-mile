@@ -1,7 +1,7 @@
 # Template 3 · Capability Self-Assessment and F1–F5 Rating
 
 > Companion chapter(s): Chapter 3 (capability self-assessment), Chapter 26 (F1–F5 rating and the growth agreement). Sections 3.0–3.6 are the five-axis radar self-assessment, 3.7 rates you with the anchor table, 3.8 turns the level gap into a plan with the growth agreement, and 3.9 is for engineers who want to enter this kind of work. Archive your scores. Chapter 26 reuses the same coordinate system.
-> When to use: For your own growth, once a year. A project does not need it.
+> When to use: For your own growth. A project does not need it. Score 3.0–3.6 every quarter or after a project milestone, and do the 3.7–3.8 rating and growth agreement once a year.
 > License: Every template in this book may be modified freely and used in your work, no attribution needed.
 
 ---
@@ -12,7 +12,7 @@
 - **The self-check questions are for calibration.** Three per axis. Fewer than two yes answers, and you drop that axis by one point.
 - **Get a coworker to score you blind and compare.** On any axis where the two of you differ by ≥2 points, take theirs.
 - **You may let AI prefill the evidence from your project records, but the score has to be yours.**
-- **Re-score and archive every quarter (or after every project milestone)**. The rating in 3.7 draws on your historical radars.
+- **Re-score and archive every quarter (or after every project milestone)**. Radar scores only locate you. The F level is decided by reading the 3.7 anchors line by line.
 
 ---
 
@@ -174,11 +174,21 @@ Make the right trade-off on incomplete information. Red lines, priorities, the t
 
 3. **The 30-day shoring-up rule**. Work one axis at a time, and pick the lowest. The target has to be verifiable behavior ("the next three weekly reports draw zero follow-up questions"), not an adjective ("improve communication").
 
-**Archive**. Record the date, the scores, and one sentence of evidence for every self-assessment. Your historical radars are your growth curve.
+**Archive**. Record the date, the scores, and one sentence of evidence for every self-assessment.
+
+**Archive example** (Anchor & Helm, project week 2, the starting archive):
+
+| Axis | Score | One Sentence of Evidence |
+|----|----|------------|
+| Engineering depth | 2.2 | Built and fixed the queue prototype and the extraction script yourself, restored the broken batch run the same day and added a validation check; nothing deployed to production yet |
+| AI engineering | 2.0 | Can read the concern cases in the reviewers' own words, but errors have no taxonomy yet and no eval is written |
+| Business grasp | 2.4 | Clear on how the metrics are defined and why the last project died; has seen the real process only at the morning meeting, never followed one claim end to end |
+| Narrative | 2.2 | Put the Sam incident in the weekly report the same evening, unprompted; has not yet won a decision with a one-page memo |
+| Field judgment | 1.6 | Ranked the four o'clock Wednesday pile correctly; but the marked sheet never said "for scoring only," and you are the one who dropped that boundary |
+
+The lowest axis is field judgment. The 30-day shoring-up action: every Friday spend 15 minutes writing down this week's three trade-offs and the reasons, then after four weeks go back over the 12 entries and mark the ones ranked wrong and why.
 
 ---
-
-The next two sections use the same five-axis coordinate system as the self-assessment above. The radar fixes position, the behavior anchors fix level, and the growth agreement fixes the path.
 
 ## 3.7 The F1–F5 Behavior Anchor Table
 

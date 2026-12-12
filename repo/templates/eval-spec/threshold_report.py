@@ -9,7 +9,7 @@ from pathlib import Path
 
 def main():
     here = Path(__file__).parent
-    p = argparse.ArgumentParser(description="Per-category threshold report script (Template 11.1.4): reads the §2.4 replay report and threshold JSON, outputs a table of each category's share vs. threshold")
+    p = argparse.ArgumentParser(description="Per-category threshold report script (Template 11.1.4): reads the §2.4 replay report and threshold JSON, outputs a table of each severity family's share vs. threshold")
     p.add_argument("--report", default=str(here / "sample" / "replay.csv"), help="Replay report CSV (case_id,category,verdict)")
     p.add_argument("--thresholds", default=str(here / "sample" / "thresholds.json"), help='Threshold JSON, e.g. {"unsafe": 0, "concern": 0.10, "useless": 0.20}')
     args = p.parse_args()
@@ -22,7 +22,7 @@ def main():
 
     counts = {v: sum(1 for r in rows if r["verdict"] == v) for v in ("unsafe", "concern", "useless")}
     print(f"Replay: {total} cases total (pass {total - sum(counts.values())})\n")
-    print("| Category | Count | Share | Threshold | Pass |")
+    print("| Severity | Count | Share | Threshold | Pass |")
     print("|---------|------|------|-------|------|")
     all_ok = True
     for cat in ("unsafe", "concern", "useless"):

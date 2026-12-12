@@ -25,7 +25,9 @@ a = p.parse_args()
 today = datetime.date.fromisoformat(a.today)
 print(f"Baseline date {today} (review discipline: once a year, ask two questions per row; "
       f"this script only reminds on date-type conditions, Template 25.4)")
-for r in csv.DictReader(open(a.csv_path, encoding="utf-8-sig")):
+rows = csv.DictReader(open(a.csv_path, encoding="utf-8-sig"))
+assert {"candidate", "proposed_by", "revival_condition"} <= set(rows.fieldnames or []), "header needs candidate, proposed_by, revival_condition, copy the first line of sample/kill-log.csv"
+for r in rows:
     cond = r["revival_condition"]
     m = re.search(r"\d{4}-\d{2}-\d{2}", cond)
     if not m:

@@ -12,3 +12,15 @@
 | `override-compare.sql` | A cross-department comparison query for override reason-code distribution (§2.1 columns, side by side by department) | Run it against the Group's own warehouse, or ATTACH each project's exported database first. See the file header for the merge prerequisites. |
 
 Three rules (24.1.3). n=1 is registered, not reported. A refused memo goes into the table together with the reason for refusal, and its revival condition is written as events, not dates. A memo that was refused but recorded is still an asset. `candidates.csv` is a pure data file, with no license line added so it does not leak into the table body.
+
+## Try override-compare.sql on the samples
+
+If you do not have two departments' exported databases at hand, use Chapter 17's sample database instead (run under `repo/`):
+
+```bash
+python3 templates/action-queue/run_report.py --db anchor-helm.db
+python3 templates/action-queue/run_report.py --db swiftway.db
+sqlite3 -header -column :memory: "ATTACH 'anchor-helm.db' AS anchor_helm; ATTACH 'swiftway.db' AS swiftway;" ".read templates/f2p-memo/override-compare.sql"
+```
+
+Reference output: each department has 7 overrides, other and priority_differs 2 each (28.6%), the other three codes 1 each (14.3%). Both databases hold the same sample, so the distributions must match. In real data, the same code running high in both departments is the structural signal.

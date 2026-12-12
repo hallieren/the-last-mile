@@ -17,9 +17,12 @@
 | Receiving-side engineers (real names, at least 1) | |
 | Digital Center (real names) | |
 | Effective date / expected handoff date | |
+| Co-build engineers' weekly hours (committed in writing by the owner, same rank as the user commitment) | |
+| Accounting method (booked to the project / chargeback / written into their quarterly objectives) | |
+| Day-job reshuffle (which scheduled work is given up, to whom, from which week) | |
 | Signatures (everyone above) | |
 
-Signing timing, after the pilot is called and before it starts. Later than that, the do-it-all habit has already formed. Earlier than that, the staffing sheet has no factual basis yet. The owner must sign. He is clause four's audience, and clause two's labor cost is booked to his account (the co-build engineers' project time is a commitment clause, of the same rank as the user commitment, stating weekly hours: ____, and the accounting method (booked to the project / chargeback / written into their quarterly objectives, pick one) ____).
+Signing timing, after the pilot is called and before it starts. Later than that, the do-it-all habit has already formed. Earlier than that, the staffing sheet has no factual basis yet. The owner must sign. He is clause four's audience, and only he can commit to the three rows on hours, accounting and reshuffle.
 
 ### 15.1.1 Clause One: Code Ownership Goes to the Receiving Side
 
@@ -55,11 +58,15 @@ Scope, **all code generated or rewritten by an AI coding agent, on both sides al
 
 The rule in one sentence, **if you cannot say it, do not merge it.** The module's maintaining side reviews, and the submitter goes through the three explain-it questions face to face (or over video):
 
-1. **Why is it written this way?** Every non-obvious choice (retry count, timeout value, algorithm, edge handling) has a reason he can state. "That is how the agent wrote it" is not a reason.
-2. **Where can it go wrong, and how would you find out?** The failure path, who catches it, what the log or the alert looks like.
-3. **If it has to change, where do you start?** The next foreseeable change request, where the change lands and how far it reaches.
+| Question | What a Passing Answer Looks Like | Failing Signal |
+|----|--------------------|------------|
+| Why is it written this way? | Every non-obvious choice (retry count, timeout value, algorithm, edge handling) comes with a reason and why the alternatives were not picked | "That is how the agent wrote it" / "It runs" |
+| Where can it go wrong, and how would you find out? | He can point to the specific failure path and the matching log, alert or backstop | "It should not go wrong" / "The tests all passed" |
+| If it has to change, where do you start? | He can state the change point for the next foreseeable change and how far it reaches | A long scroll through the code hunting for the entry point |
 
-An agent can write the answers for anyone, so what is tested face to face is behavior. The submitter changes one thing, shows which test goes red, and says what breaks. Any question unanswered, or that step not done → sent back. A rejection does not mean the code failed, it means the explanation failed. Before resubmitting, the submitter must actually have had his hands on it (rewriting, simplifying or adding tests all count). "Memorize it and say it again" is not accepted.
+An agent can write the answers for anyone, so what is tested face to face is behavior. The submitter changes one thing, runs the tests, points to which test goes red, and says what breaks. Any question unanswered, or that step not done → sent back. A rejection does not mean the code failed, it means the explanation failed. Before resubmitting, the submitter must actually have had his hands on it (rewriting, simplifying or adding tests all count). "Memorize it and say it again" is not accepted. Before you merge AI-generated code yourself, put yourself through the same check.
+
+Anchor & Helm example (pilot week 1, the email pull retry logic). First submission: the ceiling changed from three to two, no test went red, and the submitter said "That is how the agent wrote it, and it runs." Sent back. Resubmitted two days later: one test added each for the retry ceiling, the backoff strategy and the dead-letter queue. With the ceiling at two, the retry ceiling test goes red, and he can say what breaks, an email that would only have been pulled on the third retry now lands in the dead-letter queue early and waits for a person. Merged, and gatekeeping rights for the module moved that week.
 
 Suggested addition to the PR template, two fields, what a person verified and how, and whether the change came with a test or a golden case (a PR template carrying both fields is in Code Hooks at the end).
 
@@ -77,8 +84,16 @@ The rotating release is not a training session (there is no one-way teaching) an
 ### 15.1.5 Anchor & Helm Example (Extract from the Version Signed in Week 9)
 
 - Clause one: code goes into modules under claims-ops IT's name, CODEOWNERS and merge rights with claims-ops IT, oncall ownership spelled out. Digital Center engineers (you included) commit as collaborators, and cross-subsidiary code repository access was approved by Victor Reyes.
-- Clause two: extraction pipeline, maintainer claims-ops IT / lead writer claims-ops IT / pairing Digital Center. Queue core, maintainer claims-ops IT (longer term) / lead writer Digital Center / pairing claims-ops IT. Merged view, lead writer Digital Center, lead-writer rights handed over before handoff. Rules and de-identification as configuration, lead writer claims-ops IT (the trust constraint matrix's maintainability row).
-- Clause three: first enforced in pilot week 1, when the email pull retry logic was sent back. The submitter changed the retry ceiling, no test went red, and he could not say what breaks. After the rewrite was merged, gatekeeping rights for that module moved to claims-ops IT.
+- Clause two: the backward staffing sheet, filled in, looks like this (the transfer conditions are sample wording).
+
+| Module | Maintainer After Handoff | Where the Maintainer Is Appraised | Lead Writer | Pairing / Review Side | Current Gatekeeping Rights and Transfer Condition |
+|------|-------------|------------------|------|----------------|----------------------|
+| Extraction pipeline | Claims-ops IT | Claims-ops IT, one line each in both engineers' quarterly objectives for lead writing and gatekeeping | Claims-ops IT | Digital Center | Held by the Digital Center, moved to claims-ops IT after the pilot week 1 rejection |
+| Queue core | Claims-ops IT (longer term) | Claims-ops IT | Digital Center | Claims-ops IT | Held by the Digital Center, handed over after two consecutive reviews with no rejection |
+| Merged view | Claims-ops IT | Claims-ops IT | Digital Center, lead-writer rights handed over before handoff | Claims-ops IT | Held by the Digital Center, handed over together with lead-writer rights |
+| Rules and de-identification as configuration | Claims-ops IT | Claims-ops IT | Claims-ops IT | None (the trust constraint matrix's maintainability row) | Claims-ops IT |
+
+- Clause three: first enforced in pilot week 1, see the example at the end of 15.1.3.
 - Clause four: Fridays every two weeks, from pilot week 2. Kevin Doyle as owner is required.
 
 ---
@@ -93,25 +108,15 @@ The rotating release is not a training session (there is no one-way teaching) an
 | 0:05–0:20 | Demonstration | The receiving side's engineers demonstrate the effect on real data. Show "what it can do" and also "what a wrong one looks like and how it gets caught." A release that shows only successes does not pass |
 | 0:20–0:30 | Owner Q&A | The owner asks, the presenter answers. Your team adds only when named, and never answers for them |
 | 0:30–0:40 | Commitment for the next beat | The presenter, not your team, states the goal for the next two weeks |
-| 0:40–0:45 | Cadence sheet update | Update the milestones against 15.2.3. Were gatekeeping rights handed over? Were lead-writer rights rotated? |
+| 0:40–0:45 | Cadence sheet update | Update the milestones against 15.2.2. Were gatekeeping rights handed over? Were lead-writer rights rotated? |
 
-### 15.2.2 The Three Explain-It Checks (Use Before Merging)
-
-| Question | What a Passing Answer Looks Like | Failing Signal |
-|----|--------------------|------------|
-| Why is it written this way? | He can state the alternatives and the reason for not picking them | "That is how it came out" / "It runs" |
-| Where can it go wrong, and how would you find out? | He can point to the specific failure path and the matching log, alert or backstop | "It should not go wrong" / "The tests all passed" |
-| If it has to change, where do you start? | He can state the change point and how far it reaches | A long scroll through the code hunting for the entry point |
-
-Usage, this is the enforcement tool for clause three and a self-check tool as well. Before you merge AI-generated code yourself, put the questions to yourself first.
-
-### 15.2.3 Cadence Sheet: Biweekly Milestones from Pilot to Handoff
+### 15.2.2 Cadence Sheet: Biweekly Milestones from Pilot to Handoff
 
 Fill it in by release beat. Besides the demonstration, every beat marks one "transfer action." The progress of knowledge transfer is not read from how many training sessions were held, it is read from how many items of power and responsibility were handed over:
 
 | Beat | Time | What Was Demonstrated | Transfer Action This Beat (Examples) |
 |------|------|----------|----------------------|
-| 1 | Pilot week 2 | | Gatekeeping rights of the first module handed over |
+| 1 | Pilot week 2 | Anchor & Helm example: the extraction pipeline's spot-check results on two hundred real emails, missing-document detection accuracy, and how the spot check caught three extraction errors | Gatekeeping rights of the first module handed over (Anchor & Helm: the extraction pipeline, already handed over in pilot week 1) |
 | 2 | Pilot week 4 | | The receiving side's engineer handles a production issue alone for the first time (your team watches) |
 | 3 | Pilot week 6 | | Lead-writer rights of another module rotate to the receiving side |
 | 4 | Pilot week 8 | | The receiving side's engineer leads the pilot technical retrospective |

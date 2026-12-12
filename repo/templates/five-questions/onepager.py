@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # Companion template from The Last Mile. Modify freely and use at work, no attribution needed.
-"""Reads several five-question scorecard CSVs, rolls them up under the seven hard rules in 7.2, and prints the reporting one-pager (an elimination table in Markdown). Template 7."""
+"""Reads several five-question scorecard CSVs, rolls them up under the five hard rules in 7.2, and prints the reporting one-pager (an elimination table in Markdown). Template 7."""
 import argparse
 import csv
 import pathlib
@@ -16,6 +16,8 @@ def load_card(path):
     for r in rows:
         q = r["question"].strip()
         assert q in QUESTIONS, f"{path}: unknown question '{q}'"
+        assert q not in card["score"], f"{path}: {q} appears twice, use one CSV per candidate"
+        assert r["score"].strip().isdigit(), f"{path}: {q} has no score yet, fill in a whole number from 1 to 5"
         score = int(r["score"])
         assert 1 <= score <= 5, f"{path}: {q} score {score} is not between 1 and 5"
         if not r["evidence"].strip():  # Rule 4 (7.2): a blank evidence cell always scores 2

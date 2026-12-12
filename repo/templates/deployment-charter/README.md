@@ -8,4 +8,6 @@ Purpose: a fillable one-page scaffold for the charter's seven elements (with a s
 | charter.md | The seven-element document scaffold (Template 4.1, with every self-check line) | Copy it, pre-fill the seven elements, bring it to the contracting meeting, revise together, and have both sides sign |
 | prompt-minutes-to-charter.md | Prompt: meeting minutes to a charter draft | Paste in the de-identified minutes, take the draft, fill it out against the "still to discuss" list, then send it |
 
+Done when: the draft has all seven elements, and every [still to discuss], [still to name] and [no date committed] item sits in the still-to-discuss list as an agenda item for the next meeting. If the draft has no [still to discuss] at all, the agent probably filled content in for you. Go back to the minutes and check each cell.
+
 The 60-minute contracting meeting agenda and the before/after checklists are in the Template 4.2 text. The example text comes from the book's Anchor & Helm case.

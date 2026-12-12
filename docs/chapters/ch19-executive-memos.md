@@ -18,29 +18,27 @@ The pilot closed out on Friday of pilot week 8, and the North Star stopped at -2
 
 Most people's instinct at this point is to explain. The people arrived late, the list fix landed late. But the harder you explain, the more it reads like a justification.
 
-You spread everything you have sent Grant Whitmore so far across the table to get a feel for it, laid out in time order. The pre-mortem in week 1, the weekly report in week 6 that sank without a reply, the ADR memo in week 8, the run chart report in pilot week 5, and the one-line short notice the week after. Five pieces laid out, and the ones that actually did something all sit in the same structure, while the only one that drew no answer is the one written with the most effort and the most pages.
-
-There is a pattern in it. Every time the deliverer asks an executive for something comes down to three moments. Authorization at the open, a decision at the midpoint, renewed funding at the close. Three moments, three forms, one page each. Between the three go short notices that ask for nothing. This chapter grows Chapter 13's one page into a system that covers the whole project, then uses it to write Monday's memo.
+Every time the deliverer asks an executive for something comes down to three moments. Authorization at the open, a decision at the midpoint, renewed funding at the close. Three moments, three forms, one page each. Between the three go short notices that ask for nothing. This chapter grows Chapter 13's one page into a system that covers the whole project, then uses it to write Monday's memo.
 
 ## Why This Is Hard: Saying the Right Kind of Thing at the Wrong Moment
 
-The common shape of failed executive communication is saying the right kind of thing at the wrong moment. Actually saying something wrong is rarer. At the open you talk implementation detail (he wants risk and commitments). At the midpoint you paint the vision (he wants the item to call). At the close you talk about how hard the work was (he wants the outcome and the next step). All of it is true, and all of it lands in the wrong moment. A mismatched form gets shelved and never even earns a rebuttal. An executive will not say "you wrote it wrong." He just does not reply.
+The common shape of failed executive communication is saying the right kind of thing at the wrong moment. Actually saying something wrong is rarer. At the open you talk implementation detail (he wants risk and commitments). At the midpoint you paint the vision (he wants the item to call). At the close you talk about how hard the work was (he wants the outcome and the next step). All of it is true, and all of it lands in the wrong moment. A mismatched form gets shelved and never even earns a rebuttal.
 
 You ran the controlled experiment yourself. Wednesday of week 6, with the reconciliation half done, you sent Grant the only "weekly progress report" email of the whole project. Five paragraphs of reconciliation progress, thorough and orderly, with one sentence that mattered buried at the end of paragraph three, "we propose taking the merged view as the source of truth for claim status, and will proceed on that basis unless there are objections." Zero replies. You told yourself silence meant consent.
 
 At Friday's source of truth decision meeting, the merged view was settled on the spot with Kevin Doyle and Linda Marsh (Chapter 9). After the meeting you rewrote the request buried on Wednesday as half a page. One conclusion sentence (source of truth for claim status = the merged view), two lines of reasons, and one closing line, "This decides where the development effort goes next. Please confirm it for the record by Sunday." Kevin passed it up. The approval came back inside 48 hours, two words. "Proceed accordingly."
 
-Same matter, same reader. The first time was five paragraphs of information and it sank without a reply. The second time was one decision request, closed out in 48 hours. The first email was not rejected. It was sorted. An executive's inbox sorts by "what do I have to do," and mail whose answer is "nothing" drops into white noise automatically. Executives do not reply to information. They reply to decision requests. This has nothing to do with arrogance. It is how the job is designed. His output is decisions, and what you hand him either joins that production line or joins no line at all.
+Same matter, same reader. The first time was five paragraphs of information and it sank without a reply. The second time was one decision request, closed out in 48 hours. The first email was not rejected. It was sorted. An executive's inbox sorts by "what do I have to do," and mail whose answer is "nothing" drops into white noise automatically. Executives do not reply to information. They reply to decision requests. This has nothing to do with arrogance. The output of his job is decisions.
 
 ## Prior Art, and What AI Changed
 
-Chapter 13 already put up the skeleton. Open with SCQA (Situation, Complication, Question, Answer), then lead with the conclusion, on one page of full sentences rather than slides, a form that comes from the Minto pyramid and Amazon's narrative memo. This chapter grows that page into a communication protocol for the whole project. When to send, which one to send, and what skeleton each one has.
+Chapter 13 already put up the skeleton, an SCQA (Situation, Complication, Question, Answer) opening, the conclusion first, one page of full sentences. This chapter grows it into a communication protocol for the whole project.
 
 An AI project adds one job, expectation management. Before your executive ever meets you, the media has already calibrated his AI expectations into a diode. Either "AI can replace half a department" or "it is all a bubble, money burned for the noise." The first makes -22% look like failure. The second makes any added investment look like waste. So each of the three memos keeps one expectation management slot. The pre-mortem summary in the kickoff, the decision rights ladder in the decision memo, the honest gap in the impact memo (write the number that missed target exactly as it is, do not dress it up into "close to target").
 
 ## The Core Framework: The Three-Memo System
 
-Monday of week 9, right after Grant Whitmore made the call (the pilot call in Chapter 13), he said the sentence this whole system starts from. "Everything you send me from now on gets written the way this page is written." Half of it is an order and half of it is a permission. From that day your one page carries default priority with him. Sorting it out later, you find that "the way this page is written" splits into three by moment.
+Monday of week 9, right after Grant Whitmore made the call (the pilot call in Chapter 13), he said the sentence this whole system starts from. "Everything you send me from now on gets written the way this page is written." From that day your one page carries default priority with him. Sorting it out later, you find that "the way this page is written" splits into three by moment.
 
 > **The three-memo system. The deliverer asks an executive for something at three moments, authorization at the open, a decision at the midpoint, renewed funding at the close. One form per moment, and all three share the same one-page rule. Between the three go only short notices with no ask.**
 
@@ -50,7 +48,7 @@ Monday of week 9, right after Grant Whitmore made the call (the pilot call in Ch
 | A decision at the midpoint | **decision memo** | What am I calling, what does it cost, what happens when it goes wrong | Three pillars + the trade-off said out loud + the decision rights ladder + risk and backstop (Chapter 13's ADR as it stands) | The week 8 pilot ADR memo |
 | Renewed funding at the close | **impact memo** | Was it worth it, how far short, which next step | Run chart evidence + the honest gap + the next-step options | The week 18 retrospective memo (the Monday after the pilot closed) |
 
-Two new terms. **Kickoff memo**, the one page sent to the sponsor before a phase starts, putting on record the outcome promised, the investment needed, and the ways to die already rehearsed. Chapter 1's pre-mortem stops being a standalone document here and becomes the opening act of every phase. **Impact memo**, the one page sent to the person who calls it when a phase closes, presenting the result with running evidence, presenting the gap honestly, and giving next-step options with one of them recommended. The midpoint one is Chapter 13's ADR memo, and this chapter does not rewrite it.
+Two new terms. **Kickoff memo**, the one page sent to the sponsor before a phase starts, putting on record the outcome promised, the investment needed, and the ways to die already rehearsed (Chapter 1's pre-mortem). **Impact memo**, the one page sent to the person who calls it when a phase closes, presenting the result with running evidence, presenting the gap honestly, and giving next-step options with one of them recommended. The midpoint one is Chapter 13's ADR memo, and this chapter does not rewrite it.
 
 The three share four rules.
 
@@ -59,19 +57,27 @@ The three share four rules.
 - The ending always carries "what I need from you," even if it is as small as "hold ten minutes on your calendar."
 - Send it early, delivered 48 hours before the meeting, so the meeting runs around the document.
 
-The sameness and the difference are visible at a glance. The opening (SCQA) and the ending (the ask) are identical across all three, and the middles differ. The kickoff faces the future, the decision memo faces the present, and the impact memo faces the past plus one exit.
-
 One more thing is easy to miss. The three memos link into a loop. The moment the impact memo's recommended option is approved is the Situation (S) of the next kickoff. However many phases the project has, that is how many times the loop turns.
 
 Turning that loop inside a company needs recalibrating in four places. The first is the cost of reporting bad news. Your sponsor is most likely on your performance review chain too, or one layer away from it. Writing the gap section means admitting to the person who grades you that you did not make it, and the instinct is to write -22% as "close to target." Do not write that. Writing it as it is once buys this person's default belief in every number you give him afterward.
 
-The second is the nature of the ask. The "investment needed" line inside a company is usually not about making the business side honor what it already claimed. It is about asking the sponsor to require a peer department to send people. So the internal version splits it into two columns, who sends the people and who gives the word. Who sends the people takes real names and hours per week. Who gives the word takes whose mouth the sentence has to come out of before it counts, the sponsor or the other side's manager. The week 19 kickoff is split exactly that way. Split it and you see that every item landing in the "who gives the word" column is a political act, not a clause you can cite. You hold no authority over that department and can only rely on the sponsor to go persuade a peer manager, so before it goes into the memo, work out whose standing you are spending.
+The second is the nature of the ask. The "investment needed" line inside a company is usually not about making the business side honor what it already claimed. It is about asking the sponsor to require a peer department to send people. So the internal version splits it into two columns, who sends the people and who gives the word. Who sends the people takes real names and hours per week. Who gives the word takes whose mouth the sentence has to come out of before it counts, the sponsor or the other side's manager. The week 19 kickoff is split exactly that way. You hold no authority over that department, so every item in the "who gives the word" column needs the sponsor to go persuade a peer manager. Before you write it, work out whose standing you are spending.
 
 The third is timing. Your closeout calendar is not set by the project. It is set by the fiscal year. The impact memo's send date is worked backward from the day budget preparation starts, and a week late means your numbers can only make next year's pot. The kickoff is planted a quarter ahead, so that next year's headcount (that is, the staff positions) has a written origin before the headcount table freezes (once settled, nothing more can be added). And there is one more that only the internal version needs. A year after the system goes live, not one bill reminds anyone that it is still alive, and by then one page is your only tool for winning resources back on a regular basis. Written the way the impact memo is written, to the same recipient, except that this time nobody comes asking you for it.
 
-The fourth is the copy line. All three memos go to the sponsor as the primary recipient, with three fixed copies, your manager Owen Hartley, the business-side owner Kevin Doyle, and the PMO. Owen's copy is not politeness. Your schedule and your review sit in his hands, and if he hears from someone else what you sent Grant, the next time your people get pulled away nobody will tell you first. Kevin's copy lets him see the ask before it goes out, since the people and the time you want mostly come through him. The PMO's copy keeps the project status matching the ledger. Going over a head has a real cost inside a company, and the copy line is the paperwork that turns going over a head into not going over one.
+The fourth is the copy line. All three memos go to the sponsor as the primary recipient, with three fixed copies, your manager Owen Hartley, the business-side owner Kevin Doyle, and the PMO. Owen's copy is not politeness. Your schedule and your review sit in his hands, and if he hears from someone else what you sent Grant, the next time your people get pulled away nobody will tell you first. Kevin's copy lets him see the ask before it goes out, since the people and the time you want mostly come through him. The PMO's copy keeps the project status matching the ledger. The copy line turns going over a head into not going over one.
 
 There is another half page only you have. The day before the memo goes out, hand it to Grant's assistant to read and ask what question has been chasing him this week. Rewrite the subject line on that answer, and reorder the first piece of evidence. Then pull two words out of the company strategy document into the conclusion paragraph, and find one comparable number from a similar system in another department for the evidence section. A consultant brought in from outside either does not have that assistant or cannot get those numbers. You have both.
+
+**Where you are stuck.** Check this table before you write. Find the signal you see and take the next step on that row.
+
+| Signal You See | Where You Are Stuck | Next Step |
+|------|------|------|
+| What you sent got no reply | You wrote information, not a decision request | Move the request to the first sentence, naming who calls what by which date |
+| His reply misses the point you wrote about | Moment and form mismatched | Check the calendar for the moment, and switch to that memo's middle section |
+| The number missed target and you do not know how to write it | The impact memo's gap section | Number against number, attributed to verifiable events, with a void condition |
+| The people you need sit in a peer department and have not shown up | The ask names only who sends the people | Add the "who gives the word" column, and ask the sponsor to say it |
+| Every time you reach him you carry a request | Showing up only when you want resources | Honor one old promise with a one-line notice that asks for nothing |
 
 ## At Anchor & Helm: One Short Notice and Two Pages
 
@@ -79,7 +85,7 @@ There is another half page only you have. The day before the memo goes out, hand
 
 > You said to tell you the day the sixth point comes in. It came in today, still below the median. Six points on one side, which by the rule is a structural shift, not fluctuation. Chart attached.
 
-No request, no next step, nothing asked for. Ten minutes later the reply comes. "Noted." But it honored a promise made two Fridays earlier, and the reliability term in the Trust Equation's numerator is built up exactly this way (Chapter 5). Two weeks later you will see what that deposit is for.
+No request, no next step, nothing asked for. Ten minutes later the reply comes. "Noted." But it honored a promise made two Fridays earlier, and the reliability term in the Trust Equation's numerator is built up exactly this way (Chapter 5).
 
 **Monday of week 18, the impact memo.** The raw material is all ready-made, Chapter 18's run chart page, the incident retrospective record, and the kill criteria check records. Here it is in full.
 
@@ -111,11 +117,9 @@ No request, no next step, nothing asked for. Ten minutes later the reply comes. 
 
 ---
 
-At Wednesday's annual budget and headcount review, two approvals come back. The expansion goes through as submitted, and the handoff plan is agreed to start. The meeting first goes through the graduation criteria (Chapter 14). Four of the five pass and only the North Star is missing, so what gets approved is the expansion plus an extension of the pilot rules, with the reassessment date set at week 26, not a conversion to formal project approval. Grant also pays a compliment at that meeting, and it pushes the handoff into the main subject (that sentence of his is picked up in Chapter 22). Record one detail only. He points at the "gap" section and says that had it been written as "expected to hit target soon," what he approved would have been option three. An honest gap, number against number, attributed to verifiable events, carrying its own void condition. It turned "missed target" from a justification into grounds for a decision, and the posture came along for free.
+At Wednesday's annual budget and headcount review, two approvals come back. The expansion goes through as submitted, and the handoff plan is agreed to start. The meeting first goes through the graduation criteria (Chapter 14). Four of the five pass and only the North Star is missing, so what gets approved is the expansion plus an extension of the pilot rules, with the reassessment date set at week 26, not a conversion to formal project approval. Grant also pays a compliment at that meeting, and it pushes the handoff into the main subject (that sentence of his is picked up in Chapter 22). Record one detail only. He points at the "gap" section and says that had it been written as "expected to hit target soon," what he approved would have been option three. The honest gap turned "missed target" from a justification into grounds for a decision.
 
-By today's standard this memo still owes two lines. The outcome is stated net of running cost (Chapter 16's cost per claim). And it says where the freed hours were assigned, or says plainly that this is not yet known, a line that is Kevin's to fill in (Chapter 18). A deployment engineer at Cognition said in 2026 that a year or two earlier the metric everyone chased was token usage, and that large regulated enterprises now ask whether they are getting real value or just burning tokens for nothing.
-
-The decision memo's full text is in Chapter 13. One thing to add. Its expectation management slot is the decision rights ladder inside the trade-off section, and what an executive sees on that ladder is a boundary, not the AI in the media that can do anything.
+By today's standard this memo still owes two lines. The outcome is stated net of running cost (Chapter 16's cost per claim). And it says where the freed hours were assigned, or says plainly that this is not yet known, a line that is Kevin's to fill in (Chapter 18).
 
 **Monday of week 19, the expansion kickoff memo.** The loop turns back to the open, and this is exactly what goes out next once the expansion is approved.
 
@@ -144,21 +148,21 @@ The decision memo's full text is in Chapter 13. One thing to add. Its expectatio
 
 ---
 
-Put the three artifacts side by side, the week 19 kickoff, the week 8 ADR (full text in Chapter 13), and the week 18 impact memo. The same opening and the same ending, and three completely different middles. Grant's sentence strung them together, and later Kevin picked up the same way of writing (Chapter 22). Name the moment, pick the form, leave the ask, and in three moves the next one is written inside the system.
+The three artifacts were strung together by Grant's sentence, and later Kevin picked up the same way of writing (Chapter 22).
 
 ## Failure Modes
 
-**1. Moment and form mismatched.** The opening memo is all architecture detail, and the closing memo is all war stories. The writer writes whatever he is most immersed in at the time. At the open your head is full of the plan, at the close you remember the overtime best. The form follows the writer's state of mind instead of the reader's decision moment. The fix is mechanical. Before writing, answer "which moment is this," and if you cannot answer, check the calendar, because phase boundaries are objective.
+**1. Moment and form mismatched.** The opening memo is all architecture detail, and the closing memo is all war stories. At the open your head is full of the plan, at the close you remember the overtime best. The form follows the writer's state of mind instead of the reader's decision moment. Before writing, answer "which moment is this," and if you cannot answer, check the calendar, because phase boundaries are objective.
 
-**2. Expectations left unmanaged.** The memo carries only numbers and requests and never calibrates "what AI can actually do." On acceptance day the executive measures your system against the AI in the media, and -22% gets read as "so much for AI." Calibrating him is on nobody's task list. The fix is already sitting in the three expectation management slots. Calibrating once per memo beats one reconciliation on acceptance day.
+**2. Expectations left unmanaged.** The memo carries only numbers and requests and never calibrates "what AI can actually do." On acceptance day the executive measures your system against the AI in the media, and -22% gets read as "so much for AI." The fix is already sitting in the three expectation management slots. Calibrating once per memo beats one reconciliation on acceptance day.
 
-**3. Showing up only when you want resources.** Zero contact outside the three memos, every appearance carrying a request, and the executive starts guarding the budget by reflex. Contact with no ask "produces nothing," so it is the first thing cut when you get busy. But honoring a promise mostly comes with no request attached. The short notice in week 16 asked for nothing. It only honored the line "tell me the day the sixth point comes in." Two weeks later the impact memo traded a number that missed target for renewed funding, and that short notice was the interest landing. One test. If every item in the communication record carries a request, you are the person who wants resources, not a partner.
+**3. Showing up only when you want resources.** Zero contact outside the three memos, every appearance carrying a request, and the executive starts guarding the budget by reflex. Contact with no ask "produces nothing," so it is the first thing cut when you get busy. But honoring a promise mostly comes with no request attached. The short notice in week 16 asked for nothing. Two weeks later the impact memo traded a number that missed target for renewed funding, and that short notice was the interest landing. One test. If every item in the communication record carries a request, you are the person who wants resources, not a partner.
 
 ## Next Monday
 
 1. Spread out everything you have sent an executive on this project so far and label each one. Information, or a decision request? Compare the reply rates of the two kinds. That is your own controlled experiment.
 2. Work out which of the three moments the project sits in right now (look at the calendar, not at how it feels), and check whether what you are writing matches that form.
-3. Write the next memo with [Template 19](../appendices/template-19-memo-suite.md). Check one thing before sending, whether the ending carries "what I need from you" with a date.
+3. Write the next memo with [Template 19](../appendices/template-19-memo-suite.md), 19.1 for a kickoff, 19.2 for a decision, 19.3 for an impact memo. Check one thing before sending, whether the ending carries "what I need from you" with a date.
 4. Find a promise you made an executive and have not honored yet (the "tell you the day X shows up" kind) and set a reminder. The message that honors it carries no request at all.
 
 **Want an agent to get you started?** In the repo you set up following [Start Here](../index.md), paste this to your coding agent:
@@ -167,16 +171,16 @@ Put the three artifacts side by side, the week 19 kickoff, the week 8 ADR (full 
 In the repo/ directory of the the-last-mile repository, help me with the Chapter 19 Next Monday actions. I will list everything I have sent
 executives on this project so far. You only classify, information or decision request, and I fill in the reply rates. Then follow the instructions in
 templates/memo-suite/prompt-memo-scaffold.md and draft the skeleton of the next memo for the moment I name (kickoff, decision, impact). The numbers
-and the conclusion are mine to fill in, you invent none. Run python3 templates/memo-suite/remind_milestones.py and runchart_signal.py on the
+and the conclusion are mine to fill in, you invent none. Run python3 templates/memo-suite/remind_milestones.py and templates/memo-suite/runchart_signal.py on the
 built-in samples and tell me which moment each one is useful in. Before sending, check one thing only, whether the ending carries "what I need from you" with a date. If any command errors, stop and show me the output.
-Everything I paste is de-identified. If you see what looks like a real name, ID number or phone number, stop and tell me.
+Everything I paste is de-identified. People appear as code names or job titles, and I swap in real names locally at the end. If you see what looks like a real name, ID number or phone number, stop and tell me.
 ```
 
 ---
 
 ## Chapter Kit
 
-- **Judgment frameworks.** The three-memo system (three moments × three forms, kickoff at the open / decision at the midpoint / impact at the close, the loop closing back on itself); the four shared rules (one page, lead with the conclusion, an ask at the end, delivered 48 hours before the meeting); the three expectation management slots (pre-mortem summary / decision rights ladder / the honest gap)
+- **Judgment frameworks.** The three-memo system (three moments × three forms, kickoff at the open / decision at the midpoint / impact at the close, the loop closing back on itself); the four shared rules (one page, lead with the conclusion, an ask at the end, delivered 48 hours before the meeting); the three expectation management slots (pre-mortem summary / decision rights ladder / the honest gap); the stuck-point table (five signals, each with one next step)
 - **Templates.** [Template 19](../appendices/template-19-memo-suite.md), Three-Memo Set (with ADR) (the kickoff and impact templates plus the Anchor & Helm examples; the decision memo is section 19.2 inside the same file)
 - **Key judgments**
   - "Asking an executive for something comes down to three moments, authorization at the open, a decision at the midpoint, renewed funding at the close."

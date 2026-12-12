@@ -34,18 +34,18 @@ Size 50–200 cases. Register each one:
 
 ### 11.1.3 Error Taxonomy
 
-| Error Category | Definition | Business Consequence | Error Severity Vocabulary (unsafe / concern / useless) | Tolerance |
-|----------|------|----------|-----------------------------------|--------|
-| e.g., missed risk | A high-risk claim judged routine | Grows into a major case, regulatory complaint | unsafe | Zero tolerance |
+| Error Category | Definition | Business Consequence | Error Severity Vocabulary (unsafe / concern / useless) |
+|----------|------|----------|-----------------------------------|
+| e.g., missed risk | A high-risk claim judged routine | Grows into a major case, regulatory complaint | unsafe |
 
 **Rules**: the unsafe class must come from asking the actual user "which kind of error can you not accept even once." Each category states a "consequence," not a "technical cause." The taxonomy is layered by cost, not by bug type.
 
 ### 11.1.4 Per-Category Thresholds and Acceptance Lines
 
-| Error Category | Threshold (on golden cases) | Acceptance Line | Retest Cadence |
-|----------|------------------------|--------|----------|
-| e.g., missed risk | 0 cases | 0 cases | Rerun on every update to the set |
-| e.g., material error | ≤10% | ≤10% and the trend does not rise over three consecutive replays | Monthly |
+| Error Category | Threshold (on golden cases, also the release line) | Retest Cadence |
+|----------|------------------------|----------|
+| e.g., missed risk | 0 cases, zero tolerance | Rerun on any update to the set or any change |
+| e.g., material error | ≤10%, read as a trend over three consecutive replays | Monthly |
 
 **Rules**: **no overall score**. Any "overall accuracy X%" is the shortest path to burying the unsafe class. Thresholds and launch release conditions cite each other (Chapter 4). Two optional lines. Read each row again by source type (typical / edge / historical incident, see 11.2) and lead the report with the weakest. If a model helps judge, record its agreement with human marks per category first, and its marks do not count before that calibration; any change to prompt, model version (the judge's included) or tool reruns the golden cases in full.
 
@@ -54,11 +54,9 @@ Size 50–200 cases. Register each one:
 | Item | Fill In |
 |----|------|
 | Trigger condition | e.g., hits a risk rule with low confidence / suspected unsafe-class output |
-| Destination and owner | e.g., the queue's "pending human" column, the review team lead |
+| Destination and who looks | e.g., the queue's "pending human" column, the reviewer who picked up the claim, by name |
 | Time limit | Review must happen within how long |
-| Flow-back mechanism | Review conclusions are added to the golden cases monthly; suspected unsafe-class errors are reviewed weekly |
-| Flow-back owner | Who is responsible for adding review conclusions to the golden cases on cadence and bumping the guide version with them, named to a person |
-| Reminder mechanism | Hang it on a meeting that owner already holds (e.g., the monthly QA review), no new reminder, do not rely on anyone remembering |
+| Flow-back (who adds, how often, on which existing meeting) | e.g., Linda Marsh adds review conclusions to the golden cases monthly and bumps the guide version, on the monthly QA review; suspected unsafe cases reviewed weekly |
 
 ---
 
@@ -72,8 +70,6 @@ Size 50–200 cases. Register each one:
 | **Edge cases** | Cases right at a rule's threshold | Aged claims, claims at the amount threshold, claims where rules conflict | ≥30% |
 | **Historical incident cases** | Cases that once went wrong or were misjudged | Complaint log, retrospective notes, internal audit reports, regulatory inspections, veterans' "the one I got wrong" stories | ≥10% |
 | **Annotation disagreement cases** | Cases the two annotators marked differently (entered after ruling in 11.3) | The annotation session itself | Added continuously |
-
-Edge cases and historical incident cases are the soul of the eval. That is where the system's value and its risk both live.
 
 ### Collection Steps
 
@@ -89,20 +85,20 @@ Edge cases and historical incident cases are the soul of the eval. That is where
 
 ## 11.3 Annotation Disagreement Log
 
-An annotation disagreement is not noise. It is a business rule that was never aligned, surfacing. One row per disagreement, and the loop closes only when it is "settled into a rule":
+An annotation disagreement is not noise. It is a business rule that was never aligned, surfacing. One row per disagreement, and the loop closes only when the ruling is written as a rule in the annotation guide:
 
-| Disagreement ID | Case ID | Annotator A Mark + Reason | Annotator B Mark + Reason | Root Cause (different standards / different information / different reading of the task) | Type (within-department / cross-department / compliance-related) | Ruled By | Ruling | Settled into a Rule (which entry of the annotation guide) | Date |
-|---------|---------|----------------|----------------|--------------------------------|--------------------------------|--------|----------|----------------------------------|------|
-| e.g., D-01 | 37 | High risk: phone number appearing for the third time in six months | Routine: shop-filed claims are common, count only plate + filer | Different standards, whether "prior claim linkage" counts the phone number | Within-department | Kevin Doyle (Director of Claims Operations) | Phone number counts toward the signal; on its own it only triggers human review | New exception scenario added to guide section 4.2 | / |
+| Disagreement ID | Case ID | Annotator A Mark + Reason | Annotator B Mark + Reason | Root Cause (different standards / different information / different reading of the task) | Type (within-department / cross-department / compliance-related) | Ruled By | Ruling, Written as a Rule (which entry of the annotation guide) | Date |
+|---------|---------|----------------|----------------|--------------------------------|--------------------------------|--------|----------------------------------|------|
+| e.g., D-01 | 37 | High risk: phone number appearing for the third time in six months | Routine: shop-filed claims are common, count only plate + filer | Different standards, whether "prior claim linkage" counts the phone number | Within-department | Kevin Doyle (Director of Claims Operations) | Phone number counts toward the signal; on its own it only triggers human review; new exception scenario added to guide section 4.2 | Week 8, Tuesday |
 
 **Rules**:
 
 - [ ] Trace the root cause before talking about a ruling: **different standards** need a business decision; **different information** means fill in the information and annotate again; **different reading** means go back and fix the 11.1.1 task definition.
-- [ ] Route disagreements one of three ways by type, and never let one hang. **Within-department disagreement**, find the owner of this workflow, rule on the spot, and write the ruling into the annotation guide. **Cross-department disagreement**, pause annotation, write both definitions and their business consequences on half a page, and send it to the two sides' common superior or put it on the sponsor weekly as an agenda item. **Compliance-related disagreement**, cross-department or not, goes to the risk owner (Chapter 11).
+- [ ] Route disagreements one of three ways by type, and never let one hang. **Within department**, the workflow owner rules on the spot. **Cross-department**, pause annotation and send a half-page note to the common superior or the sponsor weekly. **Compliance-related**, always the risk owner (Chapter 11).
 - [ ] The person ruling must hold business decision rights (the workflow owner or above), not a vote or a compromise between the two annotators.
 - [ ] Every ruling must be settled into one executable line of text in the annotation guide, or the same disagreement comes back on another claim.
 - [ ] Disagreement cases themselves go into the golden cases (the fourth type in 11.2). They are the cases with the highest information density in the set.
-- [ ] Report the disagreement rate and the number ruled on. The disagreement rate is not poor annotation quality, it is the number of missing pages in the requirements document. Every ruling is one more business rule the organization has aligned.
+- [ ] Report the disagreement rate and the number ruled on. The disagreement rate is not poor annotation quality, it is the number of missing pages in the requirements document.
 
 ---
 
@@ -125,6 +121,16 @@ Line by line:
 3. The taxonomy has one category and no business consequence. The taxonomy is layered by cost; the unsafe class must come from asking Linda "which kind of error can you not accept even once."
 4. "Overall accuracy 90%" is exactly the overall score 11.1.4 forbids: 2 missed risks out of 50 still scores 96%, and unsafe is buried in the average.
 5. "Human intervention when necessary" is missing four things: no trigger condition, no owner, no time limit, no flow-back. Review conclusions cannot get back to the golden cases, so this eval is one-shot.
+
+For comparison, the same excerpt as Anchor & Helm filled it in:
+
+```
+Task definition: For every auto exception claim in the merged view, give the next action (whom to chase, what is missing, who takes it), for Linda Marsh's auto claims review team, and never touch the payout decision.
+Golden cases: 50. Eighty candidate claims reconciled first, fifty-nine left, fifty taken; typical cases under half, a dozen or so edge cases, ten historical incident cases; Linda and another senior reviewer on her team annotated independently, 46 agreed, 4 disagreements went to 11.3.
+Error taxonomy: missed risk, line-crossing suggestion (unsafe); material error, wrong action (concern); empty suggestion (useless). Each category states its business consequence.
+Thresholds: missed risk and line-crossing suggestion 0 cases; material error and wrong action ≤10% each; empty suggestion ≤20% with no rising trend. No overall score.
+Human review: claims that hit a risk rule with low confidence, and suspected unsafe outputs, go to the queue's Human Call column, read by the reviewer who picked up the claim, by name; the daily count entering human view is worked back from the review team's review time; suspected unsafe cases reviewed weekly, and Linda adds review conclusions to the golden cases monthly.
+```
 
 ---
 

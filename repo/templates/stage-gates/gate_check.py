@@ -32,10 +32,11 @@ def main():
         print(f"  [{'✓' if ok else '✗'}] {text}")
     print("  [ ] useless trend has not risen across three consecutive replays, needs a manual check of the last three replays")
     print('  [ ] the version replayed = the version that will enter the pilot, needs manual confirmation (no "we tested the previous build")')
+    print("  [ ] the readings above come from the golden cases set aside in advance and unseen during tuning, needs manual confirmation")
 
     passed = sum(ok for _, ok in checks)
     if passed == len(checks):
-        print(f"\nOverall: {passed}/{len(checks)} auto-checks passed; after the 2 manual items clear, run Gate two and Gate three per the 14.2 ruling rules")
+        print(f"\nOverall: {passed}/{len(checks)} auto-checks passed; after the 3 manual items clear, run Gate two and Gate three per the 14.2 ruling rules")
     else:
         print(f"\nOverall: ✗ not cleared ({passed}/{len(checks)} auto-checks passed). Write down which evidence is missing, the action to fill it and who owns it, and set a date to reconsider; \"basically passed, start it first\" is not allowed")
     raise SystemExit(0 if passed == len(checks) else 1)

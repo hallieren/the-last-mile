@@ -19,6 +19,6 @@
 
 ## Case Selection Rules
 
-- [ ] 6–7 typical claims + 2–3 edge cases + 1 case "even the front line finds hard."
+- [ ] 6–7 typical cases + 2–3 edge cases + 1 case "even the front line finds hard."
 - [ ] Mark the source of every case. **All synthetic data = the data feasibility hypothesis is entirely unvalidated**, and that must go into the Readout.
 - [ ] Red line: no real, identifiable customer information. If de-identified data cannot be had, use AI to generate realistic synthetic cases.

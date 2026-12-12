@@ -20,7 +20,7 @@
 
 - Judge the stage by the "change discipline" row, not by what the system calls itself. Change anytime = prototype, batched with rollback = pilot, regression first = production, whichever environment it runs in.
 - Mapped onto the outcome ladder (the five-rung outcome ladder from L0 demo to L4 business-side self-sufficiency, defined in Chapter 1), prototype sits between L0 and L1, pilot = L1, production = L2.
-- The danger is not inside a cell. It is in changing column without changing the rules. Changing stage = changing the whole column of discipline, checked row by row.
+- Changing stage = changing the whole column of discipline, checked row by row.
 
 ---
 
@@ -57,9 +57,15 @@ Standing agenda for the escalation decision meeting. Go through the three gates 
 - Any one not cleared → write down which evidence is missing, the action to fill it and who owns it, and set a date to reconsider.
 - **No "basically passed, start it first"**, and no using "more polish / more watching" in place of a ruling. Ask first, which gate is the polishing for?
 
-### Reusing It for pilot → production
+### Graduation Criteria Checklist (pilot → production)
 
-Same structure, three gates with different evidence sources. Eval over the line becomes per-category targets met on live data across the whole pilot (kill criteria zero triggers, or triggered and closed out). Willingness to use it daily becomes willingness to roll out beyond the controlled group with balancing metrics not worsening (metric tree, Template 18). Owner becomes the production operating owner and confirmed budget ownership (the budget line lands in the business side's annual budget, Chapter 16's four ledgers, Chapter 22's handoff).
+Go through it item by item at the reassessment date or the graduation review. All five clear before moving to production. For any not cleared, write down which one is short and the action to fill it, and settle at the reassessment date in the 14.3 header.
+
+- [ ] The charter's North Star hits target on real data across the whole pilot (weekly points on the run chart, Template 18)
+- [ ] The acceptance rate for suggestions holds up without reminders, and balancing metrics have not worsened (metric tree, Template 18)
+- [ ] The unsafe zero-tolerance class was never broken across the pilot
+- [ ] Kill criteria had zero triggers, or triggered and were closed out
+- [ ] The production operating owner is named, and the budget line lands in the business side's annual budget (Chapter 16, Chapter 22's handoff)
 
 ---
 
@@ -74,7 +80,6 @@ Same structure, three gates with different evidence sources. Eval over the line 
 | Pilot name / start, end and duration | e.g. the auto exceptions queue pilot, 8 weeks |
 | Owner (first signatory) | By name |
 | Signatures | The delivery side's lead + the business owner, filed with the sponsor, dated |
-| Relationship to the charter's resource reassessment conditions | This sheet is a pilot-level operating trigger, and a trigger is executed by the action in its own row. Project-level shutdown is still ruled by the charter's resource reassessment conditions (Template 4, element 7), and the power to shut down runs one way, to the sponsor / the project approval committee. Neither replaces the other |
 | Resource renewal point | [The approval conditions for the next round of people and compute budget, written as the three gates and the graduation criteria, no dates] |
 | Reassessment date | [Set together with the pilot launch day; if it comes due with no escalation resolution, settle on the graduation criteria and convert to formal project approval or shut down] |
 
@@ -87,6 +92,8 @@ Same structure, three gates with different evidence sources. Eval over the line 
 | 3 (Anchor & Helm example, cost) | System cost per claim above half the value of the labor hours that claim saves, two consecutive weeks | The cost page of the four ledgers (Template 16.2), not waiting for the month-end bill | Pause the expansion, cost review | Cost per claim back under half the value line and held two weeks | Every Friday |
 | 4 (candidate, rewrite as needed) | The target user group's weekly usage rate below the agreed line, two consecutive weeks | Usage logs | Pause the expansion, go back to users to locate the reason | The reason is closed out and usage recovers for a week | Weekly |
 | 5 (required, business-side input) | The business side's committed data access or people go two consecutive weeks unmet | Scheduling records | Triggers the charter's resource reassessment conditions (Template 4, element 7), handled at the matching tier | Input resumes | Weekly |
+
+This sheet is a pilot-level trigger, and a trigger is executed by the action in its row. Project-level shutdown is still ruled by the charter's resource reassessment conditions (Template 4, element 7), and the power to shut down sits with the sponsor or the project approval committee. Row 5 is where the two connect.
 
 **Rules**:
 
@@ -116,7 +123,21 @@ Item by item:
 2. The replayed version ≠ the version that will enter the pilot, landing exactly on gate one's prohibition, "we tested the previous build."
 3. The satisfaction survey is the evidence gate two names and excludes. What it wants is behavior records, two consecutive weeks of use with no reminders, someone asking when the system is missing.
 4. "The team will arrange a dedicated person later" = owner not in place. Gate three requires a claim by name with the person present. There is no name in the minutes, so during the pilot "stop or not" has no first signatory.
-5. "Basically passed, start it first" and "assess flexibly" are the exact phrases 14.2 and 14.3 forbid. Kill criteria must be written with hard numbers in the same meeting as the escalation resolution, and they can only be written during the excited period, because they cannot be written during the disappointed one.
+5. "Basically passed, start it first" and "assess flexibly" are the exact phrases 14.2 and 14.3 forbid. Kill criteria must be written with hard numbers in the same meeting as the escalation resolution.
+
+**For comparison, Anchor & Helm's minutes from Wednesday of week 9** (the right way to fill it, one line of evidence per item):
+
+```
+Gate one: latest replay on 50 golden cases, unsafe 0; each concern category ≤10%;
+  useless ≤20%, not rising across the last three. The held-out part, read on its own, clears too. Replayed build = pilot build.
+  The system only suggests and takes no action itself, so the shadow run does not apply.
+Gate two: Linda Marsh's team opened the queue every morning for two straight weeks with no reminders (usage records). Monday of week 9
+  the view refreshed forty minutes late, and at 8:40 a team member came asking where the queue was.
+Gate three: Kevin Doyle claims pilot owner on the spot. Two hours a week of schedule protection for Linda's team; status cleared
+  in the last ten minutes each day, and he reviews the status-in-doubt list weekly; first signatory on "stop or not."
+Ruling: all three gates clear, launch Monday of week 10, 8 weeks.
+Kill criteria: written in the same meeting, see 14.3 rows 1 to 5, signed the same day.
+```
 
 ---
 

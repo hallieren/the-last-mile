@@ -33,7 +33,7 @@ Interview output, a first draft of the matrix's first column plus an open questi
 
 - **Column one**. Specific to this project, taken from the constraint interview. "Complies with the company data standard" does not count as filled in. "Customer-identifiable information may not leave the claims domain" does.
 - **Column two**. A mechanism, not a promise. "We will be careful" does not count. Being able to write "at which layer, by what means, and how an error gets caught" does. **One line at the end of every cell, "Cost,"** who spends how much extra time under this way of satisfying it, and what information or capability is given up. Costs that never reach the table let constraints accumulate in one direction only (Chapter 12, failure mode 4).
-- **Column three**. Real names. The day a name goes on, the reviewer turns from judge into co-author. Blank = this row has no owner yet, handle it as an open question.
+- **Column three**. Real names. The day a name goes on, the reviewer turns from judge into co-author. Blank = this row has no owner yet, handle it as an open question. The maintainability row's signer may not come from this project's delivery team. It is signed by the business line's IT or ops, or left blank, because self-signing is signing yourself an ops commitment with no end date.
 
 **Row-by-row filling guide** (the mechanism material is long, moved into numbered notes below the table):
 
@@ -72,11 +72,12 @@ Interview output, a first draft of the matrix's first column plus an open questi
 
 **Organizing principle. Organize by the reviewer's point of view. Whatever answer he wants, write it in advance.** Open every section with one line naming which of the reviewer's questions this section answers. Send it a week ahead. Confirm section by section at the meeting, and debate only the open questions (§8).
 
+**The minimum to send.** When time is short, keep the §1 answers-first page plus the five things the chapter names, §2 data flow diagram, §3 permissions, §4 trail, §7 rollback, §8 open questions. §5 can be drawn into §2's diagram, and §6 can cite the matrix's human oversight row. The core of what Anchor & Helm sent in week 8 was these five (the confirmation meeting in Chapter 12).
+
 ### §0 Cover
 
 - The system in one sentence (precise to workflow claim level) + the review scope (which components are under review, which are explicitly not)
 - **Byline, two lines. Solution design (the deliverer) / constraint design (the risk owner and the other signers)**, and everyone named in column three appears here. The review conclusion memo goes out from these two jointly, recipients see two senders, and it is not downgraded to one approver's signature
-- **Rule for the maintainability row's signer**. The signer may not come from this project's delivery team. Either it is signed by the business line's IT or ops, or it is left blank and handled as an open question. Self-signing does not count, that is signing yourself an ops commitment with no end date
 - Nature of the review, a confirmation meeting (every row of the matrix is signed) / a ruling meeting (open questions exist, list them)
 
 ### §1 Answers-First Page (One Page)
@@ -116,6 +117,8 @@ Attach the verification method. Take N de-identified records, run a re-identific
 ### §6 Human Oversight Design
 
 One line each for question × mechanism × evidence (time, the arithmetic of daily volume divided by the review time budget; ability, a sample of the reason column; authority, a demonstration of the stop path).
+
+How to write the "time" line (demonstration numbers). 120 rows a day enter the queue, reading the reason and deciding takes about 2 minutes a row, 240 minutes in all. The team sets aside 4 people × 60 minutes = 240 minutes a day for queue review, so it fits. Claims beyond that stay in the old process by risk ranking. If the two sides do not match, change the volume cap, not the assumption about review time.
 
 ### §7 Rollback Path
 

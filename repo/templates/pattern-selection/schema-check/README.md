@@ -10,4 +10,6 @@
 | `sample/schema.json` | Minimal sample schema definition | Field name → `{type, required, enum?}`; type is one of string / number / boolean |
 | `sample/extractions.jsonl` | Sample extraction output to validate (Sample data comes from the book's Anchor & Helm case, with 3 rejects) | One JSON object per line |
 
+The sample schema uses claim intake fields, not the four fields of Chapter 10's step one. For your own step, pass your own definition with `--schema`. Run with no arguments, it should report "6 total: passed 3, rejected 3", with lines 2, 3 and 4 rejected.
+
 Schema validation only catches format errors; semantic errors, where the format is right but the content is wrong, are watched for by `../spot-check/`. Identifiable information in the sample has been replaced with placeholders per the privacy line in Template 12.1.

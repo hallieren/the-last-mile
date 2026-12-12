@@ -11,3 +11,5 @@ Purpose: turn the five-axis self-assessment scores (engineering depth / AI engin
 | sample/team/*.csv | Three team samples (member-a same as above; b and c are placeholder demo data) | Team rollup demo input |
 
 Scoring method (behavior anchors, self-rating questions, blind calibration) is in the Template 3 text. Re-score every quarter and archive the CSV by date.
+
+**Check your result**. Run `radar.py` with no arguments. It should write `sample/radar.svg` and its last line should start with "Lowest axis: field judgment (2.1)." In the `team-summary.py` output, the lowest axes for the three rows are field judgment (2.1), narrative (2), and engineering depth (2). For a filled-in archive (date, scores, one sentence of evidence per axis, 30-day action), see the archive example in Template 3.6.

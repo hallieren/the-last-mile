@@ -49,13 +49,14 @@
 | Signal | Source (Department / Proposer / Date) | n | Status | Trigger / Revival Condition |
 |------|--------------------------|---|------|----------------|
 | Repair shop response time as a metric | Anchor & Helm / the survey team lead / week 23 | 1 | candidate | Any second project that raises an "outside party response time" need promotes this to a memo |
+| Productizing the eval harness (golden case management and replay) | Anchor & Helm / you / week 29 (Chapter 22) | 1 | candidate (still n=1 in week 32) | When Swiftway starts managing golden cases and hits the same thing, promote it to a memo (it later became memo #2) |
 | The queue scaffold | Anchor & Helm + Swiftway / you / after week 32 (memo #3) | 2 | refused, recorded (conflicts with the existing roadmap) | Raise it again when the platform roadmap touches a rework of queue shape |
 
 Three rules. n=1 is registered, not reported. A refused memo goes into the table together with the reason for refusal, and its revival condition is written as events, not dates (the same form as Chapter 8's scope decision log). Go through the table once a quarter. **A memo that was refused but recorded is still an asset**.
 
 ## 24.2 Closeout Asset Recovery Checklist
 
-**Three triggers**, the fixed retrospective N weeks after launch / before anyone moves posts / the quarterly asset inventory. Hang it on any one of them and recovery has a date, and past that window it does not happen by default. **Guiding principle**, the code may sit in the same git, but structure that was never declared is the same as structure that does not exist. Code files belong to the business line repo (Chapter 15). Schema design, the error taxonomy, and the key judgments belong to no repo at all. The four classes correspond to Chapter 23's four asset classes (component / template / judgment rule / metric model), ordered here the way an asset inventory counts them.
+**Three triggers**, the fixed retrospective three months after launch / before anyone moves posts / the quarterly asset inventory. Hang it on any one of them and recovery has a date, and past that window it does not happen by default. **Guiding principle**, the code may sit in the same git, but structure that was never declared is the same as structure that does not exist. Code files belong to the business line repo (Chapter 15). Schema design, the error taxonomy, and the key judgments belong to no repo at all.
 
 **Three questions per item**. Is it general (does it still hold in another industry)? What is n (how many projects have hit it)? Destination, **admit** (through Chapter 23's admission review, registered into the Template 23 asset register, must have an owner) / **send a memo** (n≥2 and at platform capability level, through 24.1) / **leave it in the business line repo** (business-line-specific, with one line on why it is not recovered). **The first two exits are not mutually exclusive.** A component at platform capability level usually goes into the library and gets reported as well (a refused report still stays in the library), and only "leave it in the business line repo" is an exclusive exit.
 
@@ -66,12 +67,12 @@ Three rules. n=1 is registered, not reported. A refused memo goes into the table
 | **Judgment** | Key judgments / failure modes and incident retrospectives / annotation disagreement rulings as precedent | | | | |
 | **Metrics** | Metric definition tree / thresholds and acceptance lines / reason code enumeration / balancing metrics | | | | |
 
-**Anchor & Helm's sample rows** (what actually happened in Chapter 24, including the note added after the asset inventory, memo #1 went out in week 32):
+**Anchor & Helm's sample rows** (what actually happened in Chapter 24, n counted as of week 32, the week memo #1 went out):
 
 | Asset | Class | General? | n= | Destination |
 |------|----|--------|----|------|
 | Decision trail schema | Code | Yes (a structural requirement) | 2 | Admit + send a memo (#1) |
-| eval harness | Code | Yes | 2 | Send a memo (#2) |
+| eval harness | Code | Yes | 1 | Into the candidate register (24.1.3), promoted to memo #2 once Swiftway hit it |
 | Queue skeleton | Code | Yes | 2 | Send a memo (#3, refused → the register). Admitted at the same time (Template 23) |
 | The five rules of thumb | Judgment | No. Tacit knowledge does not transfer. The method for mining it transfers (Chapter 23) | 1 | Stays with the business side. The three-layer probing method is admitted |
 | "Chase priority ≠ risk priority" | Judgment | Yes (a key judgment transfers) | 1 | Admitted (Template 23. Validation count 1 at the asset inventory, marked "awaiting a second field test." Raised to 2 after the week 31 re-verification at Swiftway) |
@@ -83,17 +84,7 @@ Three rules. n=1 is registered, not reported. A refused memo goes into the table
 - [ ] Every admitted item has an owner (Chapter 23, an asset with no owner rots in six months).
 - [ ] Every n=1 candidate has its trigger condition written down (24.1.3).
 
-**Field mapping, the 24.2 recovery checklist ↔ the 23.2 asset register** (the bridge across the river for the "admit" exit. The counting finishes in this sheet and the registration lands in Template 23.2, which keeps two registration systems from growing apart):
-
-| 24.2 Recovery Checklist Field | 23.2 Asset Register Field | How It Maps |
-|------------------|--------------------|----------|
-| Class (code / documents / judgment / metrics) | Class (component / template / judgment rule / metric model) | One to one (Chapter 23's four asset classes), code → component, documents → template, judgment → judgment rule, metrics → metric model |
-| What goes through, item by item | Name + in one line | The one-line description is filled in at the admission review (23.3) |
-| General? | / (not in the register) | A test field. Answer "no" and it takes the "leave it in the business line repo" exit, producing no register row |
-| n= | Validation count | The same count. After registration it keeps accumulating with reuse. n=1 is marked "awaiting a second field test" |
-| Destination | / (not in the register) | "Admit" generates one register row. "Send a memo" goes through 24.1 separately, and the two exits are not mutually exclusive |
-| owner | owner | The same person. Claimed at the recovery count, confirmed at the admission review as knowing and agreeing (assignment in absentia does not count) |
-| / (the recovery checklist has no such three columns) | Source project / Last updated / Status | Filled in at admission. Source = the project the asset inventory sits in. Last updated = the admission date. Status defaults to active |
+**How an admitted item lands in Template 23.2**: copy each "admit" item into the register as one row. Rename the class (code → component, documents → template, judgment → judgment rule, metrics → metric model). n becomes the validation count. The owner is the same person and must know and agree. Fill in source project, last updated and status at admission. "General?" and "Destination" are used only in this sheet and do not go into the register.
 
 ## Code Hooks
 

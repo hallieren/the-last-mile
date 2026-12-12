@@ -17,23 +17,21 @@ The first comes from the top. Thursday evening Grant Whitmore forwards a board e
 
 The third is the one the Field MVP itself pointed to, an action queue for exception claims (the queue that lines up the next action for every claim), carrying ten scored cases and three unsafe marks (output a real user judged should never have appeared). Turn the clock back and this is exactly the two weeks before the charter meeting in Chapter 4.
 
-All three "can be built." With today's model capability there is almost no proposal that "cannot be built," and that is precisely the problem. There are already enough ideas. What you need is a discipline for eliminating them.
+All three "can be built." With today's model capability there is almost no proposal that "cannot be built," and that is precisely the problem. What you need is a discipline for eliminating them.
 
 ## Why This Is Hard: Ideas Became Free, Validation Did Not
 
-Chapter 1 covered demo inflation. Demos got so cheap that being impressive no longer proves anything. The same inflation has an earlier form inside an organization, idea inflation. Proposing a software requirement used to mean the proposer had at least worked out the workflow and the fields, so the proposal itself carried a cost. Today anyone who finishes reading one news item can produce an AI use case that sounds like it holds up. The cost of producing an idea has fallen close to zero.
+Chapter 1 covered demo inflation. Demos got so cheap that being impressive no longer proves anything. The same inflation has an earlier form inside an organization, idea inflation. Today anyone who finishes reading one news item can produce an AI use case that sounds like it holds up. The cost of producing an idea has fallen close to zero.
 
-Building got cheap too (Chapter 0). What did not get cheap is everything around the build. Validating a use case means a pilot (real users, real use, inside a controlled scope), and a pilot spends data access, front-line time, review and adoption. So a wrong pick still costs a quarter of the organization's attention, plus the most expensive item of all, its patience for "this AI thing." When the first AI project fails, what burns is AI's name at this company, and the next project breaks ground on the rubble.
+Building got cheap too (Chapter 0). What did not get cheap is everything around the build. Validating a use case means a pilot (real users, real use, inside a controlled scope), and a pilot spends data access, front-line time, review and adoption. So a wrong pick still costs a quarter of the organization's attention, plus the most expensive item of all, its patience for "this AI thing."
 
-An open funnel mouth, an expensive funnel bottom, and no gate in between. That is the assembly line enterprises use to mass-produce zombie AI projects. Worse, the bill for picking the wrong use case arrives three months later, and by then nobody records the cause of death as "we picked the wrong use case." They record "the model is not good enough," "the data is garbage," "the users would not cooperate."
+An open funnel mouth, an expensive funnel bottom, and no gate in between. That is the assembly line enterprises use to mass-produce zombie AI projects.
 
-So this judgment is worth writing as one sentence. Picking the use case is the deliverer's single highest-leverage decision, higher than any architecture decision. Get the architecture wrong and you refactor. Get the prompt wrong and you edit it. Get the use case wrong and three months go to zero, with trust overdrawn.
-
-People who got one through say the same. In a 2026 talk Adam Nahari, describing a crew scheduling project at a large cargo airline, said to pick one or two problems, not forty, and his five tests for a good one include a named user, a person and not a department, and a baseline agreed upfront. The lead for Snowflake's internal sales AI tools chose to answer 50 questions 95% right before widening.
+Picking the use case is the deliverer's single highest-leverage decision, higher than any architecture decision. Get the architecture wrong and you refactor. Get the prompt wrong and you edit it. Get the use case wrong and three months go to zero, with trust overdrawn.
 
 ## Where the Right to Screen Comes From Inside a Company
 
-Answer a prior question first. On what grounds do you decide that a business unit's idea is not to be built? A team from outside can say "I took on this one thing, not every idea you have." You cannot say that sentence. Claims' asks belong to Claims. You are not their superior and you are not their review committee. Veto a department's proposal on your personal professional judgment and it works the first time. The second time they go around you. The third time they go straight to Grant Whitmore. The right to screen has two sources, and neither one is granted by you to yourself.
+Answer a prior question first. On what grounds do you decide that a business unit's idea is not to be built? You are not their superior and you are not their review committee. Veto a department's proposal on your personal professional judgment and it works the first time. The second time they go around you. The third time they go straight to Grant Whitmore. The right to screen has two sources, and neither one is granted by you to yourself.
 
 **One, the intake gate.** Every AI idea comes in through the same entrance, the same five-question sheet, the same elimination rule, hung on the company's existing project approval review or requirements review. The gate's force does not come from your judgment. It comes from which meeting it hangs on, who backs it, and whether it is written into policy. Behind the gate you are only the person who fills the sheet in. What gets eliminated is the idea that does not pass the sheet, not the idea you dislike. Chapter 25 turns all of this into organization-level intake discipline. This chapter is its hand-built version.
 
@@ -43,18 +41,16 @@ Before the gate exists, the substitute is repetition. The same sheet, the same r
 
 ## Prior Art, and What AI Changed
 
-Two ideas from sales carry this chapter. From Neil Rackham's *SPIN Selling* (paraphrased), the implication question, which pushes "this is pretty annoying" into "what happens if it is not fixed, and who takes the blame for it?" That is Pain. From the Michael Bosworth line of Solution Selling (paraphrased), qualification, screening an opportunity for fitness before work starts, because chasing the wrong deal costs far more than losing one. That is ROI, asked up front.
-
-Both assume the thing can be built. An AI use case gets no such default, so three questions are added. Data asks whether the raw material is there. Decision asks how many errors are allowed and who backstops them. Risk asks how far an error travels and whether it can be pulled back. Together, five questions.
+Pain comes from the implication question in Neil Rackham's *SPIN Selling* (paraphrased), which pushes "this is pretty annoying" into "what happens if it is not fixed, and who takes the blame for it?" ROI comes from qualification in the Michael Bosworth line of Solution Selling (paraphrased), screening an opportunity before work starts. Both assume the thing can be built. An AI use case gets no such default, so three questions are added. Data asks whether the raw material is there, Decision how many errors are allowed and who backstops them, Risk how far an error travels and whether it can be pulled back.
 
 ## The Five-Question Framework and the Elimination Table
 
-The five-question framework, five test questions for judging an AI use case, each scored 1 to 5. Read the table by looking first at the third column, the test question, and the fifth column, what a low score looks like. Leave the fourth column for when you come back to score.
+The five-question framework, five test questions for judging an AI use case, each scored 1 to 5.
 
 | # | Question | Test Question | What a 5 Looks Like | What ≤2 Typically Looks Like |
 |---|-----|----------|----------|----------------|
 | 1 | **Pain** | Whose action is bleeding? Is the bleed rate (loss per unit of time, hours, complaints, fines, churn) measurable? | A specific person + a specific action + a measured bleed rate; leave it and someone keeps taking blame or paying out | Cannot name the person or the action; or after the follow-up "what happens if it is not fixed," the answer is "not much" |
-| 2 | **Data** | Does the data this action needs exist? Can you get it? Can you trust it? (A pre-check. The full grading is the data fitness ladder in Chapter 9, the grading of whether data is fit enough, and that ladder and the outcome ladder in Chapter 1 are two different ladders) | Data exists, the business owner is named, samples are in hand, spot checks hold up | The key data does not exist, or there is no realistic path to getting it |
+| 2 | **Data** | Does the data this action needs exist? Can you get it? Can you trust it? (A pre-check. The full grading is the data fitness ladder in Chapter 9) | Data exists, the business owner is named, samples are in hand, spot checks hold up | The key data does not exist, or there is no realistic path to getting it |
 | 3 | **Decision** | Which decision point does AI enter? How many times may it be wrong there? Who backstops it, and how fast does the error surface? | It enters at the advise layer; the backstop is named; errors are visible on the spot and can be overridden | Real-time and outward-facing with nobody backstopping; or a decision with near-zero tolerance handed to AI to execute directly |
 | 4 | **Risk** | What does the worst single output cause? Does it reach only inside, or customers, regulators, money? Can the loss be closed out? | The worst output's loss stays inside and can be closed out, and it sits outside the agreed red lines | One bad output reaches a customer or a regulator, and it cannot be taken back |
 | 5 | **ROI** | What is the arithmetic that turns the outcome metric's improvement into money? Who owns that bill? | An outcome metric + the conversion arithmetic + a person willing to carry that number in his own reporting | Only activity metrics ("it launched," "92% accuracy," numbers that say only what was done). Chapter 1 covered why they do not survive the boardroom |
@@ -63,25 +59,37 @@ The elimination table is the summary of the five-question scores, plus one non-n
 
 > **Any question scoring ≤2 is eliminated outright. No weighting, no averaging, no "considering it in the round."**
 
-This is weakest-link logic, not sum logic, because the relationship among the five questions is multiplication. A use case scoring 1 on Data cannot be built however much Pain there is, the raw material will not feed in. A use case scoring 1 on Risk will not be allowed to launch once built. The only function of a weighted average is to translate "not feasible" into "ranked low," and a project ranked low still gets started in a year with budget to spare. A weighted average is the excuse you reach for when you do not want to eliminate anything.
+This is weakest-link logic, not sum logic, because the relationship among the five questions is multiplication. A use case scoring 1 on Data cannot be built however much Pain there is, the raw material will not feed in. The only function of a weighted average is to translate "not feasible" into "ranked low," and a project ranked low still gets started in a year with budget to spare. A weighted average is the excuse you reach for when you do not want to eliminate anything.
 
 A 3 is a conditional pass. The evidence is not hard enough yet, so write the validation action that closes the gap into the sheet, with a deadline. Not met by the deadline, it drops to 2. Elimination is not a death sentence either. Every eliminated candidate gets one line of re-evaluation condition, what evidence, if it appears, makes it worth running the five questions again. "Not now" needs an exit before elimination can be enforced at all.
 
-Scoring takes evidence only, numbers, users' own words, data samples. The five questions burn evidence, not cleverness, and the evidence is all the stock you built up in the earlier chapters, the MVP scoring sheet, the friction log, the informal annotation that started in week 2.
+**Where the lowest score sits is where you are stuck, and that sets the next step.** Fill in only that question's evidence, nothing else. At a 3 it is the condition for passing. At 2 or below it is the re-evaluation condition after elimination.
+
+| Lowest Score On | Common Signal | Next Step | See |
+|---|---|---|---|
+| Pain | Cannot name the person or the action, and the follow-up gets "not much" | Ask in person, "if this goes unfixed for three months, what happens, and who suffers?" Measure one bleed rate | Chapter 6 |
+| Data | "The business unit says it is all there," and no sample in hand | Get one real sample, find the named business owner, spot-check a few key fields | Chapter 9 |
+| Decision | Nobody can say which decision point AI enters, and nobody will backstop it | Point to the decision point in the real workflow, and get the backstop to agree | Chapter 6 |
+| Risk | Nobody can write out the worst single output word for word | Write that sentence out, and check it against the red lines to see whether it leaves the building | Chapter 12 |
+| ROI | Only "it launched" or "accuracy is X%" | Write the arithmetic that turns it into money, and find a person willing to carry it in his own reporting | Chapter 18 |
+
+No question below 3, and the candidate goes into charter negotiation with its conditions (Chapter 4). Eliminating everything is a legitimate result too. Go back to discovery to find an opportunity. Do not loosen the standard and screen again.
+
+Scoring takes evidence only, numbers, users' own words, data samples. The evidence is all the stock you built up in the earlier chapters, the MVP scoring sheet, the friction log, the informal annotation that started in week 2.
 
 > **Any score with a blank evidence column is treated as a 2.**
 
 The **pass / concern / unsafe / useless** scale from Chapter 0 is for a real user to react to a single output. The five questions' 1 to 5 is for you to find an opportunity's weakest link. Two scales, two uses. Do not mix them.
 
-The internal reader holds two things a person taking projects from outside cannot get. Both have to be written as actions, not as consolation.
+The internal reader holds two things a person taking projects from outside cannot get.
 
-One, ask the implication before the proposal takes shape. Run into the proposer in the corridor and ask in passing, "if this is not fixed, what does it look like three months from now, and who suffers?" Many ideas fall apart in the other person's own answer, never entering the sheet, never entering a report, without offending anyone. The cheapest moment to eliminate an idea is before it has become a forwarded email.
+One, ask the implication before the proposal takes shape. Run into the proposer in the corridor and ask in passing, "if this is not fixed, what does it look like three months from now, and who suffers?" Many ideas fall apart in the other person's own answer, without offending anyone. The cheapest moment to eliminate an idea is before it has become a forwarded email.
 
 Two, a record of past rejections is the hardest local evidence there is. Which department proposed the same thing two years ago, which question it died on then, and where that money went instead, only someone who has been at this company can look up. Put it in the evidence column and it beats any industry news, because the proposer remembers that episode too. The precondition is that the sheet from back then can still be found, so file every elimination table.
 
 ## At Anchor & Helm: Three In, One Out
 
-Three candidates, one at a time through the sheet. The full scorecard is in [Template 7](../appendices/template-07-five-questions.md). Here are the decisive rounds.
+The full scorecard is in [Template 7](../appendices/template-07-five-questions.md). Here are the decisive rounds.
 
 **Candidate one, the service chatbot (the board's suggestion).**
 
@@ -101,7 +109,7 @@ This candidate dies faster than expected, and the murder weapon is SPIN's implic
 
 "After the report goes out, who replies or follows up?" He thought longer. "...Grant looks at two numbers. Everyone else files it."
 
-The bleed rate is near zero. The pain is in the annoyance of producing it, not in any business consequence. Pain 1, and the conclusion is settled on that one question, with the other four filled in afterward for the file. That is how the elimination table saves time.
+The bleed rate is near zero. The pain is in the annoyance of producing it, not in any business consequence. Pain 1, and the conclusion is settled on that one question, with the other four filled in afterward for the file.
 
 The monthly report's annoyance is not undeserving of help, but what it is worth is forty minutes of goodwill, not a three-month project. A few weeks later you automated, in passing, the reporting spreadsheet Kevin gets questioned about most, and Chapter 5 already showed you what those forty minutes bought. Eliminating a project is not the same as eliminating the other person's problem.
 
@@ -137,9 +145,9 @@ Grant studies the sheet for a while. He does not ask "why are we not doing it." 
 
 He puts the page in his bag. "I will take this. If the board asks, I will say it this way. On exceptions, let us set the metric at a meeting next week." That "meeting next week" is the charter meeting you saw in Chapter 4.
 
-This scene is worth one line of retrospect. "I am not doing it" is a position, and positions get haggled over. "The evidence says not yet" is a judgment, and rebutting it takes better evidence, and nobody in the room has evidence harder than your ten cases. The re-evaluation condition then turns "no" into "not now." Elimination becomes a conclusion the future can overturn, not a taking of sides.
+"I am not doing it" is a position, and positions get haggled over. "The evidence says not yet" is a judgment, and rebutting it takes better evidence, and nobody in the room has evidence harder than your ten cases.
 
-If you run intake for several departments, three more pieces are worth adding, and all three are optional. A referral route for every eliminated ask (a standard tool, self-serve, or an outside purchase with ops ownership written down), a recheck owner who rereads the re-evaluation conditions each quarter, and a three-row sheet for ranking two candidates that both passed, with the opportunity cost written on the same page. They are in [Template 7](../appendices/template-07-five-questions.md). Chapter 25 upgrades this whole move into organization-level intake discipline. Today's twenty minutes is its first rehearsal.
+If you run intake for several departments at once, section 7.4 of Template 7 has three optional pieces, the referral route, a recheck owner for re-evaluation conditions, and cross-department ranking. A single project does not need them.
 
 ## Failure Modes
 
@@ -147,7 +155,7 @@ If you run intake for several departments, three more pieces are worth adding, a
 
 **2. Taking the wishlist.** The readout succeeds and you accept every "AI requirements list" the departments send, straight into the backlog (the list of what is queued to be scheduled), scheduled in the order received. The social cost of refusing is payable immediately, offending the proposer on the spot. The cost of accepting arrives three months later. But a wishlist is wishes sorted by rank, not opportunities sorted by evidence.
 
-**3. Picking the one the executive is most excited about.** Grant's eyes light up at one idea and the project team automatically ranks it first. An executive's excitement is an approximate signal for resources and air cover (the senior cover that stands in front of you), so a team moving toward the light is being rational. But excitement measures how good an idea sounds when spoken. It is demo inflation's conference-room version, measuring narrative quality, not workflow leverage. On ROI settlement day, that applause does not discount to a cent.
+**3. Picking the one the executive is most excited about.** Grant's eyes light up at one idea and the project team automatically ranks it first. But excitement measures how good an idea sounds when spoken, not workflow leverage. On ROI settlement day, that applause does not discount to a cent.
 
 ## Next Monday
 
@@ -160,17 +168,17 @@ If you run intake for several departments, three more pieces are worth adding, a
 
 ```text
 In the repo/ directory of the the-last-mile repository, help me do the Chapter 7 Next Monday actions. First run python3 templates/five-questions/onepager.py
-with the built-in sample and show me a one-page elimination table. Then copy scorecard.csv into my own scorecard. I give the candidates
+with the built-in sample and show me a one-page elimination table. Then copy scorecard.csv once per candidate as my scorecards. I give the candidates
 and the evidence for each question, you fill it in, the evidence column takes only numbers, quotes, and samples, and if I say an adjective, hand it back
-for me to replace. I score, you do not. When filled in, rerun onepager.py pointed at my file, leave the one-pager for me to deliver in person, and add no conclusions of your own. If any command errors, stop and show me the output.
-Everything I paste is de-identified. If you see what looks like a real name, ID number or phone number, stop and tell me.
+for me to replace. I score, you do not. When filled in, rerun onepager.py pointed at my files, leave the one-pager for me to deliver in person, and add no conclusions of your own. If any command errors, stop and show me the output.
+Everything I paste is de-identified. People appear as code names or job titles, and I swap in real names locally at the end. If you see what looks like a real name, ID number or phone number, stop and tell me.
 ```
 
 ---
 
 ## Chapter Kit
 
-- **Judgment frameworks.** The five-question framework (Pain / Data / Decision / Risk / ROI, each with its test question) + the elimination table (1 to 5, weakest-link logic, any question ≤2 eliminated outright, no weighted average; a 3 is a conditional pass; every elimination must carry a re-evaluation condition); two scales with two jobs, pass / concern / unsafe / useless tests a single output, 1 to 5 screens opportunities; optional pieces when you run intake for several departments (the referral route, the recheck owner, the three rows for cross-department ranking, see Template 7)
+- **Judgment frameworks.** The five-question framework + the elimination table (any question ≤2 eliminated outright, a 3 is a conditional pass, every elimination carries a re-evaluation condition); the question holding the lowest score is the evidence to fill in next
 - **Templates.** [Template 7](../appendices/template-07-five-questions.md), the Five-Question Opportunity Rubric, the five-question scorecard (with 1/3/5 anchors and an evidence column) + the elimination table + the reporting one-page format
 - **Key judgments**
   - "The cost of producing an AI idea has fallen close to zero, the cost of validating one is still expensive, and the mouth of the funnel must have discipline."

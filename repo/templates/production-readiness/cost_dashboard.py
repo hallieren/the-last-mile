@@ -32,6 +32,8 @@ def main():
             per_stage[row["stage"]] = per_stage.get(row["stage"], 0) + cost
             stages[row["stage"]] = stages.get(row["stage"], 0) + cost
 
+    if not claims:
+        raise SystemExit("No data rows in the CSV")
     totals = sorted(sum(s.values()) for s in claims.values())
     n = len(totals)
     p95 = totals[-(-95 * n // 100) - 1]

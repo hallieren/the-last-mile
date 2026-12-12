@@ -18,8 +18,9 @@ def main():
     p = argparse.ArgumentParser(description="Eval running scaffold (Template 11): compares golden cases against system output, produces a §2.4 format replay report")
     p.add_argument("--golden", default=str(here / "sample" / "golden_cases.csv"), help="Columns: case_id,input,expected_category,mismatch_verdict")
     p.add_argument("--output", default=str(here / "sample" / "system_output.csv"), help="Columns: case_id,output_category")
-    p.add_argument("--report", default=str(here / "sample" / "replay.csv"), help="Replay report output path (case_id,category,verdict)")
+    p.add_argument("--report", help="Replay report output path (case_id,category,verdict); defaults to replay.csv next to the system output CSV")
     args = p.parse_args()
+    report = args.report or str(Path(args.output).with_name("replay.csv"))
 
     golden = read_csv(args.golden)
     outputs = {r["case_id"]: r["output_category"] for r in read_csv(args.output)}
@@ -35,7 +36,7 @@ def main():
         note = "=" if verdict == "pass" else f'≠ actual "{got}"'
         print(f"{cid}  expected \"{g['expected_category']}\"  {note}  → {verdict}")
 
-    with open(args.report, "w", newline="", encoding="utf-8") as fh:
+    with open(report, "w", newline="", encoding="utf-8") as fh:
         writer = csv.writer(fh)
         writer.writerow(["case_id", "category", "verdict"])
         writer.writerows(rows)
@@ -43,7 +44,7 @@ def main():
     counts = {}
     for _, _, v in rows:
         counts[v] = counts.get(v, 0) + 1
-    print(f"\n{len(rows)} cases total: " + ", ".join(f"{k} {n}" for k, n in sorted(counts.items())) + f"; replay report → {args.report}")
+    print(f"\n{len(rows)} cases total: " + ", ".join(f"{k} {n}" for k, n in sorted(counts.items())) + f"; replay report → {report}")
     print("Run threshold_report.py for the pass/fail call (per category, no overall score, Template 11.1.4)")
 
 

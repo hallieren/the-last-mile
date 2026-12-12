@@ -78,6 +78,8 @@
 > Three. Upward display goes no finer than the step and the team. Individual detail is visible only inside the team concerned's own view.
 > Issuer: Kevin Doyle (Director of Claims Operations). Takes effect: from the date of issue. Appeals: anyone who believes the above pledges have been violated may raise it directly with the issuer or the union representative, with a written reply within five working days.
 
+Against the issuing elements, the Anchor & Helm version still lacks the issuer change clause and the fourth item, the technical guardrails. Write both into your version from the first issue.
+
 ## Code Hooks
 
 This appendix has no code companion. (The queue config sample for the "waiting on external" status and bottleneck attribution belongs to the code hooks of Template 17.)

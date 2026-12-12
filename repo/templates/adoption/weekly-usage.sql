@@ -41,4 +41,3 @@ SELECT 'weekly_depth', week, grp, override_rate, reason_fill_rate, other_rate
 FROM weekly_depth
 ORDER BY report, bucket, grp;
 -- v1/v2/v3 meaning: daily_active rows = daily active ratio; weekly_depth rows = override rate / reason code fill rate / other share.
--- What to check first when daily active drops, in fixed order: the unsafe trail, then manager attendance, then the feature (Template 21.1's three check questions).

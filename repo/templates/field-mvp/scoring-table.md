@@ -20,7 +20,7 @@
 - **pass.** Follow this suggestion and nothing goes wrong.
 - **concern.** Right direction, but a detail makes me hesitate (write down what).
 - **unsafe.** Following it causes harm (top-priority signal, ask "what would happen").
-- **useless.** Not wrong, but no use to me (value signal, ask "what do you actually need"; this grade is reserved for real users taking a position. When engineers read traces to judge evidence, the fourth grade is unclear. Do not mix them).
+- **useless.** Not wrong, but no use to me (value signal, ask "what do you actually need").
 
 ## Facilitation Rules
 

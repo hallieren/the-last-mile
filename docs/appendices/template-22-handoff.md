@@ -15,52 +15,34 @@
 | Project / system | |
 | Handoff start date / target exit date | |
 | Response window (length and scope, terms in 22.3) | |
-| Signatures (four owners + the delivering team's lead) | |
+| Signatures (the people on the owner sheet + you) | |
 | Transfer ledger entry number (PMO AI system transfer ledger) | |
 
-### 22.1.1 Owner Placement Sheet
+### 22.1.1 Owner Sheet (Two Owners + the Three AI Items)
 
-Rules: one real name per row. One person may hold several rows, but each row holds only one name. "The team is responsible" means nobody is responsible.
+Rules: a real name in every row, never a department or team. One person may hold several rows; where a row truly needs two signers, say what each one signs for. "The team is responsible" or "ops" means nobody is responsible. The last three rows are the three AI items. The vocabulary of a traditional IT handoff does not have them, and they are the easiest to miss.
 
 **Blank template**:
 
-| Role | Responsibility | Real Name |
+| Role | What It Covers | Real Name |
 |------|------|------|
 | System owner | Budget and priorities, the four-ledger running budget (Chapter 16), request scheduling, first signature on whether to stop | |
 | Maintenance owner | Code and production, gatekeeping rights over every module, releases, first-line incident response | |
-| Eval guardian | Approving new golden cases, the weekly review, annotation guide version control | |
-| AI dependency owner | Model and platform changes, evaluating and signing off on provider model version upgrades, dependency library changes, and platform migrations | |
-
-**Anchor & Helm example**:
-
-| Role | Anchor & Helm Placement |
-|------|----------|
-| System owner | Kevin Doyle (from the week 22 budget cycle) |
-| Maintenance owner | The two claims-ops IT engineers hold gatekeeping rights by module (one person per module; every module on the business line side from week 24) |
-| Eval guardian | Linda Marsh (from week 23) |
-| AI dependency owner | The younger engineer runs the replay, Linda Marsh (quality) and Kevin Doyle (cost) sign |
-
-### 22.1.2 Three AI Handoff Items Owner Sheet
-
-The vocabulary of a traditional IT handoff does not have these three. They are the easiest to miss and the most fatal. Name an owner for each, no blank rows allowed:
-
-**Blank template**:
-
-| Item | Question to Answer | Receiver Type (Business / Ops / Platform) | Real Name |
-|----|--------------|------------------------------|------|
-| Continuous eval updating | Who adds golden cases, who approves them? Who guards the per-category thresholds? | [business / ops / platform] | |
-| Re-verification on model and dependency changes | On a model version switch or dependency upgrade, who runs the golden cases replay? Who signs "safe to switch"? | [business / ops / platform] | |
-| Decision trail review | Who chairs the override review? Who analyzes the reason code distribution? Who runs the fairness spot check? | [business / ops / platform] | |
+| Eval guardian (AI item one) | Who adds golden cases and who approves them, who guards the per-category thresholds, who manages annotation guide versions | |
+| AI dependency owner (AI item two) | On a model version switch, dependency upgrade, or platform migration, who runs the golden cases replay and who signs "safe to switch" | |
+| Decision trail review owner (AI item three) | Who chairs the override review, who analyzes the reason code distribution, who runs the fairness spot check | |
 
 When there is no PMO and no business-line engineer: the real name may be someone on your team, and the same row states the date support runs to and whose budget it sits on; of the five tests, hold run and exceptions first (Chapter 22, "When Nobody Can Take It All").
 
 **Anchor & Helm example**:
 
-| Item | Anchor & Helm Owner | Receiver Type |
-|----|----------|------------|
-| Continuous eval updating | Adding: review flow-back + the review team; approving: Linda Marsh | Business |
-| Re-verification on model and dependency changes | Runs the replay: the younger engineer; signs: Linda Marsh (quality) + Kevin Doyle (cost) | Business |
-| Decision trail review | Chairs: Linda Marsh; analyzes: the older engineer; the quarterly fairness spot check likewise (Chapters 12/18) | Business |
+| Role | Anchor & Helm Owner |
+|------|----------|
+| System owner | Kevin Doyle (from the week 22 budget cycle) |
+| Maintenance owner | The two claims-ops IT engineers hold gatekeeping rights by module (one person per module; every module on the business line side from week 24) |
+| Eval guardian | Linda Marsh approves (from week 23); additions come from review flow-back and the review team |
+| AI dependency owner | The younger engineer runs the replay, Linda Marsh (quality) and Kevin Doyle (cost) sign |
+| Decision trail review owner | Linda Marsh chairs, the older engineer analyzes reason codes; the quarterly fairness spot check likewise (Chapters 12/18) |
 
 ---
 
@@ -115,10 +97,10 @@ Response window: we are right here in the company, come find us anytime.
 Line by line:
 
 1. The deliverables list is all nouns (manual, accounts, code, recordings) and not one verb (can respond, can judge, can evolve). Chapter 22's test is exactly this ratio. Documents are the shadow of capability, and a shadow cannot hold the system up.
-2. "The business line engineering team" breaks the placement sheet's first rule. Each row holds only one name, and team responsible equals nobody responsible.
-3. Eval guardian "to be decided after handoff" = a blank row on the three AI handoff items owner sheet. The easiest to miss and most fatal item really was missed. Nobody approves golden cases, and the eval starts rotting from handoff day.
+2. "The business line engineering team" breaks the owner sheet's first rule. Every row holds a real name, and team responsible equals nobody responsible.
+3. Eval guardian "to be decided after handoff" = a blank AI row on the owner sheet. The easiest to miss and most fatal item really was missed. Nobody approves golden cases, and the eval starts rotting from handoff day.
 4. "Training deemed passed" swaps out 22.2's test method. All five capabilities are Show Me, cut a dependency, inject an exception, run a real change end to end. Having heard the lesson and being able to catch it are two different things, and Anchor & Helm's rainstorm batch in week 25 is the evidence.
-5. "We are right here in the company, come find us anytime" looks considerate and is in fact never exiting. The internal team was always in the company, and nobody comes to revoke your access. The response window must state a length (3 months recommended), a scope (only P1 and exceptions the escalation tree did not catch), and written confirmation of closing. Missing any one is extension by default, and extension by default is permanent ops.
+5. "We are right here in the company, come find us anytime" looks considerate and is in fact never exiting. The response window must state a length (3 months recommended), a scope (only P1 and exceptions the escalation tree did not catch), and written confirmation of closing. Missing any one is extension by default, and extension by default is permanent ops.
 
 ---
 
@@ -126,6 +108,6 @@ Line by line:
 
 The companion repo provides (this repository's `repo/` directory):
 
-- [`templates/handoff/checklist.yaml`](https://github.com/hallieren/the-last-mile/tree/main/repo/templates/handoff/checklist.yaml): sample machine-readable handoff checklist, validates the named-owner fields for the four owners and the three AI items (a blank name raises an alert)
-- [`templates/handoff/`](https://github.com/hallieren/the-last-mile/tree/main/repo/templates/handoff/): five self-sufficiency tests state machine (pending / failed / passed, failed must carry a rework action and a retest date)
-- [`templates/handoff/`](https://github.com/hallieren/the-last-mile/tree/main/repo/templates/handoff/): response window countdown and help request log template
+- [`templates/handoff/checklist.yaml`](https://github.com/hallieren/the-last-mile/tree/main/repo/templates/handoff/checklist.yaml): sample machine-readable handoff checklist, the five rows of the owner sheet (a blank name raises an alert), the five test states (pending / failed / passed), the response window end date
+- [`templates/handoff/check_handoff.py`](https://github.com/hallieren/the-last-mile/tree/main/repo/templates/handoff/check_handoff.py): validation script, alerts on a blank name; a failed item must carry a rework action and a retest date
+- [`templates/handoff/help-log.md`](https://github.com/hallieren/the-last-mile/tree/main/repo/templates/handoff/help-log.md): response window help request log template

@@ -16,7 +16,7 @@
 | 7 | Template 7 | Five-Question Opportunity Rubric | Five-question scorecard |
 | 8 | Template 8 | Thin Slice Definition Sheet + Scope Decision Log | Scope decision log |
 | 9 | Template 9 | Data Source Inventory + Fitness Scorecard + Reconciliation Checklist | Fitness scorecard |
-| 10 | Template 10 | Pattern Decision Table + Anti-pattern List | The six pattern cards |
+| 10 | Template 10 | Pattern Decision Table + Anti-pattern List | The pattern decision card supplement table |
 | 11 | Template 11 | Eval Spec + Golden Case Collection + Annotation Disagreement Log | Annotation disagreement log |
 | 12 | Template 12 | Trust Constraint Matrix + Review Packet | Six-constraint matrix |
 | 13 | → Template 19 (19.2) | ADR Memo + SCQA Self-Check | ADR one-pager |
@@ -53,7 +53,7 @@ The nine main-chain templates are used on every project. Each of the other fifte
 |---|---|
 | Template 0 | Main chain. Use on every project. |
 | Template 2 | Use when people keep assigning you work under the wrong label (operations, demos), or you answer to more than one line. |
-| Template 3 | For your own growth, once a year. A project does not need it. |
+| Template 3 | For your own growth. A project does not need it. Score 3.0–3.6 every quarter or after a project milestone, and do the 3.7–3.8 rating and growth agreement once a year. |
 | Template 4 | Main chain. Use on every project. |
 | Template 5 | Use when access depends on more than three people outside your reporting line. |
 | Template 6 | Use whenever the work is done by people at desks today, which is most projects. The half day of shadowing matters more than the forms. |
@@ -70,8 +70,8 @@ The nine main-chain templates are used on every project. Each of the other fifte
 | Template 18 | Use before the pilot starts. The baseline and the same-day notice cannot be made up afterwards. |
 | Template 19 | Main chain. Use on every project. |
 | Template 20 | Use when someone pushes back in public, or one team's usage stalls. |
-| Template 21 | Use when usage after launch falls short of what the kill criteria require. |
+| Template 21 | Use once the system is in production and before it spreads to more teams. When usage after launch falls short of what the kill criteria require, come back and check with 21.1. |
 | Template 22 | Main chain. Use on every project. |
-| Template 23 | Use when a second project starts. |
+| Template 23 | Fill in at the closeout retrospective (the first week after the responsibility transfer agreement is signed). Before the next project starts, read 23.2 and pick what can be carried over. |
 | Template 24 | Use when the company has a platform team, or a shared repository with a named owner. |
 | Template 25 | Use when requests arrive faster than your team can take them. |

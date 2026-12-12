@@ -4,8 +4,6 @@ system_owner: Kevin Doyle
 maintenance_owner: ""
 eval_guardian: Linda Marsh
 ai_dependency_owner: Linda Marsh + Kevin Doyle
-ai_eval_update: Linda Marsh
-ai_model_revalidation: Linda Marsh + Kevin Doyle
 ai_trace_review: Linda Marsh
 cap_run_status: passed
 cap_config_status: passed

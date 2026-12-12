@@ -2,7 +2,7 @@
 
 # Deployment Charter: [project name] (Template 4.1)
 
-> Rules: **one page maximum; you draft it, it gets changed together in the meeting, and both sides sign**. Every cell must be changed by the business side at least once during the contracting meeting, and a charter with no business-side fingerprints on it is not an agreement. The charter and the project approval form are two documents. The approval form governs budget and process compliance, the charter governs the work and the expectations. A change = a renegotiation. Any side changing any element must notify all signatories and get their confirmation, and the version number goes up by one.
+> Rules: **one page maximum; you draft it, it gets changed together in the meeting, and both sides sign**. Every cell must be changed by the business side at least once during the contracting meeting, and a charter with no business-side fingerprints on it is not an agreement. The charter and the project approval form are two documents. The approval form governs budget and process compliance, the charter governs the work and the expectations. A change = a renegotiation. Any side changing any element must notify all signatories and get their confirmation, and the version number goes up by one. A filled example is the Anchor & Helm charter table in Chapter 4.
 
 Version: v____  Date: ____  Drafted by: ____  Signed by: [business-side decision-maker] ____  [business-side owner] ____  [you] ____  [your manager] ____
 
@@ -12,7 +12,7 @@ Version: v____  Date: ____  Drafted by: ____  Signed by: [business-side decision
 |---|---|
 | Metric definition | [the business outcome metric, precise down to how it is measured, e.g., first-touch handling time for auto exceptions (defined as the time from a claim entering exception status to first handling complete)] |
 | Baseline | [current value plus data source; if the baseline data is still unverified, write "as set by discovery's reconciliation"] |
-| Target change | [e.g., -30%; state how this number was derived (cite the Field MVP / the data breakdown analysis)] |
+| Target change | [e.g., -30%; state how this number was derived (cite the Field MVP / the data breakdown analysis); if the sample is small, say it is a starting value, e.g., "30% is a starting value from ten cases, rechecked against the eight-week baseline"] |
 | Settlement point | [when it gets measured, over what window, and who produces the number] |
 
 **Self-Check**: Only one North Star. A second "important metric" is demoted to an observation metric and listed separately. An outcome, not an activity. Could this sentence fail to come true? A goal that cannot fail is not a goal. When the metric gets worse, does it hurt anyone? A metric nobody hurts over is not the North Star.
@@ -70,12 +70,12 @@ Version: v____  Date: ____  Drafted by: ____  Signed by: [business-side decision
 
 **Self-Check**: Sign the mechanism now, fill in the numbers later. "Release criteria to be determined" is unacceptable. "Release mechanism settled, thresholds per the attachment" is acceptable. How to build the eval spec is in Chapter 11.
 
-## Element 7, Exit and Resource Reassessment Conditions (Three Parties)
+## Element 7, Exit and Resource Reassessment Conditions (Two-Way)
 
 | Direction | Trigger | Action |
 |---|---|---|
+| Either side may propose termination | [e.g., two consecutive evaluation cycles miss the threshold and no workable path to improvement exists] | [raise it at the sponsor weekly; the sponsor makes the call] |
 | The delivery side may call a resource reassessment | [e.g., the business side's promised data access / staffing goes unmet two weeks running] | [three tiers: escalate to the sponsor weekly / the project turns to "awaiting inputs" on the PMO register / your team's people are released and it is recorded openly, see the three tiers of resource reassessment (Chapter 4)] |
 | The business side may call a resource reassessment | [e.g., a key risk event; a change in compliance requirements] | [escalate to the sponsor weekly, where the sponsor decides between cutting scope, going manual, or adding input] |
-| The sponsor may call a re-prioritization | [e.g., a higher-priority project appears; the budget cycle shifts] | [re-place this project in the schedule, and both sides reconfirm the delivery cadence against the new schedule] |
 
-**Self-Check**: All three parties can raise it. A charter written for the business side only is a disclaimer. One written for the delivery side only is a one-sided contract. Inside a company there is no pause card (Chapter 4), salaries get paid either way, so all three rows are about reassessment and re-prioritization, and none of them says who may pause. The function of exit and resource reassessment conditions is to make sure the person who calls a stop does not have to be the villain. The full judgment on kill criteria is in Chapter 14.
+**Self-Check**: Both sides can raise it. A charter written for the business side only is a disclaimer. One written for the delivery side only is a one-sided contract. Inside a company there is no pause card (Chapter 4), salaries get paid either way, so the rows say only who may propose termination and who may call a reassessment, the sponsor makes the call, and none of them says who may pause. The function of exit and resource reassessment conditions is to make sure the person who calls a stop does not have to be the villain. The full judgment on kill criteria is in Chapter 14.

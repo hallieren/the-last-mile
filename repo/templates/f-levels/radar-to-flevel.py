@@ -26,7 +26,7 @@ def f_level(score):
 def main():
     p = argparse.ArgumentParser(
         description="Historical radar to F-level mapping (Template 3): reads several CONVENTIONS §2.3 radar CSVs "
-                    "(sorted by filename as a time series), and prints each axis's trend plus the F-level verdict "
+                    "(sorted by filename as a time series), and prints each axis's trend plus the reference level "
                     "under the 'overall level = the lowest axis' rule.")
     p.add_argument("csvs", nargs="*",
                    help="historical self-assessment CSVs, or a directory containing them (defaults to demoing on sample/)")
@@ -41,7 +41,7 @@ def main():
 
     names = [name for name, _ in history]
     print(f"{len(history)} historical self-assessments (sorted by filename as a time series): {' → '.join(names)}\n")
-    print("| Axis | " + " | ".join(names) + " | Trend | Latest F Level |")
+    print("| Axis | " + " | ".join(names) + " | Trend | Latest Reference Level |")
     print("|------" * (len(names) + 3) + "|")
     latest = history[-1][1]
     for i, dim in enumerate(DIMENSIONS):
@@ -53,8 +53,8 @@ def main():
 
     low = min(latest)
     low_dims = ", ".join(d for d, s in zip(DIMENSIONS, latest) if s == low)
-    print(f"\nOverall level = the lowest of the five axes (Template 3.7 rule 2) → **F{f_level(low)}** (weak axis: {low_dims})")
-    print("Reminder: the score is only a lead. The rating is decided by behavioral-anchor evidence. Verify it cell by cell with questionnaire.md before writing it into the annual growth agreement (Template 3.8).")
+    print(f"\nReference overall level = the lowest of the five axes (Template 3.7 rule 2) → **F{f_level(low)}** (weak axis: {low_dims})")
+    print("Reminder: radar scores and F-level anchors are two scales, so this is only a reference level. The rating is decided by behavioral-anchor evidence. Verify it cell by cell with questionnaire.md before writing it into the annual growth agreement (Template 3.8).")
 
 
 if __name__ == "__main__":

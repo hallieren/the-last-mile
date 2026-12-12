@@ -1,7 +1,7 @@
 # Template 23 · Pattern Extraction Sheet, Asset Register, Library Admission Checklist
 
 > Companion chapter(s): Chapter 23. The three tools are arranged in flywheel order. At the closeout retrospective, use the extraction sheet to turn hero stories into candidate patterns (23.1), register them once they pass review (23.2), and let the review checklist keep the door (23.3).
-> When to use: Use when a second project starts.
+> When to use: At the closeout retrospective (the first week after the responsibility transfer agreement is signed), fill in 23.1, pass 23.3, register in 23.2. Before the next project starts, read 23.2 and pick what can be carried over.
 > License: Every template in this book may be modified freely and used in your work, no attribution needed.
 
 ## 23.1 Pattern Extraction Sheet
@@ -38,9 +38,9 @@ One page per candidate pattern, six fields.
 
 ## 23.2 Asset Register
 
-Nine columns: class / name / one-line description / source project / validation count / owner / last updated / status (active, pending-reverify, retired) / force level (reference, recommended, mandatory, and with nothing declared it is taken as mandatory). The upstream entrance to this sheet is Template 24.2, the closeout asset recovery checklist, and the field mapping between the two sheets is in the last table of 24.2.
+Eight columns: class / name / one-line description / source project / validation count / owner / last updated / status (active, pending-reverify, retired). The force level is not marked per entry. Declare it once on the library's front page (Chapter 23). The upstream entrance to this sheet is Template 24.2, the closeout asset recovery checklist, and the field mapping between the two sheets is in the last table of 24.2.
 
-**Anchor & Helm's first batch admitted** (first admitted at the internal closeout retrospective in week 30. The validation counts below are a snapshot updated in week 34, covering the home property business side's own build and the items already field-tested at Swiftway. Swiftway's queue has not launched, so the queue-class components' reuse at Swiftway is not counted yet and gets added after launch. The sample table drops the "last updated" and "force level" columns):
+**Anchor & Helm's first batch admitted** (admitted in week 30, validation counts as of week 34. Swiftway's queue has not launched, so queue-class components' reuse at Swiftway is not counted yet. The sample drops the "last updated" column):
 
 | Class | Name | In One Line | Source | Validations | owner | Status |
 |------|------|-----------|------|------|-------|------|
@@ -59,31 +59,23 @@ Nine columns: class / name / one-line description / source project / validation 
 
 **Maintenance rules**:
 
+- On every reuse, add one to the validation count and write the weeks saved into that asset's validation record (summed at the annual review, this is the library's account);
 - Entries with a validation count of 1 are marked "awaiting a second field test" and are down-weighted when a coding agent packs them;
-- Every owner sweeps the assets in his name once a quarter. Anything not updated in over six months is automatically demoted to "pending-reverify" (the mechanized form of "an asset with no owner rots in six months");
-- Retirement is not deletion. A retired entry keeps its original text and states why it was retired (the mirror of failure mode 4, a dead pattern is teaching material too).
+- Every owner sweeps the assets in his name once a quarter. Anything not updated in over six months is automatically demoted to "pending-reverify";
+- Retirement is not deletion. A retired entry keeps its original text and states why it was retired.
 
 ## 23.3 Library Admission Checklist
 
 When to review, in the same session as the closeout retrospective, no separate meeting (capture comes with its own review). Reviewers, the library owner plus one peer deliverer **who did not work on that project**. A pattern an outsider cannot read is a pattern whose stripping is not finished.
 
-**The three criteria, item by item**:
+**Four questions** (the three criteria plus one guard against AI pollution, any one unanswered and it is refused):
 
-- [ ] **Field validation**: at least one record of real use on the business side's floor. A demo, an internal team rehearsal, or a sandbox test does not count
-- [ ] The validation record is linkable and checkable (scoring sheet, run chart, retrospective notes, decision trail data)
-- [ ] **Boundary**: both the applies-when and the does-not-apply-when fields are filled in
-- [ ] At least one does-not-apply condition comes from a real "we used it and it did not work" or from serious reasoning, not from boilerplate
-- [ ] **owner**: claimed by name, with the owner knowing and agreeing (assignment without consent is not a claim)
-- [ ] The owner can state the next expected reuse scenario for this asset
+- [ ] **Field provenance**: you can say which project, which weeks, who was in the room, and the validation record is linkable and checkable (scoring sheet, run chart, retrospective notes, decision trail data). A demo, an internal team rehearsal, or a sandbox test does not count. When the proposer was the only person present, it needs an endorsement from the business side or a teammate at the time
+- [ ] **Boundary**: both fields are filled in, and at least one does-not-apply condition comes from a real "we used it and it did not work" or from serious reasoning, not from boilerplate
+- [ ] **owner**: claimed by name, with the owner knowing and agreeing (assignment without consent is not a claim), and able to state the next expected reuse scenario
+- [ ] **No untraceable claims**: no "industry best practice" statement that cannot be traced back to a field. If there is one, delete it line by line or add the provenance
 
-**AI pollution check** (any one unanswered and it is refused):
-
-- [ ] Can you say which project, which weeks, who was in the room?
-- [ ] Is there someone who can verify it? When the proposer was the only person present, it needs an endorsement from the business side or a teammate at the time
-- [ ] Is there a failure record or a does-not-apply condition? A pattern with only upsides is a promotional piece, not an asset
-- [ ] Does the content carry any "industry best practice" statement that cannot be traced back to a field? If so, delete it line by line or add the provenance
-
-**Where AI's share stops**: AI may draft, structure, rewrite the language, and fill in formatting to the template. AI does the grunt work. People make the calls (Chapter 0's division of labor, recurring at library scale). AI may not supply "field provenance" or "validation record." Those two fields can only be filled in by someone who was on site.
+**Where AI's share stops**: AI may draft, structure, rewrite the language, and fill in formatting to the template. AI does the grunt work. People make the calls. AI may not supply "field provenance" or "validation record." Those two fields can only be filled in by someone who was on site.
 
 ## Code Hooks
 

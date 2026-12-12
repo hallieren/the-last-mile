@@ -14,3 +14,7 @@
 | `packing-example/` | Component packing sample: asset body + applicability boundary + verification record travel together as three files (demonstrates the decision trail schema) | Pack it this way before feeding a coding agent; read the boundary first |
 
 Note: the baseline date always comes in through `--today` (defaults to the sample baseline date 2026-07-19), it never reads the system clock, so this is testable and reproducible. The CSV is a pure data file with no license line added, to keep the §2.5 format clean.
+
+**Check against the sample.** Run it in this directory with no arguments and you should see "Baseline date 2026-07-19, 10 total, 1 downgraded", and the one downgraded is the three-way reconciliation checklist (updated 2025-12-01, 230 days before the baseline date). The error severity vocabulary is already pending-reverify and is not counted again. Once that matches, switch to your own register and pass today's date.
+
+**Done standard (Chapter 23 agent prompt).** Each candidate has a one-page 23.1 draft, the "does not apply when" line is yours, and the one you could not write is marked "not admitted". Field provenance and owner are filled by you, not the agent. A candidate with the same structure as an existing register entry is recorded as one reuse of that entry, not a new entry.

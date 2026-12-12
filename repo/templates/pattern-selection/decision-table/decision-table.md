@@ -1,7 +1,7 @@
 # Pattern Decision Table (Fillable)
 
 > Companion template from The Last Mile. Modify freely and use at work, no attribution needed.
-> Source: Template 10.2/10.3 (companion: Chapter 10). **Fill one of these per AI intervention point, not one per project.** The original judgment sentences are in 10.2; check each cell against them as you fill this in.
+> Source: Template 10.2/10.3 (companion: Chapter 10). **Fill one of these per AI intervention point, not one per project.** Check each cell against the judgments in the Chapter 10 decision table as you fill this in. A filled example (Anchor & Helm missing-document detection) is at the end of Template 10.3.
 
 ## 0. Intervention Point Information
 

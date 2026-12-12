@@ -30,6 +30,8 @@
 | One risk boundary | AI stops at the advise layer (8.2); red lines, no payout decisions, no automated outbound messages |
 | One measurable outcome | First-touch handling time for auto exceptions (charter North Star, Template 4 element 1) |
 
+Locked into one sentence: Linda Marsh's auto claims review team, when deciding for each exception claim whom to chase first and what is missing, works from the merged read-only view of the three reconciled sources, with AI only advising, never touching payout decisions and never sending outbound messages on its own, and improves first-touch handling time for auto exceptions.
+
 **Rules**:
 
 - Any cell containing "and / as well as / etc. / two kinds" → that cell is already creeping. Negotiate the narrowing first, then fill in the sheet.
@@ -58,6 +60,17 @@ Three entries per layer:
 | Advise | | | |
 | Sense | | | |
 
+Anchor & Helm example (week 4, after signing):
+
+| Layer | Owner this phase | Evidence needed to move up | Move-up approver |
+|----|----------|--------------|-----------|
+| Decide | Humans (under existing claim authority) | Does not move up, red line | None |
+| Act | Humans (Linda's reviewers click confirm; outbound sending is a red line, a person clicks send) | One class of action's suggestion acceptance rate at threshold for N consecutive weeks and checked against a re-reviewed sample, or the action can be verified on the spot and taken back | Kevin Doyle (pilot owner) |
+| Advise | AI (stops here this phase) | Already in place | None |
+| Sense | AI | Already in place | None |
+
+The step that later really moved up was one action inside the act layer, "internal assignment," in week 29, on eight consecutive weeks of 99% acceptance and a rule-layer verification loop, with Kevin's signature (Chapter 22).
+
 **Rules**:
 
 - Moving up is a **milestone decision**, not routine tuning. "Let it just send this one automatically" is where the boundary starts to fall.
@@ -70,18 +83,18 @@ Three entries per layer:
 
 ## 8.3 Scope Decision Log
 
-| Date | Expansion | Proposer | Proposer's relation to you | Reason for refusal (the cost, one sentence) | Revival condition (a checkable event) | Status |
-|------|----------|--------|--------------------|--------------------------|------------------------|------|
-| | | | | | | shelved / revived / abandoned / transferred |
-| | | | | | | |
+| Date | Expansion | Proposer (relation to you in brackets) | Reason for refusal (the cost, one sentence) | Revival condition (a checkable event) | Status |
+|------|----------|--------------------------|--------------------------|------------------------|------|
+| | | | | | shelved / revived / abandoned / transferred |
+| | | | | | |
 
 Anchor & Helm example (as recorded in Chapter 8):
 
-| Date | Expansion | Proposer | Proposer's relation to you | Reason for refusal (the cost) | Revival condition | Status |
-|------|----------|--------|--------------------|------------------|----------|------|
-| Proposed the day of signing, logged the next day | Home property exceptions | Kevin Doyle | pilot owner | User group, annotation system, and metric baseline all double, diluting the pilot evidence | The **first** extension after the pilot North Star hits target (exclusive) | shelved |
-| Day of signing | Full automation | Grant Whitmore | sponsor | The decision rights boundary stops at the advise layer this phase, and the act layer has no acceptance data | Once the advise layer's acceptance data hits target, move up one layer at a time, each layer decided on its own | shelved |
-| Day after signing | General-purpose workflow platform | The older engineer | co-build engineer (claims-ops IT, same project team) | Not one of the five gaps narrows with a platform, and two widen | After the second slice lands, distill what is common | shelved |
+| Date | Expansion | Proposer | Reason for refusal (the cost) | Revival condition | Status |
+|------|----------|--------|------------------|----------|------|
+| Proposed the day of signing, logged the next day | Home property exceptions | Kevin Doyle (pilot owner) | User group, annotation system, and metric baseline all double, diluting the pilot evidence | The **first** extension after the pilot North Star hits target (exclusive) | shelved |
+| Day of signing | Full automation | Grant Whitmore (sponsor) | The decision rights boundary stops at the advise layer this phase, and the act layer has no acceptance data | Once the advise layer's acceptance data hits target, move up one layer at a time, each layer decided on its own | shelved |
+| Day after signing | General-purpose workflow platform | The older engineer (claims-ops IT, same project team) | Not one of the five gaps narrows with a platform, and two widen | After the second slice lands, distill what is common | shelved |
 
 **Rules**:
 
@@ -89,7 +102,7 @@ Anchor & Helm example (as recorded in Chapter 8):
 - Write the reason for refusal as a **cost**, not an attitude ("not for now" and "not a priority" are attitudes; "eval doubles, pilot slips six weeks" is a cost).
 - Write revival conditions as **events**, not dates. "Look again in Q3" and nothing happens when Q3 comes. "After the pilot hits target" and when the event happens the proposer comes to open this page himself. Once the system enters the operating period, pilot events like "hits target" no longer occur, and revival conditions switch to operating-period anchors. One kind hangs on the periodic resource review, written as "ranked with the others at next quarter's resource review." The other hangs on an operating metric, written as "revisit after such-and-such operating metric holds within threshold for N consecutive weeks." An entry that cannot be given either anchor is really a new project already and should go through project approval.
 - The charter's "not this phase" list (Template 4) is this log's first batch of entries. After signing, add the cost and revival condition to each.
-- **The half-day rule**: any "favor" over half a day (scattered support that goes through no project approval and no charter) also goes in this log. The proposer writes their name and their relation to you, and the refusal reason column states which item of this phase it crowds out.
+- **The half-day rule**: any "favor" over half a day (scattered support that goes through no project approval and no charter) also goes in this log. The proposer writes their name, and the refusal reason column states which item of this phase it crowds out.
 - **Reread the revival list** at every milestone retrospective. Entries whose revival condition is met either start or get their condition explicitly rewritten. Renege once and this log loses its credibility. On the day the pilot hits target, this log is the ready-made phase-two roadmap (Chapter 23).
 - Platform proposals all get the same revival condition, "after the second slice lands." A good abstraction grows out of the second case. It is not guessed from the first.
 

@@ -23,7 +23,7 @@ ____
 - Give 2–4 claim candidates, each strictly following the sentence form above.
 - Attach three annotation lines to each:
   - **Evidence**: where in the conversation it comes from (quote the original sentence).
-  - **Does the "who" qualify**: whether it is already specific to a role and a person; if not, state the gap and who to ask next.
+  - **Does the "who" qualify**: whether it is already specific to a role and a person; if not, state the gap and who to ask next. In a de-identified record a code name (such as "review team lead [C]") counts as a specific person; the deliverer confirms who it maps to.
   - **Does the "action" qualify**: whether it is something the person already does today; if not, state why it looks like a new task.
 - When the conversation has no specific "who", say plainly "not found, need to go back and find who", and list 2–3 follow-up questions for the next conversation. Do not invent a role or a name.
 - Do not output abstractions like "improve efficiency", "empower", or "AI-enable". Those are wrong answers, not claims.

@@ -22,12 +22,11 @@ Output in three steps, one section per step.
 
 **Step 2, structure it**. Pull out each "place where reality and paper do not match" from the cleaned text and fill it into the table below (the friction log fields, see Template 6.2):
 
-| # | Time | Paper version (what the SOP / system / report says) | Field version (what actually happened) | Type | Follow-up |
-|---|--------|--------------------------------------|----------------------------|------|----------|
+| # | Time | Paper version (what the SOP / system / report says) | Field version (what actually happened) | Follow-up |
+|---|--------|--------------------------------------|----------------------------|----------|
 
-- Type, pick one: Data (a field does not match reality) / Tool (a workaround carries the function of the formal system) / Process (real steps added to, removed from, or changed against the SOP) / Judgment (a human judgment that cannot be derived from rules).
-- Follow-up, pick one: reconcile / probe / into eval / report risk.
+- Follow-up, pick one: reconcile (a field or system does not match reality, or a workaround tool carries the function of the formal system) / into the flowchart (real steps added to, removed from, or changed against the SOP) / probe (a human judgment that cannot be derived from rules) / report risk (data that can be matched to an individual sitting somewhere personal, outbound sending that bypasses approval, using someone else's account, a required record skipped).
 - One line per friction. Record facts, not conclusions. Fill missing information with [TBD]. Do not make anything up.
 - Keep the user's exact words in quotation marks, unchanged.
 
-**Step 3, cluster**. Group the Step 2 entries by type and count them, then cluster within each type by theme (the same field, the same tool, or the same judgment point forms one cluster). For each cluster, output: cluster name, entry numbers, a one-sentence description of what they share, and a suggested unified follow-up action. Finish with a list of the "Judgment" entries. These are candidates for the three-layer probing method (6.3).
+**Step 3, cluster**. Group the Step 2 entries by follow-up and count them, then cluster within each group by theme (the same field, the same tool, or the same judgment point forms one cluster). For each cluster, output: cluster name, entry numbers, and a one-sentence description of what they share. Finish with a list of the "probe" entries. These are candidates for the three-layer probing method (6.3).

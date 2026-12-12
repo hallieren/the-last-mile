@@ -2,7 +2,7 @@
 
 # Closeout Asset Recovery Checklist (Template 24.2)
 
-**Three triggers**: the fixed retrospective N weeks after launch, before anyone moves posts, or the quarterly asset inventory. Hook the recovery to any one of them and it gets a date; miss that window and it defaults to not happening.
+**Three triggers**: the fixed retrospective three months after launch, before anyone moves posts, or the quarterly asset inventory. Hook the recovery to any one of them and it gets a date; miss that window and it defaults to not happening.
 **Guiding principle**: the code may sit in the same git, but structure that was never declared is the same as structure that does not exist. Code files belong to the business line repo (Chapter 15); schema designs, error taxonomies, and key judgments belong to no repo at all.
 
 **Three questions per item**: Is it general (does it still hold in another industry)? What is n (how many projects have hit it)? Which exit does it go to?

@@ -6,9 +6,7 @@
 
 ## 25.1 Organization-Level Intake Rubric (Five-Dimension Scoring Table)
 
-**Relation to the Chapter 7 five-question sheet.** The five questions assess "is this use case any good" (the deliverer's personal tool in the field), and the intake rubric assesses "can this organization carry it, is it worth carrying" (the gate at the team's door). The five questions' Risk column is promoted here into a red line (25.2) and no longer gets scored.
-
-**Scoring rules.** 1–5, weakest-link logic (same as the Chapter 7 elimination table). Any dimension ≤2 does not enter the schedule, and a re-evaluation condition gets written. A 3 is a conditional pass, with the condition and the deadline written into the sheet. No weighting, no averaging. The evidence column takes only numbers, users' own words, and samples.
+**Scoring rules.** 1–5, weakest-link logic (same as the Chapter 7 elimination table), no weighting, no averaging. Any dimension ≤2 means do not take it. It goes into the kill register (25.4), and what would count as closing that dimension becomes the revival condition. A 3 is a conditional pass, and the condition column takes three things, what is short, who closes it by when, and who re-scores it once it is closed. Everything at 4 or above, take it. The evidence column takes only numbers, users' own words, and samples.
 
 **Where the gate's force comes from** (fill this in first, or the rubric is only talking to itself; pick one of the three and name the carrier it hangs on)
 
@@ -23,8 +21,6 @@
 | Owner in place | Is there someone on the business side who signs for the outcome? Who backstops the errors, who maintains it after launch? | "Once it launches someone will look after it" | A named owner has been through the meeting and has claimed actions |
 | Production path | Do review, oversight, and change discipline get through? Or can only the demo live? For a system that acts on its own, can the action list, the daily cap and the take-back be written down? | No path through security or compliance review, no oversight headcount in existence | The review path is agreed, and the oversight role and its hours are committed |
 | Reuse potential | What gets banked into the pattern library (Chapter 23)? How much cheaper is the second delivery? | Pure custom work, the judgment structure does not transfer | The skeleton transfers, and halving the cost of the second delivery has a basis |
-
-**Note on owner in place.** No written agreement can force the business side to produce a signer, so forcing out a named owner runs on a resource trade. You want our people and our time, so first give us the person who signs for the outcome after launch, name into the project approval resolution. No name, and this dimension scores 1, and by weakest-link logic it does not enter the schedule.
 
 **Scorecard** (one per candidate; a 3 row must fill the "Condition / Deadline" column, same convention as Template 7.2):
 
@@ -47,6 +43,15 @@
 | Reuse potential | 4 | The estimate assist component reuses across lines of business | / |
 
 > Note. This example never really gets as far as scoring. Red lines 1 and 3 are already triggered (see 25.2), and the veto comes first. Scoring it anyway has exactly one use, seeing which dimensions the alternative path has to rebuild (data readiness → reconcile the loss assessment data; owner → land a payout signer; production path → wait for the regulator's line, build the oversight capacity). The steps get built up from the low-scoring dimensions.
+
+**Anchor & Helm example two, estimate assist (the alternative step), week 28**
+
+| Dimension | Score | Evidence | Revival Condition (What Closes It) |
+|------|-----|------|-------------|
+| Data readiness | 2 | Loss assessment data (repair hours / parts prices / image reading) not reconciled | Loss assessment data reconciled |
+| Owner in place | 2 | Nobody on the payout approval side signs for the outcome | A payout approval signer named in the project approval resolution |
+
+> Two dimensions ≤2, so not taken this time, and it goes into the register (25.4, row 2). The other three dimensions need no close scoring this time. Once both are closed, it comes back through the rubric. This is what a conditional no looks like on paper.
 
 ## 25.2 Red Line List
 
@@ -89,6 +94,7 @@
 | Project | Proposer | Kill Reason | Revival Condition (events, not dates) | Retrospective Conclusion a Year Later |
 |------|--------|-----------|---------------------------|----------------|
 | Full automation (loss assessment and payout approval) | Grant Whitmore | Red lines 1 and 3 triggered; data readiness 2 | Estimate assist override rate <10%, a re-checked sample of accepted suggestions agreeing at the level the risk owner sets, and the regulator's line clear, re-argued layer by layer, one action at a time | (to fill) |
+| Estimate assist | You (the alternative step) | Data readiness 2; owner in place 2 | Loss assessment data reconciled; a payout approval signer named in the project approval resolution | (to fill) |
 | Service chatbot | The board (forwarded by Grant Whitmore) | Eliminated in Chapter 7, Data 1 / Risk 1 | Re-measure the call mix after exception handling is cured; the standard-answer library gets built | (to fill) |
 
 **Retrospective discipline** (once a year, two questions per row):
@@ -104,5 +110,4 @@
 
 The companion repo provides (this repository's `repo/` directory):
 
-- [`templates/intake/`](https://github.com/hallieren/the-last-mile/tree/main/repo/templates/intake/): table samples for the five-dimension scorecard and the red line checklist; kill register sample
-- [`templates/intake/`](https://github.com/hallieren/the-last-mile/tree/main/repo/templates/intake/): lightweight script sample for revival condition due reminders (register scan plus event-triggered prompts)
+- [`templates/intake/`](https://github.com/hallieren/the-last-mile/tree/main/repo/templates/intake/): table samples for the five-dimension scorecard and the red line checklist; kill register sample; revival condition due reminder script
