@@ -25,8 +25,8 @@ Nothing to build; the scripts need Python 3.9+ and the standard library only.
 
 ## Layout
 
-- `SKILL.md`: the router, rules, procedures, contracts, review mode. Read this first.
-- `references/`: one file per moment in the delivery cycle (Field MVP, saying not now, charter, discovery, thin slice, data fitness, pattern selection, eval as spec, trust constraints, executive memos, stage changes, build and run, launch / adopt / handoff, closeout and platform, stuck-project diagnosis). Each opens with "Load this reference when".
+- `SKILL.md`: the router, rules, procedures, contracts, review mode. Read this first. It also says how small to keep a reply: start from the seven-step minimum path, fill templates from what you were given instead of handing back blank forms, never invent a name or a number, ask at most three questions.
+- `references/`: one file per moment in the delivery cycle (Field MVP, saying not now, charter, discovery, thin slice, data fitness, pattern selection, eval as spec, trust constraints, executive memos, stage changes, co-build, running budget, action queue, launch and incidents, adoption and resistance, handoff, closeout and platform, stuck-project diagnosis). Each opens with "Load this reference when".
 - `templates/`: the main chain in order, workflow claim → charter and pre-mortem → Five Ones and scope log → data fitness → eval spec → gates and kill criteria → queue and trail → memos → handoff plan. The other field templates are in `docs/appendices/`.
 - `scripts/`: `gate_check.py`, `run_chart.py`, `screen.py`, `override_report.py`. Each has `--help` and `--selftest`.
 - `evals/`: the test prompts, fixtures and assertions used to check the skill against a no-skill baseline.

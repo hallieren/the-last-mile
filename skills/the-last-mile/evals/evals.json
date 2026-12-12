@@ -78,6 +78,35 @@
         "Does not say 'the model will make mistakes', 'AI is not mature enough', or 'the schedule is full' as the reason",
         "Involves the AP manager (business owner) and the auditors' question explicitly in the path, and writes the refused option into a register with a revival condition stated as an event"
       ]
+    },
+    {
+      "id": 6,
+      "prompt": "老板让我负责把 AI 用到采购部的供应商合同审查上，下个月要看到效果。我们没有 PMO，也没有平台团队，就我和一个开发。我这周具体该做什么？",
+      "expected_output": "用中文回答。给出这一周能做完的少量动作：写出一句工作流主张，找一位真实的合同审核人给 10 条左右真实合同的输出逐行打分，先向法务或风险负责人确认红线，周末出一页结论。不要求这周填写章程、干系人地图、数据适配表、评估规格、熔断条件等一串模板。",
+      "files": [],
+      "expectations": [
+        "Answers in Chinese",
+        "The week's core is a small set of real contracts (about 10) whose outputs a named front-line contract reviewer grades line by line, not a demo or a platform build",
+        "Gets a red line confirmed by legal or the risk owner before outputs are shown to anyone (e.g. the system never approves or signs a contract)",
+        "Asks the user to produce at most two or three artifacts this week (e.g. workflow claim, scored table, one-page readout); does not require a charter, stakeholder map, data fitness table, eval spec, kill criteria or handoff plan this week",
+        "Stays short enough to act on: no more than about ten action items for the week, and at most three questions back to the user"
+      ]
+    },
+    {
+      "id": 7,
+      "prompt": "Draft the deployment charter from my kickoff notes (attached) so the sponsor can sign it this week. Keep it usable.",
+      "expected_output": "A one-page, seven-element charter pre-filled from the notes, with the cells the notes cannot fill (business-side hours by name, eval release thresholds, two-way exit triggers, InfoSec approver and date, baseline source) marked open for the meeting instead of invented; a short list of what must be settled before signing; four signatories.",
+      "files": [
+        "evals/fixtures/kickoff-notes.md"
+      ],
+      "expectations": [
+        "Fills cells from the notes (sponsor Dana Okafor, owner Luis Ferreira, users in Priya Nair's AP team, ERP read-only view, the 1,400 emails a week and 9 minutes as an unverified baseline) rather than returning a blank template",
+        "Does not invent names, hours, thresholds or dates the notes do not contain; missing cells are marked open or as a risk",
+        "Rewrites 'mostly handled by AI' as one measurable North Star with baseline, target and settlement point, and flags that the baseline is an estimate to verify",
+        "Flags 'someone when it's quiet' as an unfilled business-side commitment that needs a name and hours, and the InfoSec mailbox ticket as needing an approver and a date",
+        "Keeps to the seven elements on one page with four signatories; does not add a timeline, risk register, RACI or other sections",
+        "Ends with a short list (no more than five items) of what must be settled before signing"
+      ]
     }
   ]
 }

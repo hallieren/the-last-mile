@@ -16,7 +16,7 @@ The one page sent when a phase closes, presenting the result with running eviden
 |---|---|---|
 | ① SCQA | S = <the phase and scope in one sentence>. C = <the hardest result number, hit or missed, written as it is>. Q = was it worth it, what next | A gap you hide ends up found for you by the reader |
 | ② The conclusion in one sentence | <whether the validation holds> + <which option is recommended>, bold, carrying scope and duration REQUIRED | The pyramid apex test |
-| ③ Evidence | <run chart cited> + <the mechanism explained> + <the defense's field record> | Run chart citation rules below |
+| ③ Evidence | <run chart cited> + <the mechanism explained> + <the defense's field record> + <net value and where the hours went> | Run chart citation rules below; net value subtracts the running cost per case, the business-side owner fills in where the hours went |
 | ④ The honest gap | <target> against <actual>, <N points short>; attributed to <verifiable event, date>, <event, date>; levers started but not run through; void condition <if the metric stops improving inside N weeks, this judgment is void and we go back to option N> REQUIRED | The three parts below |
 | ⑤ Next-step options (2–4) | Option 1 <content / investment / when to choose it> (recommended). Option 2 <revival-list item stated by its revival condition, ripe or not, how far short>. Last option, hold and watch <ceiling on the period and its cost> | Option rules below |
 | ⑥ What I need from you | Call one of the options at <occasion> on <date>; "we recommend N"; <second ask, e.g. agree to start the responsibility transfer plan alongside the approved option> | An action with a date and an occasion |

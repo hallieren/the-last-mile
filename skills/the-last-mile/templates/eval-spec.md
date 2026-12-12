@@ -26,31 +26,30 @@ One eval spec evaluates one task. Finished before the architecture is committed;
 
 **3. Error taxonomy**
 
-| Error category | Definition | Business consequence | Grade (unsafe / concern / useless) | Tolerance |
-|---|---|---|---|---|
-| <category the user cannot accept even once> | <definition> | <consequence> | unsafe | Zero tolerance, 0 cases REQUIRED |
+| Error category | Definition | Business consequence | Grade (unsafe / concern / useless) |
+|---|---|---|---|
+| <category the user cannot accept even once> | <definition> | <consequence> | unsafe REQUIRED |
 
 **4. Per-category thresholds and acceptance lines**
 
-| Error category | Threshold (on golden cases) | Acceptance line | Retest cadence |
-|---|---|---|---|
-| <unsafe category> | 0 cases | 0 cases | Rerun on every update to the set |
-| <concern category> | ≤<N>% | ≤<N>% and the trend does not rise over three consecutive replays (rule) | <monthly> |
+| Error category | Threshold (on golden cases, also the release line) | Retest cadence |
+|---|---|---|
+| <unsafe category> | 0 cases, zero tolerance | Rerun on any update to the set or any change |
+| <concern category> | ≤<N>%, read as a trend over three consecutive replays (rule) | <monthly> |
 
 **5. Human review path**
 
 | Item | Fill in |
 |---|---|
 | Trigger condition | <hits a risk rule with low confidence / suspected unsafe-class output> REQUIRED |
-| Destination and owner | <the queue's Human Call column>, <reviewer name> REQUIRED |
+| Destination and who looks | <the queue's Human Call column>, <the reviewer who picked up the case, by name> REQUIRED |
 | Time limit | <review within N hours>, daily volume worked back from the review time budget |
-| Flow-back mechanism and owner | Review conclusions added to the golden cases monthly; suspected unsafe reviewed weekly; owner <person name> REQUIRED |
-| Reminder mechanism | <a meeting that owner already holds, e.g. the monthly QA review> |
+| Flow-back (who adds, how often, on which existing meeting) | <person name> adds review conclusions to the golden cases monthly and bumps the guide version, on <a meeting that person already holds, e.g. the monthly QA review>; suspected unsafe reviewed weekly REQUIRED |
 
 **Annotation disagreement log**
 
-| Disagreement ID | Case ID | Annotator A mark + reason | Annotator B mark + reason | Root cause (different standards / different information / different reading of the task) | Type (within-department / cross-department / compliance-related) | Ruled by | Ruling | Settled into a rule (guide entry) | Date |
-|---|---|---|---|---|---|---|---|---|---|
+| Disagreement ID | Case ID | Annotator A mark + reason | Annotator B mark + reason | Root cause (different standards / different information / different reading of the task) | Type (within-department / cross-department / compliance-related) | Ruled by | Ruling, written as a rule (guide entry) | Date |
+|---|---|---|---|---|---|---|---|---|
 
 **Rules**
 - Every fact a "correct answer" cites must stand at validated or above on the data fitness ladder. Candidate cases that do not reconcile go through the three-way reconciliation first, and those that cannot be ruled on are dropped. The annotation basis cites an entry in the annotation guide, and the guide carries a dated version. Check the makeup against the mix lines: typical under half, edge ≥30%, historical incident ≥10% (rule).
@@ -63,7 +62,7 @@ One eval spec evaluates one task. Finished before the architecture is committed;
 **What a wrong filling looks like**
 - Task: "Comprehensively evaluate the quality of AI output in the <domain> scenario." No action, no user, no red line, so every section after it has no target.
 - Golden cases: 50 randomly exported from the test database, answers filled in by the security reviewer against the system fields, one annotator. Easiest database, unreconciled answers, not the actual user, no disagreements possible.
-- Taxonomy: one category, "output error"; tolerance "as few as possible." No business consequence, not layered by cost.
+- Taxonomy: one category, "output error"; "as few as possible." No business consequence, not layered by cost.
 - Threshold: "overall accuracy ≥ 90% passes acceptance." 2 missed risks out of 50 still score 96% (illustrative); unsafe buried in the average.
 - Human review: "handled by human intervention when necessary." No trigger, owner, time limit or flow-back; the eval is one-shot.
 

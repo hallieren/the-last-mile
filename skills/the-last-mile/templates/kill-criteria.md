@@ -9,7 +9,6 @@ Timing rule: written in the same meeting as the escalation resolution, signed th
 | Pilot name / start, end and duration | <pilot>, <start date>, <end date>, <N weeks> REQUIRED |
 | Owner (first signatory on "stop or not") | <owner name> REQUIRED |
 | Signatures | <delivery lead name>, <business owner name>, filed with <sponsor name>, dated <date> REQUIRED |
-| Relationship to the charter's resource reassessment conditions | This sheet is a pilot-level operating trigger, executed by the action in its own row. Project-level shutdown is still ruled by the charter's resource reassessment conditions (element 7), and the power to shut down runs one way, to the sponsor / the project approval committee. Neither replaces the other |
 | Resource renewal point | <the next round of people and compute, written as the three gates and the graduation criteria, no dates> |
 | Reassessment date | <date, set with the pilot launch day>; if it comes due with no escalation resolution, settle on the graduation criteria and convert to formal project approval or shut down REQUIRED |
 
@@ -23,7 +22,9 @@ Timing rule: written in the same meeting as the escalation resolution, signed th
 | 4 Acceptance | Target user group's weekly usage rate below <agreed line>, two consecutive weeks (rule) | Usage logs | Pause the expansion, go back to users to locate the reason | Reason closed out and usage recovers for a week | Weekly |
 | 5 Business-side input (required) | Committed data access or people unmet two consecutive weeks (rule) | Scheduling records | Triggers the charter's resource reassessment conditions, handled at the matching tier | Input resumes | Weekly |
 
-**Weekly report** (one per recheck): pilot name; week and dates; recorded by; unsafe count this week against the red line, not triggered / triggered → execute now; one row per suspected or confirmed unsafe event (date, case ID, description, verdict, disposition, counts toward red line); every other row rechecked with this week's data, triggered / not triggered, status of the post-trigger action; sign-off by the owner (first signatory), the delivery lead, the sponsor on file.
+This sheet is a pilot-level trigger, and a trigger is executed by the action in its row. Project-level shutdown is still ruled by the charter's resource reassessment conditions (element 7), and the power to shut down sits with the sponsor or the project approval committee. Row 5 is where the two connect.
+
+**Weekly report** (one per recheck): pilot name; week and dates; recorded by; reviewed by the owner (first signatory on "stop or not"); one row per suspected or confirmed unsafe event (date, case ID, description, verdict, disposition, counts toward red line); a row-by-row check, every trigger copied from the item table and rechecked with this week's data, triggered / not triggered, status of the post-trigger action.
 
 **Rules**
 - A trigger means executing the action in its row, with no meeting reopening the standard itself. The time to argue the standard has passed.

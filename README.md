@@ -23,7 +23,7 @@ Every chapter's "Next Monday" section is followed by a block you can paste strai
 
 ## Skill
 
-`skills/the-last-mile/` is a Claude Skill distilled from the book: the judgment, decision procedures, output contracts and review checks for the moments where an AI project lives or dies, plus the main delivery chain as 13 fill-in templates and four stdlib scripts. In Claude Code, install it with `/plugin marketplace add hallieren/the-last-mile` then `/plugin install the-last-mile@the-last-mile`, or by hand with a symlink (see `skills/the-last-mile/README.md`). The book stays the source of truth; where the skill and a chapter disagree, the chapter wins.
+`skills/the-last-mile/` is a Claude Skill distilled from the book: the judgment, decision procedures, output contracts and review checks for the moments where an AI project lives or dies, plus the main delivery chain as 13 fill-in templates and four stdlib scripts. It starts from a seven-step minimum path, fills templates from what you give it and marks empty cells as risks instead of inventing names or numbers, and asks at most three questions. In Claude Code, install it with `/plugin marketplace add hallieren/the-last-mile` then `/plugin install the-last-mile@the-last-mile`, or by hand with a symlink (see `skills/the-last-mile/README.md`). The book stays the source of truth; where the skill and a chapter disagree, the chapter wins.
 
 ## Chapters
 

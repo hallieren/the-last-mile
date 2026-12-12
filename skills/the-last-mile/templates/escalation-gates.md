@@ -45,12 +45,17 @@ Standing agenda for the escalation decision meeting (30 minutes, rule). Fill the
 
 **Rules**
 - Judge the stage by the "change discipline" row, not by what the system calls itself. Change anytime = prototype, batched with rollback = pilot, regression first = production, whichever environment it runs in.
-- Prototype sits between L0 and L1, pilot = L1, production = L2. The danger is not inside a cell. It is in changing column without changing the rules. Changing stage = changing the whole column of discipline, checked row by row.
+- Prototype sits between L0 and L1, pilot = L1, production = L2. Changing stage = changing the whole column of discipline, checked row by row.
 - All three gates clear → set the pilot launch day (within a week is a good default), and write the kill criteria in the same meeting.
 - Any one not cleared → write down which evidence is missing, the action to fill it and who owns it, and set a date to reconsider.
 - No "basically passed, start it first," and no using "more polish / more watching" in place of a ruling. Ask first, which gate is the polishing for?
 
-**Reusing it for pilot → production** (same structure, different evidence sources): gate one becomes per-category targets met on live data across the whole pilot, kill criteria zero triggers or triggered and closed out; gate two becomes willingness to roll out beyond the controlled group with balancing metrics not worsening; gate three becomes the production operating owner plus confirmed budget ownership, the budget line landing in the business side's annual budget.
+**Graduation criteria checklist (pilot → production)**, gone through item by item at the reassessment date or the graduation review. All five clear before moving to production; for any not cleared, write which one is short and the action to fill it, and settle at the reassessment date.
+- [ ] The charter's North Star hits target on real data across the whole pilot (weekly points on the run chart)
+- [ ] The acceptance rate for suggestions holds up without reminders, and balancing metrics have not worsened
+- [ ] The unsafe zero-tolerance class was never broken across the pilot
+- [ ] Kill criteria had zero triggers, or triggered and were closed out
+- [ ] The production operating owner is named, and the budget line lands in the business side's annual budget
 
 **What a wrong filling looks like**
 - "Eval basically over the line, unsafe 1 case, an edge case, the team judged it acceptable." Unsafe is 0 with no edge-case discount; "the team judged" steals the ruling from the threshold table.

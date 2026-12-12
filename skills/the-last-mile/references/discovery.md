@@ -6,7 +6,7 @@ Source: chapters 5, 6 (`docs/chapters/ch05-trust.md`, `docs/chapters/ch06-field-
 
 ## Contents
 
-Part one, trust: permissions vs trust · the trust equation and the inherited balance · six-role map · two internal extras · contact plan · the "cannot get X" procedure · 12-question self-check. Part two, archaeology: three versions of a workflow · the six-step truth loop · three hiding places · three-layer probing · rule sentences · friction log · the half day · compliance branch · reschedules · expiry. Detectors. Key judgments. Templates. Vendor seat.
+Part one, trust: permissions vs trust · the trust equation and the inherited balance · six-role map · two internal extras · what to bring next time · the "cannot get X" procedure · 12-question self-check. Part two, archaeology: three versions of a workflow · the six-step truth loop · three hiding places · three-layer probing · rule sentences · friction log · the half day · compliance branch · reschedules · expiry. Detectors. Key judgments. Templates. Vendor seat.
 
 ## Part one: trust ships first
 
@@ -31,7 +31,7 @@ Part one, trust: permissions vs trust · the trust equation and the inherited ba
 
 **Fill the opening trust balance first (- / 0 / +), inherited, then add your deposits on top.** Then ask the two mandatory questions: which name has never been in the meeting room (the blind spot and the future cause of death); which cell's content did you guess (go verify; a wrong guess at what they fear is more dangerous than a blank). If the actual user's fear cell does not mention being replaced or taking the blame for AI, you did not ask.
 
-**Keep a contact plan: person, frequency, format, what to bring next time (what he wants, not what you want), last contact date.** Bring something useful to him every time; contact empty-handed spends trust. A key cell with no contact for two weeks (rule) is marked red. Contact ≠ meeting; a hallway, a desk, a three-line email count.
+**The map's last column is what to bring next time: what he wants, not what you want.** A one-page risk list, a fixed spreadsheet, a data point he cares about; contact empty-handed spends trust. A key cell with no contact for two weeks (rule) is marked red. Contact ≠ meeting; a hallway, a desk, a three-line email count.
 
 **Never invoke the charter clause first.** Invoking the contract is a trust withdrawal; whoever pulls out the clause on day ten finds every door shut tighter on day thirty, and the same people are in the building next year. The clause gives you a floor, not a key.
 
@@ -82,7 +82,7 @@ Three rules: the order cannot be skipped (jumping straight to ask returns the re
 
 **Restate every judgment in the rule sentence form.** `When <observable signal> appears, I <action>, because the risk of not doing so is <consequence>. (Boundary: <when not>; source: <name, date, case>; stability: stable | drifts with <X>)`. Stable rules can become suggestion logic. Drifting rules (list types, threshold types) keep the Human Call and a decision trail for overrides; the decision trail is the drift detector. Every rule notes its destination: the real flowchart, an eval error category, or the risk list. A rule with no destination dies in the notes.
 
-**Keep the friction log: # | time | paper version | field version | type | follow-up.** Type is one of data (a field does not match reality → reconcile), tool (a workaround carries the formal system's function → into the data source inventory), process (steps added, removed or changed against the SOP → the real flowchart), judgment (a human call not derivable from rules → the three-layer probe). Follow-up is one of reconcile / probe / into eval / report risk. One line per friction; keywords on the spot, complete within 24 hours (rule), details recalled the next day are invented; facts not conclusions ("status field lags on 3 cases", not "their system is terrible"); every line has a follow-up or the log is a gripe list. AI organizes archaeology notes; it does not produce archaeology facts. Screen recording, task mining and file metadata can show that an unregistered file exists and how often it is used; they do not show why a person keeps it or what rule it encodes, and people perform differently when recorded.
+**Keep the friction log: # | time | paper version | field version | follow-up.** Pick one follow-up per row; it decides who the line goes to: reconcile (a field or system does not match reality, or a workaround tool carries the formal system's function → the data source inventory), into the flowchart (steps added, removed or changed against the SOP → the real flowchart), probe (a human call not derivable from rules → the three-layer probe in the wrap-up window), report risk (you hit the reporting red line → tell the person first, then report). One line per friction; keywords on the spot, complete within 24 hours (rule), details recalled the next day are invented; facts not conclusions ("status field lags on 3 cases", not "their system is terrible"); every line has a follow-up or the log is a gripe list. AI organizes archaeology notes; it does not produce archaeology facts. Screen recording, task mining and file metadata can show that an unregistered file exists and how often it is used; they do not show why a person keeps it or what rule it encodes, and people perform differently when recorded.
 
 **Read a reschedule by its reason, not its count.** If the reason changes every time, you are being brushed off; escalate. If the reason is backlog every time, the place you want to look is exactly where it hurts most; wait. Escalate only after three or more in a row (rule), talk about schedule protection and not attitude, and land it in the charter's business-side commitment row. A half day bought with a supervisor's authority is a half day the user treats as an evaluation; the spreadsheet you need to see stays closed.
 
@@ -132,7 +132,7 @@ Three rules: the order cannot be skipped (jumping straight to ask returns the re
 
 ## Templates
 
-- `docs/appendices/template-05-stakeholder-map.md` (and `repo/templates/stakeholder-map/stakeholder-map.md`): the six-role map with fear / win, trust balance, contact plan, and the 12-question self-check.
+- `docs/appendices/template-05-stakeholder-map.md` (and `repo/templates/stakeholder-map/stakeholder-map.md`): the six-role map plus the two internal extras, with fear / win, trust balance, what to bring next time, and the 12-question self-check.
 - `docs/appendices/template-06-field-archaeology.md` (and `repo/templates/field-archaeology/friction-log.md`): the half-day guide, the friction log, the three-layer probing script and the rule sentence form.
 - `templates/pre-mortem.md`: what to hand-deliver to the risk owner and to the name that has never been in the room.
 

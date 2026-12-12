@@ -29,10 +29,11 @@ Source: `docs/appendices/template-09-data-fitness.md` §9.1, 9.2, 9.4, with the 
 
 **Source of truth decision log** (one class of business fact, one source of truth)
 
-| Business fact | Source of truth | Fallback source | Reason for the decision (cite reconciliation evidence) | Is the derived view read-only | Retest cadence | Owner (name + date claimed) |
-|---|---|---|---|---|---|---|
-| <fact> | <source> | <source> | <e.g. "<n>/<N> system statuses lagging; <source> updated same day"> | yes, writes back to no source | <monthly during the pilot / quarterly spot check after launch> | <owner name>, <date> |
-| <operating repair item, e.g. status write-back> | / | / | <the half engineering cannot fix> | / | / | <business-side owner name>, <date> REQUIRED |
+| Business fact | Source of truth | Fallback source | Reason for the decision (cite reconciliation evidence) | Retest cadence | Business-side owner (name + date claimed) |
+|---|---|---|---|---|---|
+| <fact> | <source> | <source> | <e.g. "<n>/<N> system statuses lagging; <source> updated same day"> | <retest in the pilot / spot checks after launch> | <business-side owner name>, claimed <date>; operating action <e.g. status cleared before leaving each day> REQUIRED |
+
+Do not write yourself into the owner column. If nobody will claim it, write "no operating owner" as it stands, and have engineering design for the worst case.
 
 **Rules**
 - Fill in business owner and key holder separately. The one holding the key (IT) approves the permission. Only the data's business owner can make the approval move.
@@ -40,10 +41,11 @@ Source: `docs/appendices/template-09-data-fitness.md` §9.1, 9.2, 9.4, with the 
 - "Target action supported" is required. Fitness is relative to an action, and with no target action there is nothing to score.
 - Always ask one question in an inventory interview: "Outside the system, where else do you record this yourselves?"
 - "Unknown" is not a middle state. It is the polite way of writing fail. A launch decision treats it as fail.
+- Where you stop decides the next step. exists: ask the front line where else they record it. accessible: get the business owner to push the approval. interpretable: a value dictionary or an alignment meeting. timely: swap to a faster source. traceable: fix the join key or demote the signal. validated: run the §9.3 reconciliation. actionable: trial-run the target action on a small scale.
 - exists and accessible are the two cheapest rungs, and an organizational assurance or a successful demo proves only this far. validated has no shortcut. It goes only through the reconciliation in §9.3.
 - Derived views are read-only without exception, writing back to no source system. AI output exists as a decision trail (suggestion + reason + Human Call + timestamp), physically separated from the source fields.
 - Operating-side repair items name the business-side owner and the action. That half is not something your system can fix.
-- Retest triggers (any one reruns §9.3 without waiting for the retest date): rotation in a key role; team staffing change (the engineer on your team who owns this line changes); a source system upgrade or a process revision; your system live for a month; the override rate or the "status in doubt" list length rises abnormally.
+- Retest triggers (any one reruns §9.3 without waiting for the retest date): a staffing change (the maintainer of the source of truth, or the person on your team who owns this line, changes); a source system upgrade or a process revision; your system live for a month; the override rate or the "status in doubt" list length rises abnormally.
 
 **What a wrong filling looks like** (a full table, not one cell blank, and every cell wrong)
 - accessible = pass on "IT confirmed verbally": an organizational assurance, not evidence.

@@ -23,7 +23,7 @@ Self-check: "who" is a specific person you can book for 40 minutes, not a depart
 |---|---|---|---|
 | <case id> | | | |
 
-pass: follow this suggestion and nothing goes wrong. concern: right direction, but a detail makes me hesitate (write down what). unsafe: following it causes harm (top-priority signal, ask "what would happen"). useless: not wrong, but no use to me (value signal, ask "what do you actually need"; reserved for real users; when engineers read traces the fourth grade is `unclear`; do not mix them).
+pass: follow this suggestion and nothing goes wrong. concern: right direction, but a detail makes me hesitate (write down what). unsafe: following it causes harm (top-priority signal, ask "what would happen"). useless: not wrong, but no use to me (value signal, ask "what do you actually need").
 
 **0.5 Readout memo** (one page, five sections, answer first)
 

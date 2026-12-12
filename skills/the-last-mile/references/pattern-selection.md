@@ -19,7 +19,7 @@ Decisions (the criterion, the spectrum, the table, three rules of use, three pre
 | 1 | Rules | Code decides the next step. Ways it fails listed in full in advance; when it fails you know which rule matched wrongly | Hardcoding a tacit judgment that will drift |
 | 2 | Structured extraction + rules | The model is called once and only extracts into a fixed format; rules still decide the next step. Error fenced into the extraction step; a bad format caught by schema validation on the spot | No schema validation, the extraction output goes into the store as fact |
 | 3 | Single-step LLM | The model is called once and gives one judgment; the person reviewing it decides the next step. Every call can be wrong; the shape depends on how tightly the output format is pinned | Output with no format limit and no reason, leaving the reviewer nothing to review |
-| 4 | Agentic workflow | Multiple steps, with an order inside the rung: first a flow whose steps are fixed in code (a failed step can still be found), then an agent where the model picks its next step and calls tools (the same input may take a different road). Errors compound across steps (95% on one step leaves 77% over five, illustrative; that is the arithmetic with no check between steps, and the fix is fewer model steps and a check after each, not a stronger model). Sort its tools into read-only (an error is one wrong suggestion) and able to write or send outside (an error is an action that cannot be taken back) | Put into a step where errors go outside and nobody backstops them |
+| 4 | Agentic workflow | Multiple steps, with an order inside the rung: first a flow whose steps are fixed in code (a failed step can still be found), then an agent where the model picks its next step and calls tools (the same input may take a different road). Errors compound across steps (99% per step over 100 steps leaves about 36% end to end; that is the arithmetic with no check between steps, and the fix is fewer model steps and a check after each, not a stronger model). Sort its tools into read-only (an error is one wrong suggestion) and able to write or send outside (an error is an action that cannot be taken back) | Put into a step where errors go outside and nobody backstops them |
 | K1 | RAG (knowledge source) | Looks the material up at call time and hands it to the model; it already contains a model call, so it cannot be dumber than a single-step LLM. Open-ended; a missed retrieval and a wrong retrieval both leave no visible trace; the only check is verifying citations one by one | Nobody maintains the corpus, or it answers exact-field questions |
 | K2 | Fine-tuning (knowledge source) | Trains annotated data into the weights; changes what the model knows, not who decides the next step. Errors set into the weights, invisible, no way to strike out one on its own | Used on a problem a prompt could solve |
 
@@ -63,7 +63,7 @@ Decisions (the criterion, the spectrum, the table, three rules of use, three pre
 ## Procedures
 
 **Fill the table for a system.**
-1. Get the sponsor's endorsement of "ruling by the table" as a procedure, once, before any design is on the table. Not his backing for one design. The rule he endorses: every step where AI intervenes is filled in row by row against the same table, it stops at the first cell that does not pass, and it treats every proposal alike, including the ones you make yourself.
+1. When the proposer is your manager or the architecture committee, first get the sponsor's endorsement of "ruling by the table" as a procedure, once, before any design is on the table; a peer's proposal can skip this step. Not his backing for one design. The rule he endorses: every step where AI intervenes is filled in row by row against the same table, it stops at the first cell that does not pass, and it treats every proposal alike, including the ones you make yourself.
 2. List the AI intervention points, one line per step.
 3. Per step, write the three preconditions.
 4. Work down from Rules and stop at the first pattern whose five cells pass. Where the Rules row fails (free text, no fields), the table's first conclusion is an upgrade to extraction + rules; confine the output to a fixed schema and reject anything outside it. Put the LLM where its output can be checked.
@@ -124,7 +124,7 @@ Decisions (the criterion, the spectrum, the table, three rules of use, three pre
 
 ## Templates
 
-- Decision cards, filling-in checklist, anti-pattern list: `docs/appendices/template-10-pattern-decision.md` §10.2–10.4.
+- Pattern supplement table (what the chapter's decision table leaves out), filling-in checklist with a filled example, anti-pattern list: `docs/appendices/template-10-pattern-decision.md` §10.2–10.4.
 - Scope log row for a rejected proposal: `templates/scope-decision-log.md`; `docs/appendices/template-08-thin-slice.md`.
 - The upgrade criterion lives in `templates/eval-spec.md`.
 

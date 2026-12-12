@@ -32,7 +32,7 @@ Decisions: three roads · four inputs and their fallbacks · the workflow claim 
 | unsafe | Following it causes harm; ask "what would happen" | Risk signal, top priority |
 | useless | Not wrong, but no use to me; ask "what do you actually need" | Value signal, just as fatal, different in kind |
 
-Three unsafe carry far more information than seven pass. The fourth grade follows the scorer: a real user taking a position on outputs marks useless (value); an engineer reading system traces marks `unclear` (this one's outcome cannot be verified yet). The first three grades mean the same in both sets. Never mix the two fourth grades in one table.
+Three unsafe carry far more information than seven pass.
 
 **Settle one of five conclusions from the scoring distribution plus the red-line and data facts.** Continue / narrow / redirect / get more data / stop. "Stop" is legitimate and high-return: two hours that save three months (illustrative) and a team. "Continue" is not the default.
 

@@ -7,7 +7,7 @@ Source: `docs/appendices/template-04-deployment-charter.md` §4.1–4.2 (and `re
 | Project | Deployment Charter · <project name> |
 | Version / date / drafted by | v<n> / <date> / <your name> |
 | Signed by | <business-side decision-maker> REQUIRED · <business-side owner> REQUIRED · <you> REQUIRED · <your manager> REQUIRED |
-| Preconditions (missing any one, reschedule) | decision-maker confirmed · role charter aligned with the sponsor · Field MVP evidence pack · draft pre-filled with contested cells marked · extracts of existing approval / ticket acceptance wording |
+| Preconditions (missing any one, reschedule) | decision-maker confirmed · role charter aligned with your manager and the sponsor · Field MVP evidence pack · draft pre-filled with contested cells marked · extracts of existing approval / ticket acceptance wording |
 
 | # | Element | Field | Content |
 |---|---|---|---|
@@ -33,10 +33,9 @@ Source: `docs/appendices/template-04-deployment-charter.md` §4.1–4.2 (and `re
 | | | Releasers | <business-side owner> plus <risk owner>, not you REQUIRED |
 | | | Eval spec status | <who co-builds it, by when; becomes an attachment once written> |
 | | | Release methods explicitly excluded | The demo passed, the boss is happy, trial feedback was good, are not grounds for release |
-| 7 | Exit and resource reassessment (three parties) | Delivery side may call reassessment | Trigger: promised data access / staffing unmet two weeks running. Action: three tiers, sponsor weekly → "awaiting inputs" on the PMO register with the missing input named → people released and recorded openly REQUIRED |
+| 7 | Exit and resource reassessment (two-way) | Delivery side may call reassessment | Trigger: promised data access / staffing unmet two weeks running. Action: three tiers, sponsor weekly → "awaiting inputs" on the PMO register with the missing input named → people released and recorded openly REQUIRED |
 | | | Business side may call reassessment | Trigger: <a key risk event; a compliance change>. Action: sponsor weekly decides between cutting scope, going manual, adding input REQUIRED |
-| | | Sponsor may call re-prioritization | Trigger: <a higher-priority project; a budget shift>. Action: re-place in the schedule, both sides reconfirm the cadence REQUIRED |
-| | | Termination | When two consecutive evaluation cycles miss the threshold and no workable path to improvement exists, either side may propose termination |
+| | | Either side may propose termination | Trigger: <e.g. two consecutive evaluation cycles miss the threshold and no workable path to improvement exists>. Action: raise it at the sponsor weekly; the sponsor makes the call |
 
 **60-minute agenda**: 0:00–0:10 open with evidence (MVP scores and readout, no vision deck) · 0:10–0:25 North Star (definition → baseline with data risk → derivation; answer a target dispute with a data breakdown, never "I think") · 0:25–0:35 names and commitments (names not departments; hours confirmed in the room by the person or their manager) · 0:35–0:45 scope, red lines, data boundary (excluded requests onto "not this phase" by name; each dataset an approver and a date; security review date into the schedule) · 0:45–0:55 acceptance then exit (sign the mechanism first, ride it into exit; warn them the silence is coming) · 0:55–1:00 read back and commit (write-up within 48 hours, signing within a week).
 
@@ -49,7 +48,7 @@ Source: `docs/appendices/template-04-deployment-charter.md` §4.1–4.2 (and `re
 - An access commitment with no date is not a commitment.
 - This cell (element 5) left blank = a one-sided love letter. The hours written down have to enter the other side's calendar system. Your team's row only counts once your manager countersigns.
 - Sign the mechanism now, fill in the numbers later. "Release criteria to be determined" is unacceptable. "Release mechanism settled, thresholds per the attachment" is acceptable.
-- All three parties can raise reassessment; none of the rows says who may pause. The person who calls a stop does not have to be the villain.
+- Both sides can raise it; the rows say only who may propose termination and who may call a reassessment, the sponsor makes the call, and none says who may pause. The person who calls a stop does not have to be the villain.
 - A change = a renegotiation. Any side changing any element must notify all signatories and get their confirmation, and the version number goes up by one. Written up within 48 hours of the meeting with every "changed in the meeting" spot marked; signed within a week; conflicting old approval wording filed through a project approval change review.
 
 **What a wrong filling looks like**

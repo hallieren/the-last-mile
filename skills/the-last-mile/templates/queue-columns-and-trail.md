@@ -12,6 +12,8 @@ Source: `docs/appendices/template-17-action-queue.md` §17.1–17.3 (and `repo/t
 
 ## Column structure (§17.1)
 
+Do the three-question translation first. Take the metric you display most often: you see the change, then what? Who handles it? How does he know which to handle first? Fill one row, metric | owner | next action | reason; if you cannot fill all three, do not design the queue yet.
+
 | Layer | Column | Who writes | Who consumes | Design point |
 |---|---|---|---|---|
 | Sense | <business primary key> | System | Everyone | Matches the source system's key, traceable back |
@@ -53,7 +55,7 @@ Reason code rules: ≤ 7 values plus other (rule), rewritten in the front line's
 |---|---|---|---|---|
 | 1 | <step from field archaeology> | Absorbed / Transformed / Kept | <queue column or "the system does not touch"> | <red line, platform dependency> |
 
-Absorbed = pure information hauling (find, copy, move, watch). Transformed = hauling + human confirmation, the system does the first half. Kept = judgment and relationships (persuade, coordinate, decide).
+Absorbed = pure information hauling (find, copy, move, watch). Transformed = hauling + human confirmation, the system does the first half. Kept = judgment and relationships, or a step the front line has not yet trusted the system with.
 
 **Rules**
 - Layers AI owns get columns, layers people own get columns, and the red line layer gets no column.

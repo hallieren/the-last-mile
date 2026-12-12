@@ -15,8 +15,8 @@ import sys
 
 RUBRICS = ({"pain", "data", "decision", "risk", "roi"},
            {"strategic value", "data readiness", "owner in place", "production path", "reuse potential"})
-REFERRAL = ("write the referral route and the re-evaluation condition as an event, "
-            "and name who rechecks it at which standing meeting")
+REFERRAL = ("write the re-evaluation condition as an event (at intake, into the kill register); "
+            "running intake for several departments, add the referral route and who rechecks it at which standing meeting")
 
 
 def veto(red_lines):
