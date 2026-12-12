@@ -10,6 +10,22 @@ Written for the people inside a company who are accountable for taking an AI pro
 
 *Anchor & Helm Insurance and Swiftway Logistics are fictional composites assembled from common enterprise scenarios; they correspond to no real company, and every character is fictional.*
 
+Current release: [v1.2](https://github.com/hallieren/the-last-mile/releases/tag/v1.2), revised for the busy practitioner, with a "where you are stuck, what to do next" rule in every chapter ([all releases](https://github.com/hallieren/the-last-mile/releases)).
+
+## Start here
+
+1. **Read Chapter 0, [The Opening 48 Hours](docs/chapters/ch00-field-mvp.md).** It turns a vague AI ask into a Field MVP that real users score line by line, in two hours, and ends with a call to continue, narrow, redirect, or stop.
+2. **Run the companion scaffold.** Python 3.9+, no packages to install:
+
+   ```bash
+   git clone https://github.com/hallieren/the-last-mile.git
+   cd the-last-mile/repo
+   python3 templates/self-assessment/radar.py     # Chapter 3's five-axis radar, built-in sample
+   python3 templates/eval-spec/run_eval.py        # Chapter 11's eval replay report
+   ```
+
+3. **Find where your project is stuck.** The [stuck-point table](docs/index.md#where-you-are-stuck-and-what-to-do-next) maps the signal you see to the first step and the chapter. The five reading paths by role are just above it.
+
 ## How to read
 
 - **Online**: <https://hallieren.github.io/the-last-mile/> (full-text search, dark mode, previous and next chapter).
@@ -21,7 +37,7 @@ Written for the people inside a company who are accountable for taking an AI pro
 
 Every chapter's "Next Monday" section is followed by a block you can paste straight into Claude Code, Codex, or any coding agent. It copies the chapter's templates into your working directory, runs the companion scripts on their sample data, asks you field by field instead of making things up, and stops where the call is yours to make. The one-time setup block is in [Start Here](docs/index.md). An agent can also read the whole book: [llms.txt](https://hallieren.github.io/the-last-mile/llms.txt) (index) and [llms-full.txt](https://hallieren.github.io/the-last-mile/llms-full.txt) (full text).
 
-## Skill
+## Use it as a skill
 
 `skills/the-last-mile/` is a Claude Skill distilled from the book: the judgment, decision procedures, output contracts and review checks for the moments where an AI project lives or dies, plus the main delivery chain as 13 fill-in templates and four stdlib scripts. It starts from a seven-step minimum path, fills templates from what you give it and marks empty cells as risks instead of inventing names or numbers, and asks at most three questions. In Claude Code, install it with `/plugin marketplace add hallieren/the-last-mile` then `/plugin install the-last-mile@the-last-mile`, or by hand with a symlink (see `skills/the-last-mile/README.md`). The book stays the source of truth; where the skill and a chapter disagree, the chapter wins.
 
@@ -65,5 +81,13 @@ Every chapter's "Next Monday" section is followed by a block you can paste strai
 | 26 | [The Deliverer's Career Path](docs/chapters/ch26-career-path.md) | / |
 
 **Templates**: [Field Template Library (24 templates)](docs/appendices/template-library-index.md) · **Appendix**: [Vendor Crosswalk](docs/appendices/internal-fde-mapping.md) · [Sources](docs/appendices/sources.md) · **Companion scaffold**: [repo/](repo/README.md)
+
+## The series
+
+Three free books on getting AI work to hold up in real use. Each comes with an online edition, an EPUB, templates, runnable companion code, and a Claude Code skill.
+
+- [**AI Agent Evaluation**](https://github.com/hallieren/ai-agent-evaluation): how do you know your agent actually got better?
+- **The Last Mile** (this book): how does an AI demo become something people actually use?
+- [**Research, Rewritten**](https://github.com/hallieren/research-rewritten): when is an AI answer good enough to put your name on?
 
 Prose CC BY-NC-SA 4.0 · code MIT ([LICENSE.md](LICENSE.md)) · [Contributing](CONTRIBUTING.md) · [How to cite](CITATION.cff)
