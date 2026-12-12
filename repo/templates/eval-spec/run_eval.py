@@ -18,7 +18,7 @@ def main():
     p = argparse.ArgumentParser(description="Eval running scaffold (Template 11): compares golden cases against system output, produces a §2.4 format replay report")
     p.add_argument("--golden", default=str(here / "sample" / "golden_cases.csv"), help="Columns: case_id,input,expected_category,mismatch_verdict")
     p.add_argument("--output", default=str(here / "sample" / "system_output.csv"), help="Columns: case_id,output_category")
-    p.add_argument("--report", default="replay.csv", help="Replay report output path (case_id,category,verdict)")
+    p.add_argument("--report", default=str(here / "sample" / "replay.csv"), help="Replay report output path (case_id,category,verdict)")
     args = p.parse_args()
 
     golden = read_csv(args.golden)

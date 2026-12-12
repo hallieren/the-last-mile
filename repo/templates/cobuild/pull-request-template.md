@@ -5,12 +5,13 @@
 
 (What this PR does and which module it belongs to; module ownership is in ownership-checklist.md)
 
-## AI-Generated Share and Explainer
+## What a Person Verified
 
-- Share of this commit generated/rewritten by an AI coding agent: ____%
-- Explainer's signature (whoever passed the three explain-it questions): ____
+- What a person verified, and how: ____
+- The test or golden case that came with this change (if none, say why): ____
+- Explainer's signature (whoever changed one thing in front of the gatekeeper, showed which test goes red, and said what breaks): ____
 
-## The Three Explain-It Questions (checked face to face or on video by the module's gatekeeper before merging; any question unanswered and it is sent back)
+## The Three Explain-It Questions (checked face to face or on video by the module's gatekeeper before merging; any question unanswered, or no test shown going red after one change, and it is sent back)
 
 The rule in one sentence, **if you cannot say it, do not merge it.** Applies to both sides alike, your team's commits get checked the same way.
 

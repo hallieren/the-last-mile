@@ -21,9 +21,9 @@
 
 ## 2. Decision Table (Six Patterns × Five Criteria)
 
-Fill each cell with ✓ or ✗ plus a one-sentence basis. **Go column by column, top to bottom, pattern by pattern, and stop at the first pattern that clears all five cells.** "Works" means all five cells clear, not the most impressive result.
+Fill each cell with ✓ or ✗ plus a one-sentence basis. **Go column by column in the 10.1 order, left to right. The first four columns are the ladder, and you stop at the first pattern that clears all five cells.** "Works" means all five cells clear, not the most impressive result. The last two columns are knowledge sources. Fill them only when the step needs knowledge the model does not carry, and they combine with any of the first four.
 
-| Criterion ↓ / Pattern → | Rules | Structured Extraction + Rules | RAG | Single-Step LLM | Agentic Workflow | Fine-Tuning |
+| Criterion ↓ / Pattern → | Rules | Structured Extraction + Rules | Single-Step LLM | Agentic Workflow | RAG (knowledge source) | Fine-Tuning (knowledge source) |
 |---|---|---|---|---|---|---|
 | Error Tolerance | | | | | | |
 | Verifiability | | | | | | |

@@ -10,7 +10,7 @@ Version: v____  Date: ____  Drafted by: ____  Signed by: [business-side decision
 
 | Item | Content |
 |---|---|
-| Metric definition | [the business outcome metric, precise down to how it is measured, e.g., first-touch handling time for auto exceptions (defined as calendar days from claim report to first handling completed)] |
+| Metric definition | [the business outcome metric, precise down to how it is measured, e.g., first-touch handling time for auto exceptions (defined as the time from a claim entering exception status to first handling complete)] |
 | Baseline | [current value plus data source; if the baseline data is still unverified, write "as set by discovery's reconciliation"] |
 | Target change | [e.g., -30%; state how this number was derived (cite the Field MVP / the data breakdown analysis)] |
 | Settlement point | [when it gets measured, over what window, and who produces the number] |

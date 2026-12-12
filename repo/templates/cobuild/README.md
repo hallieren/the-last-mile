@@ -8,4 +8,4 @@
 |------|--------|--------|
 | `ownership-checklist.md` | Code-ownership-to-the-receiving-side checklist + the module backward staffing table (with performance accountability, gatekeeper, and handoff condition) | Fill in when signing the agreement; fill "who maintains it after handoff" first, then work backward to "who leads the writing" |
 | `collaborator-access.yaml` | Sample cross-org collaborator access config (platform-neutral, comments give a mapping for each platform) | Implement item by item against whatever platform you use; your team members exit after handoff |
-| `pull-request-template.md` | PR template: the three explain-it questions column + AI-generated share and explainer signature | Drop into your platform's PR template slot; the gatekeeper checks all three questions before merging |
+| `pull-request-template.md` | PR template: the three explain-it questions column + what a person verified, whether a test or golden case came with the change, and the explainer signature | Drop into your platform's PR template slot; the gatekeeper checks all three questions before merging |

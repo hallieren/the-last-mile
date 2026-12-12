@@ -5,6 +5,7 @@
   "type": "object",
   "required": ["trace_id", "claim_id", "input_snapshot", "retrieved_content",
                "prompt_version", "model_version", "rule_hits", "final_display",
+               "tokens_in", "tokens_out", "latency_ms", "tool_calls",
                "created_at"],
   "properties": {
     "trace_id":          { "type": "string", "description": "trace primary key" },
@@ -17,6 +18,17 @@
     "rule_hits":         { "type": "array", "items": { "type": "string" },
                            "description": "rules hit and their version (e.g. 'repair shop list rule v12')" },
     "final_display":     { "type": "string", "description": "the exact suggestion and reasoning finally shown to the person handling it (lines up with the decision trail: what was said)" },
+    "tokens_in":         { "type": "integer", "description": "input tokens summed over this suggestion's model calls (takes the cost ledger down to one suggestion)" },
+    "tokens_out":        { "type": "integer", "description": "output tokens summed over this suggestion's model calls" },
+    "latency_ms":        { "type": "integer", "description": "time from input to display, in milliseconds (takes the latency ledger down to one suggestion)" },
+    "tool_calls":        { "type": "array",
+                           "items": { "type": "object",
+                                      "required": ["name", "arguments", "result"],
+                                      "properties": {
+                                        "name":      { "type": "string", "description": "tool name" },
+                                        "arguments": { "type": "object", "description": "call arguments" },
+                                        "result":    { "type": "string", "description": "the returned result, or a fingerprint reference to it" } } },
+                           "description": "each tool call with its arguments and result; an empty array when there are none" },
     "created_at":        { "type": "string", "description": "generation timestamp, ISO 8601 (lines up with the decision trail: when)" }
   }
 }
