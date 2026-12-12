@@ -10,7 +10,7 @@ Decisions (reading order, SCQA, the ADR memo, the four things, "it will make mis
 
 ## Decisions
 
-**Write in the reader's decision order, not your derivation order.** Forty pages against ten minutes is not a volume problem, it is an order problem. You wrote in the order you reached the conclusion (current state, reconciliation, selection, review, conclusion); he reads in the order he calls it (conclusion, cost, risk, what he has to do). Write one more page in the reversed order; the forty pages need not get thinner. The one page is the interest on the forty, not its summary.
+**Write in the reader's decision order, not your derivation order.** Forty pages against ten minutes is not a volume problem, it is an order problem. You wrote in the order you reached the conclusion (current state, reconciliation, selection, review, conclusion); he reads in the order he calls it (conclusion, cost, risk, what he has to do). Write one more page in the reversed order; the forty pages need not get thinner. Without the forty behind it, nobody would believe the one.
 
 **Align four things inside ten minutes: the conclusion, the cost, the risk, what he has to do.** Miss one and his rational choice is to commit to nothing. He is not rejecting you; he cannot answer for it yet.
 
@@ -21,7 +21,7 @@ Decisions (reading order, SCQA, the ADR memo, the four things, "it will make mis
 | Section | What goes in it | Rule |
 |---|---|---|
 | SCQA opening | Three lines | Q must be his question |
-| The conclusion in one sentence | The call to be made, bold, carrying scope, duration and the validating metric; the key number's source in one parenthesis | The pyramid apex test: if you cannot say it in one sentence, do not start writing |
+| The conclusion in one sentence | The call to be made, bold, carrying scope, duration and the validating metric; the key number's source in one parenthesis, a starting value labelled as a starting value | The pyramid apex test: if you cannot say it in one sentence, do not start writing |
 | Three pillars | Three reasons, one line of evidence each | MECE; evidence is nouns (records reconciled, a co-signature, a scoring result), not adjectives; if it will not fit on one line the evidence is not hard enough yet |
 | The trade-off said out loud | What was given up, what it bought, where the thing given up now sits (a revival condition per item) | The soul of the memo, the only section that works against you and so the one that makes the rest credible; the cost is written by you, never left for the reader to discover |
 | Risk and backstop | Error categories → per-category threshold and tolerance (zero-tolerance classes listed separately) → the backstop path → the resource reassessment conditions | A commitment, not an apology; every sentence has a subject and a mechanism, no "we will try," no "in principle" |
@@ -29,7 +29,9 @@ Decisions (reading order, SCQA, the ADR memo, the four things, "it will make mis
 
 **Quote the decision rights ladder inside the trade-off section, four layers top down.** Decide, pay or not, how much, a red line never touched. Act, send notices, assign, change status, humans take over here. Advise, priority, next step, reason, AI stops here this phase. Sense, gather documents, dwell time, risk signals, AI does this. Each layer up needs that layer's evidence, the advise layer's acceptance record accumulates from the pilot, and each layer is decided on its own, by him. What he sees on the ladder is a boundary, not the AI in the media.
 
-**Present "this system will make mistakes" with the backstop, never with an apology.** "We do not promise 'no mistakes,' we promise 'when it is wrong, it can be found and it can be caught.'" Say it in error categories, per-category thresholds and the human review path; a single unsafe in the pilot degrades that whole class to human review. Panic comes from "nobody handles it when it goes wrong," and "it will make mistakes" frightens nobody on its own.
+**Present "this system will make mistakes" with the backstop, never with an apology.** "We do not promise 'no mistakes,' we promise 'when it is wrong, it can be found and it can be caught.'" Say it in error categories, per-category thresholds and the human review path; missed risk is zero tolerance at the release line, and the pilot's stop line (two in a single week, illustrative) pauses the pilot and withholds suggestions for that category, reviewers handling those cases the way they did before the system. Panic comes from "nobody handles it when it goes wrong," and "it will make mistakes" frightens nobody on its own.
+
+**Keep every number one step from its source.** A page-one figure that disagrees with a table in the attachment (18% against 17.4) kills the memo; nobody cares about the 0.6, the reader asks what else was not checked.
 
 **Write nothing new; take the hardest line out of each artifact.** C ← the Field MVP scoring data. Pillar evidence ← the reconciliation report and the eval baseline. The trade-off section ← a transcription of the scope log. The risk section ← the error taxonomy plus the human oversight design.
 
@@ -41,7 +43,7 @@ Decisions (reading order, SCQA, the ADR memo, the four things, "it will make mis
 
 **Sponsor pressure in the name of support (a live board demo on the prototype)** → neither refuse nor take it whole; give him something he can call, written the way the page is written, conclusion (a three-minute recording plus the scoring sheet and the ladder drawing), cost (it does not hit as hard as live), what it buys (zero risk of blowing up, a harder story). The pressure is translated into a trade-off he can call responsibly.
 
-**Three moments, three memos, one shared rule.** Name the moment before you write; if you cannot, check the calendar, phase boundaries are objective.
+**Three moments where you ask, three memos, one shared rule.** Between the three go only short notices with no ask. Name the moment before you write; if you cannot, check the calendar, phase boundaries are objective.
 
 | Moment | Memo | His question | Middle section |
 |---|---|---|---|
@@ -58,12 +60,14 @@ The kickoff puts commitments on record, the decision memo asks for a call, the i
 **Close the loop.** The moment the impact memo's recommended option is approved is the S of the next kickoff. As many phases as the project has, that many turns.
 
 **Recalibrate four things inside a company.**
-1. The cost of reporting bad news. Your sponsor sits on or one layer from your review chain; write the gap honestly anyway. What it buys is his default belief in every number you give him afterward, and that deposit is not for sale anywhere else.
+1. The cost of reporting bad news. Your sponsor sits on or one layer from your review chain; write the gap honestly anyway. What it buys is his default belief in every number you give him afterward.
 2. The ask splits into two columns. Who sends the people (real names, hours per week, a precedent cited). Who gives the word (whose mouth the sentence must come out of, the sponsor or the other side's manager). Every item in the second column is a political act; work out whose standing you are spending before you write it.
 3. Timing is set by the fiscal year, not the project. The impact memo's date is worked back from the day budget preparation starts; a week late and your numbers make next year's pot. The kickoff is planted a quarter ahead of the headcount table freezing. A year after launch, when no bill reminds anyone the system is alive, send the impact form again to the same recipient, unasked.
 4. The copy line. Sponsor as primary; three fixed copies, your manager, the business-side owner, the PMO. The copy line is the paperwork that turns going over a head into not going over one.
 
 **Write the honest gap in three parts.** Number against number ("-22% against -30%, 8 percentage points short," illustrative, never "close to target"). Attributed to verifiable events (when the people arrived, when the fix took effect), never "we need more time." Carrying its own void condition ("if the metric stops improving inside N weeks, this judgment is void and we go back to option N"). If you cannot write the third, the first two are a justification, not an attribution. Written as "expected to hit target soon," what gets approved is hold and watch.
+
+**State the result net, and say where the hours went.** The impact memo states the outcome net of running cost (cost per case from the cost ledger) and says where the freed hours were assigned, or says plainly that this is not yet known; that line is the business owner's to fill in.
 
 **Give 2–4 options, each with content, investment and when to choose it.** Revival-list items are stated by their revival condition (ripe or not, how far short), not by mood. Hold and watch always sits last, with a ceiling on the watching period and its cost; when it comes due with no new evidence, "another month of watching" goes through project approval again. Mark the recommendation "we recommend N."
 
@@ -92,7 +96,7 @@ Document before meeting. Within 24 hours of the meeting, write the approval outc
 **Write an impact memo with a missed number.**
 1. Put the hardest number straight into C, hit or missed.
 2. Conclusion in one sentence, bold, whether the validation holds and which option is recommended.
-3. Evidence: run chart by the citation rules, the mechanism explained, the defense's field record.
+3. Evidence: run chart by the citation rules, the mechanism explained, the defense's field record; the outcome net of running cost, and where the freed hours were assigned or "not yet known."
 4. The honest gap, three parts. Test the void condition first; if it cannot be written, go back to the attribution.
 5. Options, hold and watch last with a ceiling. Ask with a date and an occasion.
 6. The day before, hand it to the executive's assistant; ask what question has chased him this week; rewrite the subject line and reorder the first evidence on that answer. Pull two words from the company strategy document into the conclusion and one comparable number from a neighboring department's system into the evidence.
@@ -104,7 +108,7 @@ Document before meeting. Within 24 hours of the meeting, write the approval outc
 - If the last thing you sent an executive drew no reply, it was sorted, not rejected; his inbox sorts by "what do I have to do," and information with nothing to do drops into white noise.
 - If the trade-off section contains no sentence that hurt to write, you are selling, not reporting; once a hidden cost is exposed you permanently lose the right to lead with the conclusion.
 - If the memo has no "what I need from you" with a date, it asks for understanding; the nod is for you, not for the project.
-- If the body runs over one page, you have not found the apex; going over is a diagnostic signal, not a sign of thoroughness.
+- If the body runs over one page, you have not found the apex; go back to the one-sentence test.
 - If the memo starts from "project background" and the conclusion sits on the last page, it copies the order of the work, not the order of the reader.
 - If the opening memo is all architecture or the closing memo all war stories, the form followed your state of mind, not his decision moment.
 - If the memo carries only numbers and requests and never calibrates what AI can do, the missed number will be read as "so much for AI."

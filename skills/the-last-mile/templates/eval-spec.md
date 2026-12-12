@@ -2,7 +2,7 @@
 
 Source: `docs/appendices/template-11-eval-spec.md` §11.1, §11.3, §11.4 (and `repo/templates/eval-spec/eval-spec-template.md`; the repo wins on conflict).
 
-One eval spec evaluates one task. Finished before the architecture decision meeting; signed by the business owner and the risk owner, not by the people who built it.
+One eval spec evaluates one task. Finished before the architecture is committed; signed by the business owner and the risk owner, not by the people who built it.
 
 | Header field | Fill in |
 |---|---|
@@ -55,7 +55,7 @@ One eval spec evaluates one task. Finished before the architecture decision meet
 **Rules**
 - Every fact a "correct answer" cites must stand at validated or above on the data fitness ladder. Candidate cases that do not reconcile go through the three-way reconciliation first, and those that cannot be ruled on are dropped. The annotation basis cites an entry in the annotation guide, and the guide carries a dated version. Check the makeup against the mix lines: typical under half, edge ≥30%, historical incident ≥10% (rule).
 - The unsafe class must come from asking the actual user "which kind of error can you not accept even once." Each category states a consequence, not a technical cause. The taxonomy is layered by cost, not by bug type.
-- No overall score. Any "overall accuracy X%" is the shortest path to burying the unsafe class. Thresholds and launch release conditions cite each other.
+- No overall score. Any "overall accuracy X%" is the shortest path to burying the unsafe class. Thresholds and launch release conditions cite each other. Two optional lines: read each row again by source type (typical / edge / historical incident) and lead the report with the weakest; if a model helps judge, record its agreement with human marks per category first, and its marks do not count before that calibration. Any change to prompt, model version (the judge's included) or tool reruns the golden cases in full.
 - Trace the root cause before talking about a ruling: different standards need a business decision; different information means fill in the information and annotate again; different reading means go back and fix the task definition.
 - Route by type and never let one hang. Within-department, the workflow owner rules on the spot and it goes into the guide. Cross-department, pause annotation, half a page with both definitions and consequences to the common superior or the sponsor weekly, ruled within two weeks (rule). Compliance-related, the risk owner.
 - The person ruling holds business decision rights, not a vote or a compromise between the two annotators. Every ruling is settled into one executable line of the guide, or the same disagreement comes back. Disagreement cases go into the golden cases. Report the disagreement rate and the number ruled on.

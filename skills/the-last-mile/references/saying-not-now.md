@@ -20,7 +20,7 @@ Decisions (the right to screen; stage one, ideas; stage two, extensions; stage t
 
 ### Stage one, an idea
 
-- The proposal has not taken shape yet (a corridor remark, a forwarded article) → ask the implication question in passing, "if this is not fixed, what does it look like three months from now, and who suffers?" Half the ideas fall apart in the proposer's own answer, entering no sheet and no report and offending no one. The cheapest moment to eliminate an idea is before it has become a forwarded email.
+- The proposal has not taken shape yet (a corridor remark, a forwarded article) → ask the implication question in passing, "if this is not fixed, what does it look like three months from now, and who suffers?" Many ideas fall apart in the proposer's own answer, entering no sheet and no report and offending no one. The cheapest moment to eliminate an idea is before it has become a forwarded email.
 - The idea cannot be rewritten as a workflow claim ("this system will change <role and name>'s <next action>") → out in round one, before scoring.
 - The idea survives → score five questions, 30 minutes per candidate (rule), evidence only. The five stand in a multiplying relationship, so the logic is weakest link, not sum.
 
@@ -37,15 +37,14 @@ Decisions (the right to screen; stage one, ideas; stage two, extensions; stage t
 - Blank evidence column → the score is a 2 (rule). Imagined scores are the table's most common forgery.
 - Every candidate eliminated → a legitimate result. Write the conclusion as "back to discovery to find an opportunity", never "loosen the standard and screen again".
 - Do not mix scales. 1–5 is you finding an opportunity's weakest link. Pass / concern / unsafe / useless is a real user on a single output.
-- A row concludes in elimination → it needs three exits, or "not now" cannot be enforced at all.
+- A row concludes in elimination → it carries a re-evaluation condition, and the table is filed where it can be found later. You run intake for several departments → three more pieces are worth adding, all optional (Template 7): a referral route, a recheck owner, a ranking sheet. A single project does not need them.
 
-| Exit | When it acts | What it settles |
+| Optional piece | When it acts | What it settles |
 |---|---|---|
-| The gate | Before the report | Whether you have the standing to say what you are about to say |
 | The referral route | After the report | Where the eliminated ask went and on whose books its ops cost lands. Three routes: refer to a standard tool (existing ticketing, BI, automation; write who configures it); refer to self-serve (a template and one training session, not a project); refer to an outside purchase (write who selects, who accepts, who owns ops after launch). Leave the ops-owner column blank and the name that fills in by default is yours |
 | The recheck owner | Six months out | Whether this "not now" actually gets read again. Two more columns, who rechecks it and at which standing meeting. Default: hang the elimination table on the team's quarterly ask review (rule), read the eliminated rows each quarter, rerun the five questions where conditions have appeared, formally close the ones whose conditions never will and tell the proposer. The sheet is a team ledger, not a folder of yours, and it lives for years |
 
-- Two candidates both pass the sheet → run the second sheet. The elimination table answers "is this worth doing", not "which one first", and in a shared pool "order" reads as "importance".
+- The ranking sheet (optional, Template 7 §7.4) → use it only when you run intake for several departments and two candidates both passed in the same quarter.
 
 | Dimension | Question | How the order gets set |
 |---|---|---|
@@ -53,7 +52,7 @@ Decisions (the right to screen; stage one, ideas; stage two, extensions; stage t
 | Commitment hardness | Whose business owner has already claimed people and weekly hours by name? | Claimed first, verbal support behind |
 | Organizational timing | Whose outcome metric can make the next business review? | The one that can make it first; the other is re-ranked next quarter |
 
-- All three tie → back to Pain's bleed rate; whoever bleeds fastest goes first. Then put the opportunity cost on the same page: the candidates ranked behind, which row each is stuck on, which quarter each waits for, written for the sponsor and for the department that ranked behind. A trade-off that is not written out gets read as favoritism.
+- All three tie → back to Pain's bleed rate; whoever bleeds fastest goes first. Then write the candidates that ranked behind into the opportunity cost line on the same page.
 - The eliminated idea came from an executive → let the table speak, read only the evidence column, and hand him one sentence he can repeat upward. He does not need to be persuaded. He needs a reason he can pass on.
 
 ### Stage two, an extension
@@ -80,8 +79,8 @@ Decisions (the right to screen; stage one, ideas; stage two, extensions; stage t
 | 2 | A move of decision rights with no human oversight capacity behind it | After the move, is there still someone with the time to look, the ability to judge, and the authority to stop it? | Reading a timetable of "assist first, automate later" as oversight capacity already built |
 | 3 | Outward-facing output in a regulatory grey zone | When this output causes a dispute, what do you answer the regulator with? | Reading "the regulator has not said no" as "the regulator said yes" |
 
-- Red line discipline, one rule in three parts. Any one vetoes, and none enters the scoring; the meaning of a scoring sheet is trade-off, everything on it is compensable by a high score elsewhere, and a regulator does not fine you one unit less because strategic value scored 5. Adding or removing a red line is not the project team's vote; it is re-argued only when the external source changes (the regulator gets clear, the oversight capacity gets built, a reversal mechanism appears), and the re-argument leaves a trail. Keep them few, three or so (rule); every extra fake red line that could have been scored dilutes the veto force of the real ones. State red lines through regulation, compliance, audit and the AI governance policy wherever you can, so "this is not ours to vote on" is literally true.
-- Red lines clear → score five dimensions 1–5, weakest link, no weighting, no averaging, evidence only (numbers, users' own words, samples). The five questions' Risk column is gone; it was promoted into a red line. Any dimension ≤2 (rule) does not enter the schedule and a re-evaluation condition gets written; a 3 (rule) is a conditional pass with condition and deadline. This notch is deliberately looser than the idea screen: assessing whether an organization can carry something runs one notch wider than assessing a single use case.
+- Red line discipline, one rule in three parts. Any one vetoes, and none enters the scoring; the meaning of a scoring sheet is trade-off, everything on it is compensable by a high score elsewhere, and a regulator does not fine you one unit less because strategic value scored 5. Adding or removing a red line is not the project team's vote; it is re-argued only when the external source changes (the regulator gets clear, the oversight capacity gets built, a reversal mechanism appears), and the re-argument leaves a trail. Keep them few, three or so (rule); every extra fake red line that could have been scored dilutes the veto force of the real ones. Part of "not taking it" comes from regulation and irreversible harm, which are not your organization's to weigh: a red line is a boundary, not a preference.
+- Red lines clear → score five dimensions 1–5, weakest link, no weighting, no averaging, evidence only (numbers, users' own words, samples). The five questions' Risk column is not scored here; it was promoted into red lines. The five questions screen an opportunity; this screens a request addressed to your team. Any dimension ≤2 (rule) does not enter the schedule and a re-evaluation condition gets written; a 3 (rule) is a conditional pass with condition and deadline.
 
 | Dimension | Test question | What a 1 looks like | What a 5 looks like |
 |---|---|---|---|
@@ -92,7 +91,7 @@ Decisions (the right to screen; stage one, ideas; stage two, extensions; stage t
 | Reuse potential | What gets banked into the pattern library? How much cheaper is the second delivery? | Pure custom work, the judgment structure does not transfer | The skeleton transfers, and halving the cost of the second delivery has a basis |
 
 - Owner in place has no name → score it 1 and it does not enter the schedule. No written agreement can force the business side to produce a signer, so force the name out with a trade: you want our people and our time, so give us the person who signs for the outcome after launch, name into the project approval resolution. What the claim buys him is that the system's priority and iteration schedule after launch are set by him.
-- Verdict, by two predicates. All three red lines clear and no weak dimension → take it. Any red line touched → do not take it. Red lines clear with exactly one dimension stuck at 3 → take it with conditions, and write three things on the spot: which dimension is short, who closes it by when, who re-scores it once closed. The three cannot be written → record it as not taken then and there; no ownerless candidate sits in the sheet.
+- Verdict, by two predicates. Any red line touched → do not take it. Red lines clear and every dimension at 4 or above → take it. Red lines clear, nothing at 2 or below, one or more dimensions at 3 → take it with conditions, and each 3 gets three things written on the spot: what is short, who closes it by when, who re-scores it once closed. Those cannot be written → record it as not taken then and there; no ownerless candidate sits in the sheet.
 - Take with conditions is the most used verdict inside. Projects you turn down do not disappear; the department has it built outside or buys a product, and when it errors the ops work routes back to you, because you are the only people who understand this stuff. Keeping the project on a path you can see is cheaper than picking it up afterward.
 
 ### The gate's force and its price
@@ -102,7 +101,7 @@ Decisions (the right to screen; stage one, ideas; stage two, extensions; stage t
 
 ### The qualification arithmetic
 
-- Turning down an executive's idea costs one person's goodwill, payable immediately, repairable with one report and one re-evaluation condition. Taking on an unqualified idea costs three months of the team's capacity plus AI's name at this company, payable in three months, unrepairable, and the next project is still yours to run. The arithmetic is more lopsided inside than outside and harder to enforce, because the goodwill bill you pay today and the other one the whole company pays next year.
+- Chasing the wrong deal costs far more than losing one. Building got cheap; everything around the build did not. A pilot spends data access, front-line time, review and adoption, so a wrong pick still costs a quarter of the organization's attention plus its patience for "this AI thing". The wrong project burns more than the effort: it burns the team and the reputation, because other departments define who you are by the projects you have done. The intake standard is the team's position.
 
 ## Procedures
 
@@ -110,24 +109,24 @@ Decisions (the right to screen; stage one, ideas; stage two, extensions; stage t
 1. Rewrite the idea as a workflow claim. Unwritable → out; tell the proposer which "who" is missing.
 2. Score the five questions in order, Pain first. Evidence column takes numbers, users' own words, samples; hand back any adjective. Blank evidence = 2.
 3. Apply the elimination rule. Any ≤2 → eliminated on that question, stop scoring, fill the rest afterward for the file. A 3 → write the closing action and deadline.
-4. For each elimination write the referral route, the re-evaluation condition, the recheck owner and the standing meeting. Look up past rejections of the same ask (which department, which question it died on, where the money went) and put them in the evidence column; the proposer remembers that episode too.
-5. More than one survivor → run the three-row ranking sheet; ties go to the fastest bleed rate.
+4. For each elimination write the re-evaluation condition; when you run intake for several departments, add the referral route, the recheck owner and the standing meeting. Look up past rejections of the same ask (which department, which question it died on, where the money went) and put them in the evidence column; the proposer remembers that episode too.
+5. More than one survivor across departments in the same quarter → run the optional three-row ranking sheet; ties go to the fastest bleed rate.
 6. Write the one page: conclusion with one sentence and one number; the elimination table; three lines per eliminated candidate (cause of death as "question X, N points", the single hardest piece of evidence, the re-evaluation condition); next step with time box, data access and staffing (the input to the charter negotiation); opportunity cost.
 7. Deliver it in person, never by email. Eliminating someone's idea is a trust event, not an information transfer. Say "the evidence says not yet", never "I do not recommend it".
-8. File the table where the team can find it in six months, and put the elimination rows on the quarterly ask review agenda.
+8. File every elimination table where the team can find it in six months; with a recheck owner, the elimination rows go on the quarterly ask review agenda.
 
 **Rule on a project at intake.**
 1. Fill in "where the gate's force comes from" first, naming the carrier meeting, the endorser, or the policy clause.
 2. Run the three red lines with their test questions. Any one touched → do not take it; scoring stops.
 3. Score the five dimensions with evidence. Owner in place with no name = 1.
-4. Rule: take / do not take / take with conditions. For conditions write the short dimension, the closer and deadline, the re-scorer.
+4. Rule: take / do not take / take with conditions. Any dimension at 2 or below does not enter the schedule and gets a re-evaluation condition; for each 3 write what is short, the closer and deadline, the re-scorer.
 5. Score a vetoed candidate anyway for one use only: seeing which low dimensions the alternative path has to rebuild (reconcile the data, land a signer, wait for the regulator's line, build the oversight capacity). The steps are built from the low dimensions.
 6. Enter every no in the kill register and send the row back to the proposer.
 
 **Say the no in person.**
 1. Affirm the goal. "You have not got the direction wrong, and this is the road we have been laying all along." Function: catch the goal, so the refusal earns the right to begin. "We get there sooner or later; what we settle today is which road and when." Function: switch the question from whether to how.
 2. State the evidence. "This is the sheet we use for intake; on <dimension> the evidence is <numbers / users' own words / samples>." Function: let the sheet talk, you only read it. Put Risk in the other side's ledger: "The single worst output is <concrete scenario>. That account, <regulatory / brand / customer>, you know better than I do." Model probability is your ledger; regulation and brand are his.
-3. Offer a path. "Not dropping it, rebuilding the steps. First do <the assist form one layer down>; <measurable threshold> met, <which class of decision> moves up one layer, each layer decided on its own." Function: turn the no into a yes with milestones. "I am putting this into the register; the revival condition is <an event, not a date>. When the day comes you will not have to raise it, I will." Function: turn the promise into a trail anyone can check.
+3. Offer a path. "Not dropping it, rebuilding the steps. First do <the assist form one layer down>; <measurable threshold> met, <which class of decision> moves up one layer, each layer decided on its own." Function: turn the no into a yes with milestones. The assist form is itself a candidate and has to clear the intake page too (e.g. reconcile its data, name its signer) before it enters the schedule. The step condition has two parts, because an override rate read alone can lie (the depth of review may have slipped): the override rate below the threshold, and a random sample of accepted suggestions, checked again, agreeing at the level the risk owner sets. It moves one action at a time, starting with the one easiest to take back when it is wrong (`build-and-run.md`, how the act layer moves up). Promise what will be on the table by a date (which conditions are closed, the override and re-check rates split by action), never a move of decision rights. "I am putting this into the register; the revival condition is <an event, not a date>. When the day comes you will not have to raise it, I will." Function: turn the promise into a trail anyone can check.
 4. Banned in step two: "the model will make mistakes", "AI is not mature enough" (both demote a judgment question into a technical one and invite "then get a stronger model"). Banned throughout: "the schedule is full" (delay is not refusal), "this cannot be done" (an unconditional no), and a "policy does not allow it" that cannot name which policy or clause (a shield, not a red line). A regulation number or policy clause you can name is fine.
 5. Use your own words; keep the function of every sentence.
 
@@ -148,7 +147,7 @@ Decisions (the right to screen; stage one, ideas; stage two, extensions; stage t
 - If your red lines carry a score and can be averaged away by another dimension, they already are not red lines.
 - If nobody can state last year's rejected candidate's revival condition, or whether it holds today, the fifth column is empty and refusal is the one judgment exempt from inspection.
 - If the last refusal you sent has no sentence about what evidence would reopen it, attitude is all the other side received, and the next ask skips you and goes straight to a budget.
-- If the referral route's ops-owner column is blank, the eliminated ask will error six months after someone else builds it and the ticket will land on you.
+- If you run intake for several departments and the referral route's ops-owner column is blank, the eliminated ask will error six months after someone else builds it and the ticket will land on you.
 - If the elimination table lives in your local folder, it will not be there after you move on, and the same idea will be re-argued from memory.
 
 ## Key judgments
@@ -165,7 +164,7 @@ Decisions (the right to screen; stage one, ideas; stage two, extensions; stage t
 ## Templates
 
 - `templates/scope-decision-log.md`: the extension row, one per refusal, with the 48-hour, cost, event, cc and half-day rules.
-- `docs/appendices/template-07-five-questions.md`: §7.1 five-question scorecard with 1/3/5 anchors, §7.2 elimination table (twelve columns including referral route and recheck owner), §7.3 reporting one-pager.
+- `docs/appendices/template-07-five-questions.md`: §7.1 five-question scorecard with 1/3/5 anchors, §7.2 elimination table (twelve columns including referral route and recheck owner), §7.3 reporting one-pager, §7.4 optional cross-department ranking.
 - `docs/appendices/template-25-intake-redlines.md`: §25.1 intake rubric (gate's force first), §25.2 red line list, §25.3 saying no scripts, §25.4 kill register.
 - `templates/memo-impact.md` (and `docs/appendices/template-19-memo-suite.md` §19.3): impact memo option rules, hold and watch last with a ceiling.
 - `scripts/screen.py`: red lines then five questions → verdict.

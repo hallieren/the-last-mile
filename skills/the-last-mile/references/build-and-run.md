@@ -6,7 +6,7 @@ Source: chapters 15, 16, 17 (`docs/chapters/ch15-cobuild.md`, `docs/chapters/ch1
 
 ## Contents
 
-Decisions, in three parts. Co-build: identity not skill · the four clauses · the explain-it questions · three shapes of receiving side · signing, cost, permissions, enforcement · rotating release and health numbers. Running budget: the four ledgers · one owner per ledger · minimum observability set · degradation · cost and retry moves · readiness rules. Action queue: the four organizational things · the six-level ladder · columns from the decision rights layers · trail schema · reason codes and override rate · translating the big screen · absorb / transform / keep. Procedures: sign the co-build agreement · run a rotating release · stand up the running budget · run a degradation drill · design the queue · weekly override review. Detectors. Key judgments. Templates. Vendor seat.
+Decisions, in three parts. Co-build: identity not skill · the four clauses · the explain-it questions · restraint when code is cheap · three shapes of receiving side · signing, cost, permissions, enforcement · rotating release and health numbers. Running budget: the four ledgers · one owner per ledger · minimum observability set · degradation · cost and retry moves · readiness rules. Action queue: the four organizational things · the six-level ladder · columns from the decision rights layers · trail schema · reason codes and override rate · how the act layer moves up · translating the big screen · absorb / transform / keep. Procedures: sign the co-build agreement · run a rotating release · stand up the running budget · run a degradation drill · design the queue · weekly override review. Detectors. Key judgments. Templates. Vendor seat.
 
 ## Decisions
 
@@ -14,7 +14,7 @@ Decisions, in three parts. Co-build: identity not skill · the four clauses · t
 
 **Treat silence from the co-build engineers as identity, not skill, and design their place to win.** Assigned tasks done and not one step further is the rational strategy of someone whose appraisal sits on the business line while the project sits under your name, and who fears he is training his own replacement. Three things must be designed, none happens on its own: code ownership (an asset in their name), skill growth (capability they take with them), internal visibility (their supervisor sees their names). What gets replaced is writing code to a spec; what cannot be replaced is the person who knows why the code is written this way and where to start when it breaks at midnight, so put their place to win on the latter.
 
-**Owner says no one can be spared → offer the backward-staffing trade, not an exemption.** Agents now do the scaffolding, boilerplate and test cases, so "no capacity" no longer buys your team the whole build. Put the receiving side's weekly hours in writing and name the day-job reshuffle (whose existing work gives up the hours, in which week); no written answer, do not sign the co-build agreement. What co-build transfers is the ability to understand and evolve code; the code keeps getting cheaper, the people who can evolve it more expensive.
+**Owner says no one can be spared → offer the backward-staffing trade, not an exemption.** The hours spent typing code fell, so "no one can be spared" is no longer a reason for your team to do everything; the weeks that are approved buy the receiving side's understanding and the reviews, not typing. Put the receiving side's weekly hours in writing and name the day-job reshuffle (whose existing work gives up the hours, in which week); no written answer, do not sign the co-build agreement. What co-build transfers is the ability to understand and evolve code; the code keeps getting cheaper, the people who can evolve it more expensive.
 
 **Sign the four clauses on one page, both sides, in force before the pilot starts.**
 
@@ -27,13 +27,15 @@ Decisions, in three parts. Co-build: identity not skill · the four clauses · t
 
 Red line under clause one: the day the AI team holds gatekeeping rights for the long run is the day permanent ops begins. There is no option of "develop on our side first and migrate at handoff".
 
-**Test the explanation, not the code.** A rejection does not mean the code failed, it means the explanation failed. Before resubmitting, the submitter must have had his hands on it (rewriting, simplifying, adding tests all count); "memorize it and say it again" is not accepted. Run the three questions on your own next PR first.
+**Test the explanation, not the code, and test it by behavior.** An agent can write the answers to the three questions for anyone. So the receiver changes one thing in the code on the spot (a retry ceiling from three to two), shows which test or golden case run goes red, and says what breaks; no test covering it means sent back. At midnight the pager still goes to a person, and what tells him where to look and what "correct" means is the tests and golden cases. A rejection does not mean the code failed, it means the explanation failed. Before resubmitting, the submitter must have had his hands on it (rewriting, simplifying, adding a test for each point all count); "memorize it and say it again" is not accepted. Run the three questions on your own next PR first.
 
 | Question | Passing answer | Failing signal |
 |---|---|---|
 | Why is it written this way? | He states the alternatives and why he did not pick them | "That is how it came out" / "It runs" / "That is how the agent wrote it" |
 | Where can it go wrong, and how would you find out? | He points to the specific failure path and the matching log, alert or backstop | "It should not go wrong" / "The tests all passed" |
 | If it has to change, where do you start? | He states the change point and how far it reaches | A long scroll through the code hunting for the entry point |
+
+**Hold back when code is cheap.** A business-side request can be met in an hour with an agent, and that is the trap: quick prompts and patches pile into a black box, and every hack goes into production. Before shipping ask whether the 2 a.m. call in six months comes to you. Small, reversible and owned by a named person, ship it. Anything the receiving side will maintain goes through the co-build path. When something breaks, improve the rules file and tests that produced the code, not only the code.
 
 **Name the shape of the receiving side before signing; the clauses change with it.**
 
@@ -48,14 +50,14 @@ Red line under clause one: the day the AI team holds gatekeeping rights for the 
 | Predicate | Ruling | Action |
 |---|---|---|
 | The pilot has been called and has not started | The only signing window. Later, the do-it-all habit has formed; earlier, the staffing sheet has no factual basis | Sign this week |
-| Signing day | Nobody inside a company sets the handoff date for you | Write the expected graduation date on the agreement, the week all five self-sufficiency tests (Show Me) pass. Without it the apprenticeship degrades into pairing forever |
+| Signing day | Nobody inside a company sets the handoff date for you | Write the expected graduation date on the agreement, the week all five self-sufficiency tests (Show Me) pass. An apprenticeship with an expiry date |
 | "Whose account does their time come out of?" | A project has no ledger inside a company; the answer must land in two things | The owner commits weekly hours in writing as their supervisor, a commitment clause of the same rank as the user commitment, chargeback where it exists; plus one line in each engineer's quarterly objectives, lead writing and gatekeeping on these modules |
 | "Who carries their own day job?" | Booking the time settles the account, not the work; evenings are not an answer | The owner reshuffles in writing: their schedule gives up the matching hours, who takes them and in which week goes into the same agreement. The rotating release lets him see every two weeks what the reshuffle buys, so it does not slide back |
 | Repo write access will not clear the security gate | What gives way is never ownership | Fallback ladder: read-only on the whole repo, write access only on the modules named in the agreement, the merge pressed by someone from the receiving side. If restricted write is still refused, commit on a restricted branch inside the same repo; CODEOWNERS and CI stay on the receiving side, so handoff day still has no "changing the owner" |
 | The first rejection under clause three has happened | Hand over enforcement, not just work | From that week merges on that module are gatekept by the receiving side's senior engineer; you are no longer its gatekeeper |
 | No account to revoke, no exit date (internal) | Headcount and the ledger do what account revocation does outside | Two substitutes, used from signing day, not handoff day: next year's staffing budget reserves no ops headcount for this system; the PMO transfer ledger's owner column for these modules carries a real name from the receiving side |
 
-**Use the three internal shortcuts as actions.** Open a PR against the company-wide PR template adding a field for the AI-generated share and the name of the person who explained it (change it once, every project benefits). Put both engineers on the internal tech talk series as the rotating release stage. Ask the owner to write the rotating release demo into a line of their quarterly appraisal, so visibility walks out of the meeting room into the appraisal form. Once an agent writes most of the code, add two things: cap each PR at what the maintaining side can explain in one sitting, and manage the files that direct the agent (project rules file, prompt templates, tool configuration) as code, in the repo, with CODEOWNERS and review. The agent can open a PR, cannot merge its own, and cannot reach release credentials.
+**Use the three internal shortcuts as actions.** Open a PR against the company-wide PR template adding two fields, what a person verified and how, and whether the change came with a test or a golden case (change it once, every project benefits). Put both engineers on the internal tech talk series as the rotating release stage. Ask the owner to write the rotating release demo into a line of their quarterly appraisal, so visibility walks out of the meeting room into the appraisal form. Once an agent writes most of the code, add two things: cap each PR at what the maintaining side can explain in one sitting, and manage the files that direct the agent (project rules file, prompt templates, tool configuration) as code, in the repo, with CODEOWNERS and review. The agent can open a PR, cannot merge its own, and cannot reach release credentials.
 
 **Fill the backward staffing sheet in the rule's order.** Columns: Module / Maintainer After Handoff / Where the Maintainer Is Appraised / Lead Writer / Pairing-Review Side / Current Gatekeeping Rights and Transfer Condition. Fill the second column first, then work backward to the lead writer. A row where maintainer and appraisal disagree is a hidden accountability vacuum and needs a written convergence plan. A module beyond the receiving side today still reads "maintainer, the receiving side (longer term)"; the pairing on that row is the convergence path. Every row states its transfer condition, e.g. "handed over after two consecutive reviews of that module with no rejection" (rule); before handoff day gatekeeping on every row sits with the receiving side.
 
@@ -76,6 +78,8 @@ Red line under clause one: the day the AI team holds gatekeeping rights for the 
 
 **Name exactly one first-line owner per ledger.** The test is whose budget or whose daily actions a breach hits directly; everyone else related is a countersignature. The owner need not be the fixer, but the breach alert lands in one inbox. Two names is the same as no name. Bind each ledger to a fixed moment when its numbers are read; anyone may read them is the same as nobody reads them.
 
+**Write the limits before the bill does.** Rate limits and timeouts each state what happens when hit. Anything that loops gets a cap on steps and tokens per run. Cost is attributed per run to a system and a user, and a run near its budget is steered to finish inside it before being halted. The dashboard is a smoke detector, not a leaderboard. Cost is only readable next to value.
+
 **Make the account separable before opening the cost ledger.** Calls mixed into a shared gateway or one cloud account show nothing at month end. FinOps tagging or a showback line for this system is the precondition, not a bonus. Split usage by system first, then talk about moving it.
 
 **Hand the budget to the business side, or accept permanent ops.** The business side is a real owner only once it takes the budget; whoever holds the budget holds the priorities. If the money stays on your project funds, your cost center feeds it forever and the team that feeds it becomes its ops team. The running budget sheet becomes the budget account at handoff, renamed row by row.
@@ -84,7 +88,7 @@ Red line under clause one: the day the AI team holds gatekeeping rights for the 
 
 | Piece | What it is | Rule |
 |---|---|---|
-| End-to-end trace | Any single suggestion replayable: input snapshot, what was retrieved, prompt and model version, which rules hit, final display | A trace is not the decision trail. The six trail fields are an audit commitment, "who decided what"; the trace is engineering replay, "why does this suggestion look this way". One chain, two readings; build both |
+| End-to-end trace | Any single suggestion replayable: input snapshot, what was retrieved, prompt and model version, which rules hit, final display | A trace is not the decision trail. The six trail fields are an audit commitment, "who decided what"; the trace is engineering replay, "why does this suggestion look this way". One chain, two readings; build both. The record also carries tokens in and out and latency for every call, and each tool call with its arguments and result, so the cost and latency ledgers reach a single suggestion |
 | Online eval sampling | Golden cases replayed on a cadence, plus a share of production output spot-checked by human review, booked by the eval spec categories | When people cannot keep up a model screens first, but its verdicts count only once calibrated on a human-annotated sample with disagreement read per category. On the unsafe class the model may only report, never release |
 | Drift signals | Sudden-change alerts on the input distribution (mix, amounts, types) and on the override rate | When the override rate moves, the input or the model moved first |
 
@@ -96,10 +100,10 @@ Online eval sampling and drift alerts launch at the same rank as uptime monitori
 
 | Order | Move | What it cuts | Magnitude |
 |---|---|---|---|
-| 1 | Full recomputation to incremental (only items with a new event recomputed) | The number of calls | Largest |
-| 2 | Static blocks (the manual, whole rule texts, piles of examples) out of the prompt into retrieval, two or three passages per call | The length of each call | Largest; changing the call path also has to clear the eval, discipline not ceremony |
-| 3 | Cache extraction results for stable inputs; anything passing schema validation goes into the cache | Paying twice for the same input | Behind the first two |
-| 4 | Long-tail items routed to a smaller model; the eval decides where the split goes | Price per call | Smallest, under a tenth of total savings (illustrative); gateway-style routing saves 10–20% of inference cost (illustrative) |
+| 1 | Stop recomputing on every refresh (only items with a new event recomputed) and cap retries | The number of calls | Largest |
+| 2 | Cache the static part of the prompt: the manual, identical on every call, moves to the front with the item's content after it, and the provider bills the repeated prefix at a discount. Also cache extraction results for stable inputs; anything passing schema validation goes into the cache | Paying again for the largest block in each call, and twice for the same input | Behind the first; not a word of the manual changed and the golden cases were still replayed, changing the call path has to clear the eval, discipline not ceremony |
+| 3 | Send the queue precomputed before the morning peak through the provider's batch interface; nobody is waiting on those calls | Unit price of the precompute | Lower unit price |
+| 4 | Only then consider retrieval or a smaller model. Moving the manual into retrieval saves more but adds a failure mode, the passage that should have come along is not retrieved, and that miss does not show. Long-tail items routed to a smaller model; the eval decides where the split goes | Price per call on a small share of items | Routing is the smallest, under a tenth of total savings (illustrative); gateway-style routing saves 10–20% of inference cost (illustrative) |
 
 Combined, cost per item fell to 1/6 (illustrative). Set retry discipline by call cost: pulls keep three attempts with doubling intervals (rule); LLM calls get backoff plus a retry budget of at most two attempts per item (rule), over the limit the row goes to the "pending human" column. Latency moves: precompute the queue before the morning peak; make the refresh asynchronous, show the latest result at once with its timestamp, update in the background.
 
@@ -132,7 +136,13 @@ Two reading rules: most dashboards die at level one, most "AI assistants" at lev
 
 **Enumerate reason codes, ≤ 7 plus other (rule), in the front line's own language.** Sample set and what each feeds: risk judgment differs (the word repeating in the notes is the name of the next rule); priority judgment differs (the ranking logic); information outdated (data lag, feeds the fitness retest); already handled offline (a workflow escape signal, the action happened outside the system); suggested action not feasible (the action set); other (note required; other above 30% (rule) means the values need revision). A free-text box equals forcing the front line to give up writing.
 
-**Use the override rate as the instrument the eval cannot be.** Override data is the last net for errors the eval never saw. Split it by suggestion category, never read the overall figure; an overall rate in the teens hid one category at 78% (illustrative), and the reason code distribution located a missed exception line in a rule's implementation in two hours (illustrative). The golden cases held one case of that shape; the ruler was not bent, this material was never put on it. Claims with the wrong shape go into the golden cases.
+**Move the act layer up one action at a time, and be able to move back down.** What moves it up is not a smarter model, it is whether this step's output can be settled right or wrong on the spot. The per-action climb is suggest / draft / act with approval / act; the first two are still the advise layer, the last two are tiers of the act layer. Start at the lowest step that creates value and decide the next on evidence; one page of evidence can promote an action, hold it, or step it back.
+- Tier by what the action can break, not by a blanket rule: a read can be corrected; a reversible write needs a trail and a rollback; an irreversible or outward-facing action (an email already sent) gets the highest bar.
+- Approval is bound to content. The person approves the exact content that will go out; content changes, the approval is void, rechecked right before sending. An action whose outcome is unknown is not retried automatically.
+- A person who approves every action stops reading (review fatigue). An approval answered yes nearly every time should be a rule, and people see only what is flagged as unclear or dangerous. A review counts only if the reviewer has the source at hand and can check the work. Confirming every row is right for one team in a pilot and the thing to watch as volume grows; the symptom is high daily actives with overrides near zero.
+- Reach is set by architecture, not by instructions. "Wait for my approval" written into a prompt does not hold a system back; a deterministic controller holds the credentials and does the commits, the agent only edits files.
+
+**Use the override rate as the instrument the eval cannot be.** Override data is the last net for errors the eval never saw and people push back on. Errors people accept stay invisible to it, so recheck a small random sample of accepted suggestions each week. Split it by suggestion category, never read the overall figure; an overall rate in the teens hid one category at 78% (illustrative), and the reason code distribution located a missed exception line in a rule's implementation in two hours (illustrative). The golden cases held one case of that shape; the ruler was not bent, this material was never put on it. Claims with the wrong shape go into the golden cases. The net has a known hole: overrides show only where people disagreed, and a wrong suggestion accepted as is does not appear. A falling override rate may mean the review got shallower, not the system smarter. So each week a small random sample of accepted suggestions is re-checked by someone other than the person who accepted it.
 
 **Translate a big-screen ask with three questions, then meet the real need with three cheaper things.** "You see the number rise. Then what?" / "How does it get to the person who acts?" / "The alert arrives. How does he know which one to handle first?" The ask takes itself apart into owner, next step, basis, which the queue already has. The real need is to know the system is being managed and to have an answer when the sponsor asks. Give: a rollup view (numbers by team, line and aging, every number clicks through to the queue, an entrance to the queue, never a parallel screen); exception escalation rules (≤ 3 signal categories (rule), e.g. aging past a threshold, an unsafe interception, a lengthening status-in-doubt list, thresholds derived backward from how many the recipient will look at per day); a weekly one-pager on the North Star and process metrics. The tell that it worked: "a big screen I have to watch myself; this one comes to me." "It comes to me" is the whole difference between visibility and task creation. A wish left hanging becomes a second screen competing with the queue for the right to explain.
 
@@ -163,7 +173,7 @@ Two reading rules: most dashboards die at level one, most "AI assistants" at lev
 2. Set the four budget lines from value and rhythm, the error rows copied from the eval spec threshold table, the alert line at 80% (rule).
 3. Name one first-line owner per ledger by the breach test; write countersignatures separately; set the reading moment (who, which day, which page).
 4. Build the trace, the online eval sampling cadence and the drift alerts; manufacture one firing for every alert.
-5. Open the largest prompt, move static blocks into retrieval or a cache, make recomputation incremental, set retry budgets by call cost, precompute before the peak; re-clear the eval after any call path change.
+5. Make recomputation incremental and set retry budgets by call cost; open the largest prompt, move the static blocks to the front and cache them; precompute before the peak through batch; retrieval last; re-clear the eval after any call path change.
 6. Walk the readiness checklist at the escalation decision meeting; every "no" is fixed or accepted out loud with a name.
 7. Write into the sheet's footer that at handoff this page becomes the business line's budget account.
 
@@ -185,7 +195,8 @@ Two reading rules: most dashboards die at level one, most "AI assistants" at lev
 1. Split the override rate by suggestion category; read the reason code distribution and the share of other.
 2. Trace back the rule implementation for the highest category.
 3. Add rows with the wrong shape to the golden cases; record the date the trail changed a rule or a case.
-4. Other above 30% (rule) → revise the code values with the front line.
+4. Have someone other than the accepter re-check a small random sample of this week's accepted suggestions.
+5. Other above 30% (rule) → revise the code values with the front line.
 
 ## Detectors
 
@@ -193,7 +204,7 @@ Two reading rules: most dashboards die at level one, most "AI assistants" at lev
 - If the core modules are "too critical, we take those first" and they get documents, test data and page styles, you are using them as cheap labor and confirming their deepest fear.
 - If "tests passed, merge it" is the bar, black boxes are accumulating; CI verifies running, not understanding; the first change request after handoff freezes the system.
 - If three months in you are still the merge gatekeeper on every module and you answer the owner's questions at the rotating release, co-build has turned into custody.
-- "The code isn't wrong, why not merge it?": the code passes, the explanation does not; when it breaks at midnight the person woken is him, not the agent.
+- "The code isn't wrong, why not merge it?": the code passes, the explanation does not; explaining means changing it in front of someone, and at midnight the pager still goes to a person.
 - If the modules' CODEOWNERS, oncall and merge rights all sit with you, every week you wait raises the price of changing them.
 - Pull the LLM dependency in test for ten minutes; if the core process is not left, you have no degradation path and the rules layer was deleted as scaffolding.
 - If the monitoring list is uptime, error codes and resource usage, an all-green dashboard is the most dangerous thing you own.
@@ -202,7 +213,7 @@ Two reading rules: most dashboards die at level one, most "AI assistants" at lev
 - Whichever ledger you cannot put a name to is the address of your next incident.
 - Ask "who changed an action last week because of it?"; no name and the deliverable is at level one.
 - If the three-question translation cannot fill owner, next action and reason, what you delivered is insight.
-- If completing one suggestion touches more than two systems, you are bleeding users; every switch halves usage.
+- If completing one suggestion touches more than two systems, you are bleeding users; every added switch loses more.
 - If the manager gets forty "important alerts" a day (illustrative) and swipes them away, nobody set the recipient's daily budget; add-entry rights are free to the proposer and the recipient pays.
 - If override reasons go into a free-text box, the front line has been told to stop writing; an override rate of 78% (illustrative) then says only "not trusted", not which rule is wrong.
 - Ask on what date the trail last changed a rule or the golden cases; no date and the ladder stops at level five.
@@ -216,7 +227,7 @@ Two reading rules: most dashboards die at level one, most "AI assistants" at lev
 - "Do not delete the dumbest thing that works. It is your degradation path."
 - "A system 100% online does not mean it is still saying the right things."
 - "A system's value is not in what it knows. It is in whose next action it changes."
-- "Override data is the last net for the errors eval cannot catch."
+- "Override data is the last net for the errors eval cannot catch and people push back on."
 
 ## Templates
 

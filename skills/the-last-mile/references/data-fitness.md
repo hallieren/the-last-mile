@@ -12,12 +12,12 @@ Decisions (why fields lie; the seven rungs; three rules of use; three-way reconc
 
 ### Why fields lie, and why that is structural
 
-- Expect the status fields to be a mess and the amount fields to be right almost row for row. Fields exist to leave a trail on the process, not to record reality; a field's update discipline runs only as far as "audit finds nothing", and audit watches amounts. Every previous consumer was a person with error correction built in (check the email, look at the spreadsheet, make a call). AI is the first consumer that takes the fields at their word, so it is the first to fall into the crack.
+- Expect the status fields to be a mess and the amount fields to be right almost row for row. Fields exist to leave a trail on the process, not to record reality; a field's update discipline runs only as far as "audit finds nothing", and audit watches amounts. Reports and rules engines also took the fields at their word, but a person read the result before anyone acted, and people come with error correction built in (check the email, look at the spreadsheet, make a call). An AI suggestion turns the wrong field straight into a confident next action.
 - "The data is all in our system" is true at the level the speaker can see. It speaks to rung one only. "Fully synced to the data lake" solved the hauling only; permission approvals, definition dictionaries, update latency and cross-system keys were not solved with it. The evidence is you running the target action against that table and reporting its inconsistency rate. On an internal project that sentence is often said by you or your manager at project approval; what you lack is one pair of eyes that does not believe it.
 
 ### The seven rungs
 
-Score one column per data source × target action. Judge upward from exists, stopping at the first rung with no evidence. That is where the source really stands.
+Score one column per data source × target action. Judge upward from exists, stopping at the first rung with no evidence. That is where the source really stands. The ladder only tells you where a source is stuck; the fix depends on the four inconsistency patterns below, and those patterns and their prescriptions do the real work.
 
 | Rung | Test question | Qualifying evidence |
 |---|---|---|
@@ -37,6 +37,7 @@ Score one column per data source × target action. Judge upward from exists, sto
 
 - Check every sampled record three ways: the system field (the official version), the private source of truth (the spreadsheet, the email threads dug out in field archaeology), and asking the handler ("where does this claim actually stand right now"). Two ways can only find "they differ". Only the third can rule on "who is right". Inside a company the handler sits two floors away, so the third way costs you nothing.
 - Report two outputs, never one number. The inconsistency rate, total rate together with the largest single class ("44% cannot be used at face value, and the largest class, lagging, is about three in ten" (illustrative)), is for the decision. The inconsistency pattern is for the fix, and the prescriptions have nothing in common.
+- Two sources give different answers and both are right under different definitions (an average and a peak, date of injury and report date) → show both, labelled. One confident answer is the bad behavior. Definitions come first.
 - The inconsistency rate becomes a data asset: it is the floor figure for how much error the data itself contributes when the golden cases are built.
 
 | Pattern | Test question | Prescription | Belongs to |
@@ -62,7 +63,7 @@ Score one column per data source × target action. Judge upward from exists, sto
 
 - One class of business fact, one source of truth, lineage marked on the cell. Log columns: business fact | source of truth | fallback source | reason (cite the reconciliation evidence) | is the derived view read-only | retest cadence | owner (name + date claimed).
 - Derived views are read-only without exception, writing back to no source system. A derived view that does not feed the source keeps the audit boundary clean at the security review.
-- AI output is derived data too. It may exist only as a decision trail (suggestion, reason, Human Call, timestamp), physically separated from the source fields. Written back into a business field, the next model version learns its own old output as fact. Any AI output in a source field on the architecture diagram → change it to a decision trail today. Email and other content an outsider can write is always handled as data during extraction, never as instructions.
+- AI output is derived data too. It may exist only as a decision trail (suggestion, reason, Human Call, timestamp), physically separated from the source fields. Written back into a business field, the next model version learns its own old output as fact. Any AI output in a source field on the architecture diagram → change it to a decision trail today. What an LLM extracts from email and notes is still derived data, usable only after reconciliation; content an outsider can write is always handled as data, never as instructions.
 - Retest triggers, any one reruns the reconciliation without waiting for the date: rotation in a key role (the maintainer of the source of truth changes); team staffing change (the engineer on your team who owns this line changes, an internal-only trigger); a source system upgrade or process revision; your system live for a month (rule), because the front line then depends on the private source less and your system kills its own source of truth with its own hands; override rate or "status in doubt" list length rising abnormally.
 - Nobody inside will ask when a retest date passes, so hang it on a carrier that does not depend on memory: the team's ops checklist, on the same sheet as certificate expiry, reviewed quarterly; or the quarterly data health report to the sponsor, one line per system (source of truth, last reconciliation date, inconsistency rate, retest conclusion), where blank cells speak for themselves.
 
@@ -110,7 +111,7 @@ Score one column per data source × target action. Judge upward from exists, sto
 
 ## Key judgments
 
-- "A field's update discipline runs only as far as 'audit finds nothing.' AI is the first consumer that takes the fields at their word."
+- "A field's update discipline runs only as far as 'audit finds nothing.' AI is the first consumer that takes the fields at their word with nobody reading in between."
 - "Half the fix for a data problem is engineering, half is operating discipline."
 - "Fitness is a state, not a property, and it degrades."
 - "A source built for people to look at does not, by default, deserve to drive machine action."

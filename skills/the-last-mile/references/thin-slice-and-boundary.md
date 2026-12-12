@@ -68,7 +68,8 @@ Sense    <gather, extract, reconcile, flag signals>                       <- AI 
 - Three entries per layer: owner this phase (AI / human, name the human), evidence needed to move up, move-up approver.
 - Moving up is a milestone decision, not routine tuning. "Let it just send this one automatically" is where the boundary starts to fall.
 - Every move up reruns the three oversight questions: does the overseer have time to look, the ability to judge, the authority to stop it.
-- A move up is written per action, not per layer. Four things for each action: its name (anything not listed may not be done), the tier (execute after confirmation / execute then notify / trail only), the daily cap, how it is taken back. An action that cannot be taken back never leaves "execute after confirmation."
+- A move up is negotiated per action, not per system or per layer: inside the same act layer, assigning a claim and sending a chase notice are two different things. Each action moves up on evidence in the two forms above. Where an action gets its own spec (optional, depending on team size) it carries four things: its name (anything not listed may not be done), the tier (execute after confirmation / execute then notify / trail only), the daily cap, how it is taken back. An action that cannot be taken back never leaves "execute after confirmation." How actions are tiered, approved and stepped back down: `references/build-and-run.md` (chapter 17, "How the Act Layer Moves Up").
+- Read the act row honestly. Finding the email, attaching the document, sending the chase are things today's agents can do, so "no automated outbound messages" is the company's starting position, not a judgment about capability. Drafting the chase is inside the red line and the send stays with a person; sending it is the outbound action that comes up for negotiation first.
 - The map appears in at least three places: the scope decision log's attachment, the security review packet, the memo to decision makers. Count how many documents the line appears in; a boundary that exists only in your head does not exist.
 
 ### Where red lines live
@@ -107,7 +108,7 @@ Sense    <gather, extract, reconcile, flag signals>                       <- AI 
 - If a Five Ones cell contains "and", "etc." or "two kinds", that cell is already creeping.
 - If you cannot count the documents the boundary line appears in, it exists only in your head.
 - If "one more cut" has started to feel prudent by reflex, narrowing has decayed from judgment into reflex; refusing takes less effort than thinking.
-- If an engineer is down half a week and the weekly report shows nothing, favors over half a day (rule) are bypassing the log.
+- If an engineer is down half a week and the weekly report shows nothing, favors are bypassing the log. Optional practice: log any favor over half a day as a row, with the proposer's name and which item of this phase it crowds out. Most favors should still be done; the row gives the time somewhere to show.
 
 ## Key judgments
 

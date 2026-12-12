@@ -65,7 +65,7 @@ Diagnosis by row: nobody accountable for the goal → row one was never rebuilt.
 
 Do not argue, do not escalate it into a principle. Watch the reaction: the reaction itself is stakeholder information.
 
-**Two internal assets, two internal traps.** Assets: depth (you only do the increment of field archaeology) and presence (you can walk to the desk any time). Traps: permanent ops (you cannot leave, so handoff is deferred forever) and ask inflation (your service carries no price, so ideas pour in at triple speed; the intake gate is the first lifeline).
+**Two internal assets, two internal traps.** Assets: depth (you only do the increment of field archaeology) and presence (you can walk to the desk any time). Traps: permanent ops (you cannot leave, so handoff is deferred forever) and ask inflation (your service carries no price, so ideas keep pouring toward you; the intake gate is the first lifeline).
 
 **Check the fit precondition before assigning this investment.** This method belongs to one quadrant only: a complex system needing deep customization, handed to a user organization without the capability to absorb it on its own. A simple configurable product needs only standard tooling. A user organization made of engineers needs only good documentation plus technical support. If what the business side wants is off-the-shelf software, sending you in is a mismatch.
 

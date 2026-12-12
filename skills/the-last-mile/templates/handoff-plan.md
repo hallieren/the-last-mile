@@ -44,6 +44,7 @@ Machine-readable keys in `checklist.yaml`: `system_owner`, `maintenance_owner`, 
 **Rules**
 - One person may hold several rows, but each row holds only one name. "The team is responsible" means nobody is responsible.
 - The vocabulary of a traditional IT handoff does not have these three. They are the easiest to miss and the most fatal. Name an owner for each, no blank rows allowed.
+- When there is no PMO and no business-line engineer: the real name may be someone on your team, and the same row states the date support runs to and whose budget it sits on; of the five tests, hold run and exceptions first (Chapter 22, "When Nobody Can Take It All").
 - The test method is always Show Me, you are in the room and do not step in; inject the scenario into the real system wherever possible; any failure sends the item back for rework, and what gets added is a drill, not a document; only when all five pass does stage four of the cadence sheet begin.
 - Daily ops and routine requests are outside the window. Taking one means falling back to stage three.
 - No confirmation means extension by default, and extension by default means permanent ops.

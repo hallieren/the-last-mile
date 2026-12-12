@@ -16,7 +16,7 @@ Decisions (the number question, the five parts, three rules of use, the taxonomy
 
 **Write the spec as the acceptable distribution of errors, not as behavior.** Input X, output Y cannot be enumerated for an AI system. Golden cases define what the system should be; the error taxonomy and thresholds define how good is good enough. The eval set is the requirements document, and testing is its part-time job.
 
-**Finish the eval spec before the architecture decision meeting.** Written after implementation it is a justification, not a requirement, and the thresholds get tuned until the architecture already built just passes. The upgrade criterion goes missing with it.
+**Finish the eval spec before the architecture is committed, that is, before anyone builds past the dumbest version.** Written after implementation it is a justification, not a requirement, and the thresholds get tuned until the architecture already built just passes. A criterion that needs no accuracy number (errors that go outside and cannot be recalled) can reject a design earlier; it cannot confirm one. What the pattern table left standing is provisional until the eval says it holds.
 
 **The five parts.**
 
@@ -28,9 +28,11 @@ Decisions (the number question, the five parts, three rules of use, the taxonomy
 | 4 | Per-category thresholds and acceptance lines | How good is good enough | One line per category. No overall score, "an overall score is the shortest path to burying unsafe" |
 | 5 | Human review path | Where outputs that fail go | Trigger condition, destination, who looks, how fast. Review results flow back into the golden cases |
 
-**Keep the three rules of use.** Co-build golden cases with the actual user (the correct answer is in the reviewer's head, not in your reasoning, and disagreement is requirements discovery). Reconcile the answers first (every fact a correct answer cites stands at validated or above on the fitness ladder; take system fields as answers and nearly half may be wrong, 44% illustrative). Set thresholds per error category (costs differ by orders of magnitude; one averaged line guarantees nothing). When the system runs in several steps or acts on its own, the golden cases also record the process (which tools were called, in what order) and the consequence of each action, with action errors as their own category managed as unsafe. A model may help judge only after calibration on a human-annotated sample, read by error category, and on the unsafe class it may only report. A change of model version is an acceptance: rerun the same golden cases in full.
+**Keep the three rules of use.** Co-build golden cases with the actual user (the correct answer is in the reviewer's head, not in your reasoning, and disagreement is requirements discovery). Reconcile the answers first (every fact a correct answer cites stands at validated or above on the fitness ladder; take system fields as answers and nearly half may be wrong, 44% illustrative). Set thresholds per error category (the costs of different errors cannot be averaged together; one averaged line guarantees nothing). When the system runs in several steps or acts on its own, the golden cases also record the process (which tools were called, in what order) and the consequence of each action, with action errors as their own category managed as unsafe. A judge is a second model, and its marks mean nothing until compared with people's marks on the same cases: calibrate per error category on a human-annotated sample (people disagree too, and unwritten rules are the usual cause, which is the disagreement log reached from the other end), and on the unsafe class it may only report, never release. Generated prose (the reason, a drafted chase text) has no label to match: a reviewer marks it at replay on the four grades, and those marks are the part a calibrated judge may later take over. Rerun on change: when the prompt, a model version (the judge's included) or a tool changes, rerun the same golden cases in full against the thresholds. Keep each run's input, prompt, model version, output and reviewer action.
 
-**Shape the taxonomy by cost, not by bug type.** The first row comes from asking the actual user "which kind of error can you not accept even once." The category grows out of the unsafe marks on the Field MVP scoring sheet.
+**Read real outputs before naming the categories.** Before the taxonomy is fixed, read a batch of real outputs, on the order of a hundred, from the prototype run on hand-copied or shadow-run cases. Note beside each in plain words what went wrong, group the notes, and only then name the categories. Interviews give the errors people remember; outputs give the errors the system makes. Do it inside the co-annotation session, not a new meeting.
+
+**Shape the taxonomy by cost, not by bug type.** The first row comes from asking the actual user "which kind of error can you not accept even once." The category grows out of the unsafe marks on the Field MVP scoring sheet; three marks on ten outputs name the first category and no more, and the other rows stay a first draft from interviews until the outputs have been read in batch.
 
 | Category (worked shape) | Business consequence | Grade | Tolerance |
 |---|---|---|---|
@@ -44,6 +46,8 @@ Decisions (the number question, the five parts, three rules of use, the taxonomy
 - 0 of 50 is an entry ticket, not a proof of safety. Fifty cases cannot detect every surprise in real operation. The real defense for a zero-tolerance category is every decision trail entry after launch.
 - Zero tolerance is counted in cases and does not depend on sample size. Ratio lines like ≤10% and ≤20% on fifty cases mean one case is two percentage points, and the ratio read from a single replay swings by a dozen points on its own. It gives direction, not a scale. Read ratio thresholds as a trend across several replays; that is what three consecutive replays (rule) at gate one is for. To read the line finer, add cases, not just confidence.
 
+**Report by segment, weakest first, and let one dimension veto.** Besides reading by category, read each row by case type (typical, edge, historical incident) and lead the report with the weakest line; a headline pass rate hides the segment that fails. If the unsafe row fails, nothing the other rows say releases the launch.
+
 **Compose the set unevenly.**
 
 | Type | Where to find it | Mix line |
@@ -53,9 +57,9 @@ Decisions (the number question, the five parts, three rules of use, the taxonomy
 | Historical incident (once went wrong or was misjudged) | Complaint log, retrospective notes, internal audit reports, regulatory inspections, veterans' "the one I got wrong" stories | ≥10% (rule) |
 | Annotation disagreement | The annotation session itself, entered after ruling | Added continuously |
 
-Edge and historical incident cases are the soul of the eval; that is where the system's value and its risk both live. A list-type rule that drifts (a repair shop list, illustrative) carries a dated version in the guide and rolls with the list.
+Edge and historical incident cases are the soul of the eval; that is where the system's value and its risk both live. A list-type rule that drifts (a repair shop list, illustrative) carries a dated version in the guide and rolls with the list. A ruling written into the guide with no case in the set that can detect it is a gap; add the case.
 
-**Read the signed table in four places, and build nothing new at any of them.** The upgrade criterion (a heavier pattern earns a hearing only when the current one fails a line). The charter's "fill in the numbers later" slot (thresholds go into the project resolution as launch release conditions; the old overall-score wording is voided and filed). Gate one of prototype → pilot. The error ledger and the live monitoring definitions after launch, as is.
+**Read the signed table in four places, and build nothing new at any of them.** The upgrade criterion (a heavier pattern earns a hearing only when the current one fails a line). The charter's "fill in the numbers later" slot (thresholds go into the project resolution as launch release conditions; the old overall-score wording is voided and filed). Gate one of prototype → pilot, read on the part of the golden cases held out and never looked at during tuning. The error ledger and the live monitoring definitions after launch, as is.
 
 **Answer the human review path to four items.**
 
@@ -84,7 +88,7 @@ Add a flow-back owner named to a person, and hang the reminder on a meeting that
 4. AI pre-fills fields and drafts answers; the actual user rules on every final answer.
 5. Double independent annotation, two actual users on the same batch. Borrow the second annotator from the neighboring department, so cross-department semantic divergence surfaces in the session instead of in the queue after launch.
 6. Route every disagreement (below). Enter cases with version and date; bump the annotation guide version in step.
-7. Set the rolling update cadence, review flow-back monthly, and a drift in a list-type rule triggers an immediate update. Pull the historical incident cases yourself from complaint files and retrospective notes; do not wait for a veteran to volunteer.
+7. Set the rolling update cadence, review flow-back monthly, and a drift in a list-type rule triggers an immediate update.
 
 **Route an annotation disagreement. A disagreement is not allowed to hang.**
 1. Root cause first. Different standards → needs a business decision. Different information → fill in the information and annotate again. Different reading of the task → go back and fix the task definition.
@@ -104,6 +108,8 @@ Add a flow-back owner named to a person, and hang the reminder on a meeting that
 - If "what accuracy" has been answered with a number before error was defined, release day is a per-case fight already scheduled.
 - If the eval is being written after the architecture is set, it is a justification, and the thresholds will settle wherever the build already passes.
 - If the report carries one overall accuracy, unsafe is buried in it; 92% (illustrative) can mean 3 unsafe out of 50, and the better the number looks the deeper it buries them.
+- If a model judge's marks are counted before its agreement with human marks was recorded per category, nothing has been measured.
+- If the error categories were named from interviews alone, with no batch of real outputs read, they are the errors people remember.
 - If no case in the set has someone disagreeing with the answer, the disagreement was avoided, and disagreement is the substance of the spec.
 - If the cases that flowed back into the golden cases last month number zero, or the annotation guide's version did not move this quarter, the eval is one-shot, however seriously it was co-built.
 - If "it works well" or "the feedback is good" stands where a spec should, there is no acceptance and no release.

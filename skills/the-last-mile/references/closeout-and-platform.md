@@ -36,11 +36,11 @@ Decisions: definitions · the flywheel and where it breaks · four asset classes
 | Template | The three-way reconciliation method, the four adoption mechanisms, the three-layer probing method | What goes into them; the super-user is picked again for the new field |
 | Component | The queue skeleton, nouns swapped, not one column missing | Fields and data sources; moved over, they die on the field names on day one |
 | Judgment rule | Sentences that hold across scenarios, boundary attached | The rules of thumb; the new field's combined feel overlaps the old list by not a word |
-| Metric model | The metric tree structure, the error severity vocabulary | The golden cases; not one carries over |
+| Metric model | The metric tree structure, the error severity vocabulary | The golden cases; not one carries over. Renaming the fields of the old ones as a starting point cost most of a week on the second project and came back as one register line, "does not apply when: golden cases do not transfer across businesses" |
 
-**Keep the register to nine columns and its upkeep rules.** Class / name / one-line description / source project / validation count / owner / last updated / status (active, pending-reverify, retired) / force level. Validation count 1 is marked "awaiting a second field test" and down-weighted when a coding agent packs it. Every owner sweeps his assets once a quarter (rule); anything not updated in over six months (rule) is automatically demoted to pending-reverify. Retirement is not deletion; a retired entry keeps its text and states why, a dead pattern is teaching material too. The reuser does not have to be you; a third party's reuse counts as validation and is the highest-grade kind. Log the weeks saved on every reuse; the four weeks (illustrative) the second project saves land on capacity, an account only you keep, and that column is the number you write at the annual review.
+**Keep the register to nine columns and its upkeep rules.** Class / name / one-line description / source project / validation count / owner / last updated / status (active, pending-reverify, retired) / force level. Validation count 1 is marked "awaiting a second field test" and down-weighted when a coding agent packs it. Every owner sweeps his assets once a quarter (rule); anything not updated in over six months (rule) is automatically demoted to pending-reverify. Retirement is not deletion; a retired entry keeps its text and states why, a dead pattern is teaching material too. The reuser does not have to be you; a third party's reuse counts as validation and is the highest-grade kind. Log the weeks saved on every reuse; what the library holds for a component is its design (which tables, which fields), not something you can install; the design carries over and the implementation is written again, and hand-writing the same implementation a second time is the n ≥ 2 signal for a memo. The four weeks (illustrative) the second project saves land on capacity, an account only you keep, and that column is the number you write at the annual review.
 
-**Write the f2p memo in four sections, one page, and send only if it clears three filters.** Obeys the one-page rules (lead with the conclusion, an ask at the end, delivered 48 hours (rule) before the meeting); only the reader changes, from a business executive to the platform lead.
+**Write the f2p memo in four sections, one page, and send only if it clears three filters.** Obeys the one-page rules (lead with the conclusion, an ask at the end, delivered 48 hours (rule) before the meeting); only the reader changes, from a business executive to the platform lead. With no platform team, the far bank is a shared repository with a named owner, and the n ≥ 2 rule still decides what goes into it.
 
 | Section | Question | Rule |
 |---|---|---|
@@ -55,17 +55,17 @@ Then one sentence "willing to give up for it" and "what I need from you" with a 
 |---|---|---|
 | Report only at n ≥ 2 (rule) | n = 1 is custom work, n ≥ 2 is a signal; n counts departments | One department, however reasonable; it goes to the candidate register with a trigger condition, promoted the second time it appears |
 | Describe the judgment structure, not the interface | "Waiting attributed across steps" crosses; "a Gantt chart" does not. An interface description turns the platform into an outsourcing shop, a structural description gives it design room | The memo names a widget |
-| Attach what you are willing to give up | A recommendation with no trade-off is a wish list item. Four cards: your department goes first as pilot; your department retires its own custom implementation and switches to the platform version; your department supplies people to co-build; you file a PR straight into the platform repo and make the proposal a fact on the ground | Not one card produced, which means you want the platform doing your work, not providing a capability |
+| Attach what you are willing to give up | A recommendation with no trade-off is a wish list item. Four cards: your department goes first as pilot; your department retires its own custom implementation and switches to the platform version; your department supplies people to co-build; you file a PR straight into the platform repo and make the proposal a fact on the ground (the most expensive card, it spends the platform lead's trust to save a quarter; use it for a fix they would have accepted anyway, not for a feature) | Not one card produced, which means you want the platform doing your work, not providing a capability |
 
 The candidate register has five fields: signal / source (department, proposer, date) / n / status / trigger or revival condition. A refused memo goes in with the reason for refusal and a revival condition written as an event, not a date. Go through it once a quarter (rule).
 
 **Give every recovered item one of three exits; "leave it for now" is not allowed.** Four classes at the inventory (code, documents, judgment, metrics, the counting-side names for component, template, judgment rule, metric model). Exits: admit to the library (through the admission review, with an owner), send a memo (n ≥ 2 and platform capability level), leave it in the business line repo (business-line-specific, one line on why). The first two are not mutually exclusive; only "leave it" is exclusive, and a refused memo still stays in the library. Test per class: code, does it hold in another industry; documents, the framework transfers, the content does not; judgment, the method for mining it transfers, the rules of thumb do not; metrics, the structure is general, the vocabulary is business-line-specific. Field mapping to the register: class maps one to one; "general? = no" takes the leave-it exit and produces no register row; n = becomes validation count; owner is the same person, claimed at the count, confirmed at admission as knowing and agreeing; source project, last updated and status are filled at admission.
 
-**Hang recovery on one of three triggers, or it never fires.** The fixed retrospective N weeks after launch; the moment before any team member moves posts; the quarterly asset inventory. Structure never declared is the same as structure that does not exist, even in the same git.
+**Hang recovery on one of three triggers, or it never fires.** The fixed retrospective N weeks after launch; the moment before any team member moves posts; the quarterly asset inventory. The first week after the responsibility transfer agreement is signed works the same way. Structure never declared is the same as structure that does not exist, even in the same git.
 
 **Book the platform decision-maker's field day; you cannot look for him.** Make the on-site visit a standing institution, not a story: a morning behind real users, not a demo day, on a cycle. Any retelling distorts and the negative signals are lost first; "nobody asks the system anything" forms no requirement, and it is exactly what killed a conversational entry point and saved a quarter of development (illustrative). You are responsible for booking it, not for retelling it.
 
-**When a memo is taken up, add three cells to the transfer ledger row.** The maintainer of the old implementation, the retirement condition (the day the platform version clears this project's golden cases), and who makes the call (the system owner). The dual-track period runs a quarter to a year (illustrative); leave any cell blank and you are feeding two systems at once.
+**When a memo is taken up, add three cells to the transfer ledger row.** The maintainer of the old implementation, the retirement condition (the day the platform version clears this project's golden cases), and who makes the call (the system owner). The dual-track period is never short; leave any cell blank and you are feeding two systems at once.
 
 **Put the channel into the quarterly report-out.** One fixed line: how many memos went out this quarter, what n each carried, how many the platform took; read by your manager, copied to the platform lead. What gets written into the report-out gets done; everything else is a favor done in passing.
 
@@ -87,7 +87,7 @@ The candidate register has five fields: signal / source (department, proposer, d
 4. Carry admitted items to the register through the field mapping, so two registration systems do not grow apart.
 
 **Send an f2p memo.**
-1. Run the three filters; fail any one and it does not go out (n = 1 → candidate register with a trigger).
+1. Run the three filters; fail any one and it does not go out (n = 1 → candidate register with a one-line trigger, "when <second department> hits the same thing, promote this to a memo").
 2. Write the four sections, the give-up line and the dated ask; one page of body text.
 3. Deliver 48 hours (rule) before the scheduling meeting.
 4. Refused: record the memo with the reason and a revival event in the candidate register, and do not argue. Taken up: fill the three dual-track cells on the transfer ledger.
@@ -95,21 +95,21 @@ The candidate register has five fields: signal / source (department, proposer, d
 
 **Start the next project from the shelf.**
 1. Take the carried-over column as is: the reconciliation method, the adoption mechanisms, the probing method, the queue skeleton with nouns swapped, the metric tree structure, the judgment rules with boundaries.
-2. Reset to zero and do not skip discovery: golden cases, rules of thumb, fields and data sources, the super-user.
+2. Reset to zero and do not skip discovery: golden cases (never the old ones with fields renamed), rules of thumb, fields and data sources, the super-user.
 3. Feed one validated component with its boundary and validation record to a coding agent in a sandbox; the gap between its output and ready-to-start is the part of the asset you have not written down yet.
-4. Have the apprentice lead the writing from the checklist while you gatekeep; reusable IP × the master-apprentice ladder is where capacity comes from.
+4. Have the apprentice lead the writing from the checklist while you gatekeep and he answers the three explain-it questions to you; the IP saves the apprentice from working it out from nothing, the ladder saves the IP from needing your own hands.
 
 ## Detectors
 
 - If the library has fewer words on "when this does not apply" than on code comments, what you left behind is a specimen, not an asset.
 - Pull three assets at random; if the owner column or the project of the last revision cannot be answered, they are already in the graveyard, and someone burned once by a stale asset never comes back.
-- If nothing on your reuse list is ruled "has to be redone", you are forcing a fit, not reusing, and the five gaps get stepped into again on the spot.
+- If nothing on your reuse list is ruled "has to be redone", you are forcing a fit, not reusing, a week lost is the mild case, and the severe case is the five gaps stepped into again on the spot.
 - Count the last retrospective's output; ways to die at zero means a victory record, not an asset.
 - If the entry count grew faster than the project count, that stretch has no field provenance; trust in a library is indivisible and one fake pattern discredits all two hundred (illustrative).
 - A wiki "best practice" untouched for six months with no owner and no field validation is re-claimed or deleted this week.
 - Count last quarter's signals forwarded to the platform; none carrying an n and a give-up line means you were forwarding, not reporting, and the recipient will filter by not listening.
 - If your platform counterpart's calendar holds no full day behind real users in a year, your shared knowledge of the field is entirely secondhand.
-- If "asset recovery" is not an item on the last closeout agenda, recovery never happened; roughly 40% of general structure (illustrative) is rotting in the business line repo.
+- If "asset recovery" is not an item on the last closeout agenda, recovery never happened; roughly 40% of general structure by module count (illustrative) is rotting in the business line repo.
 - A signal that lives only in your head is a bill the organization pays in full on the day you move posts.
 
 ## Key judgments

@@ -41,7 +41,7 @@ Use at any midpoint where an executive has to call something (a plan settled, ad
 
 **Rules**
 - S: write only what he already knows and accepts. C: use the single hardest piece of evidence. Q: it has to be his question.
-- The conclusion carries scope, duration, and the validating metric; give the source of the key number in one parenthesis, and do not unpack it.
+- The conclusion carries scope, duration, and the validating metric; give the source of the key number in one parenthesis, and do not unpack it. A starting value is labelled a starting value. Every number on the page is one step from its source and matches the attachment.
 - Pillars are MECE. Evidence is nouns, not adjectives. One line each. If it will not fit on one line, the evidence is not hard enough yet.
 - Give every item given up a place (a revival condition), turning "no" into "not now." Transcribe from the scope log, do not invent it here. This section must contain at least one sentence that hurt to write. Once a hidden cost is exposed, you permanently lose the right to lead with the conclusion.
 - Promise no "it will not make mistakes," say "when it is wrong, it can be found and it can be caught." Every sentence needs a subject and a mechanism, with no "we will try" and no "in principle."

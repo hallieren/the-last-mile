@@ -11,9 +11,9 @@ Source: `docs/appendices/template-04-deployment-charter.md` §4.1–4.2 (and `re
 
 | # | Element | Field | Content |
 |---|---|---|---|
-| 1 | North Star outcome metric (one, measurable) | Metric definition | <business outcome metric, precise down to how it is measured> REQUIRED |
+| 1 | North Star outcome metric (one, measurable) | Metric definition | <business outcome metric, precise down to how it is measured, start and end points defined once> REQUIRED |
 | | | Baseline | <current value + data source; if unverified, "as set by discovery's reconciliation"> REQUIRED |
-| | | Target change | <e.g. -N%; how derived, citing the Field MVP / the data breakdown> REQUIRED |
+| | | Target change | <e.g. -N%; how derived, citing the Field MVP / the data breakdown; a target from ten cases is a starting value, rechecked once the baseline is measured and revised if needed> REQUIRED |
 | | | Settlement point | <when measured, over what window, who produces the number> REQUIRED |
 | 2 | actual user and owner (by name) | actual user | <name(s)>, the people whose daily work changes REQUIRED |
 | | | owner | <name, title>, owns and operates it after launch (not the deliverer) REQUIRED |
@@ -41,7 +41,7 @@ Source: `docs/appendices/template-04-deployment-charter.md` §4.1–4.2 (and `re
 **60-minute agenda**: 0:00–0:10 open with evidence (MVP scores and readout, no vision deck) · 0:10–0:25 North Star (definition → baseline with data risk → derivation; answer a target dispute with a data breakdown, never "I think") · 0:25–0:35 names and commitments (names not departments; hours confirmed in the room by the person or their manager) · 0:35–0:45 scope, red lines, data boundary (excluded requests onto "not this phase" by name; each dataset an approver and a date; security review date into the schedule) · 0:45–0:55 acceptance then exit (sign the mechanism first, ride it into exit; warn them the silence is coming) · 0:55–1:00 read back and commit (write-up within 48 hours, signing within a week).
 
 **Rules**
-- One page maximum; you draft it, it gets changed together in the meeting, and both sides sign. Every cell must be changed by the business side at least once during the contracting meeting. A charter with no business-side fingerprints on it is not an agreement.
+- One page maximum; the page holds the commitments, and detail such as the data terms and the eval thresholds rides behind it as an appendix. It fixes the outcome, the baseline and the exit, not a requirements list. You draft it, it gets changed together in the meeting, and both sides sign. Every cell must be changed by the business side at least once during the contracting meeting. A charter with no business-side fingerprints on it is not an agreement.
 - The charter and the project approval form are two documents. The approval form governs budget and process compliance, the charter governs the work and the expectations.
 - Only one North Star. A second "important metric" is demoted to an observation metric and listed separately. Could this sentence fail to come true? A goal that cannot fail is not a goal. When the metric gets worse, does it hurt anyone?
 - Write names, not departments. If the owner cell holds you or your own team, the handoff is already destined to fail.
