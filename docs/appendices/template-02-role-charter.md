@@ -1,6 +1,7 @@
 # Template 2 · Deliverer Role Charter
 
 > Companion chapter(s): Chapter 2. Write it inside week 1 and walk your sponsor through it line by line in 15 to 30 minutes. It comes before the Chapter 4 deployment charter. The charter defines the boundary of the **project**, this one defines the boundary of **your role**. Say who you are first, then talk about what the project does.
+> When to use: Use when people keep assigning you work under the wrong label (operations, demos), or you answer to more than one line.
 > License: Every template in this book may be modified freely and used in your work, no attribution needed.
 
 ---

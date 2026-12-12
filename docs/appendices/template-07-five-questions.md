@@ -1,6 +1,7 @@
 # Template 7 · Five-Question Opportunity Rubric
 
 > Companion chapter(s): Chapter 7. The three pieces are ordered by use. Score question by question first (7.1), then summarize and eliminate (7.2), then report (7.3).
+> When to use: Use when more than one candidate use case competes for the same team.
 > License: Every template in this book may be modified freely and used in your work, no attribution needed.
 
 ---
@@ -94,11 +95,11 @@ All candidates summarized on one table:
 
 1. **Any question scoring ≤2 is eliminated outright.** No weighting, no averaging, no "considering it in the round." The five questions stand in a multiplying relationship. One factor close to zero makes the product zero whatever it multiplies. Wherever you see a "weighted total" row, delete it.
 2. **A 3 = a conditional pass.** The condition (what evidence to add, what validation to run) goes into the table with a deadline. Not met by the deadline, it drops to 2.
-3. **Elimination ≠ never.** Every eliminated candidate gets one line of re-evaluation condition, what evidence, if it appears, makes it worth running the five questions again. The re-evaluation condition also needs a recheck owner and a place to be rechecked. Writing it down is not the same as being remembered, and a re-evaluation condition nobody rechecks is a politely worded permanent refusal. The default is to hang the elimination table on the team's quarterly ask review and read it out each quarter. "Not now" needs an exit before elimination can be enforced at all.
+3. **Elimination ≠ never.** Every eliminated candidate gets one line of re-evaluation condition, what evidence, if it appears, makes it worth running the five questions again. A team running intake for several departments can also give the re-evaluation condition a recheck owner and a place to be rechecked (optional). Writing it down is not the same as being remembered, and a re-evaluation condition nobody rechecks is a politely worded permanent refusal. The default is to hang the elimination table on the team's quarterly ask review and read it out each quarter. "Not now" needs an exit before elimination can be enforced at all.
 4. **The evidence column is all that counts.** In 7.1, any score with a blank evidence column is treated as a 2. Imagined scores are this table's most common forgery.
 5. **Eliminating everything is a legitimate result.** Write the conclusion as "back to discovery to find an opportunity," not "loosen the standard and screen again."
 6. **Do not mix the scales.** This table's 1–5 screens opportunities (you are the scorer, the logic is finding the weakest link). The Field MVP's pass / concern / unsafe / useless is for real users testing a single output. The two scales are not interchangeable.
-7. **Elimination needs an exit.** Every row concluding in elimination also gets a referral route, refer it to a standard tool, refer it to self-serve, or refer it to an outside purchase with ops ownership written down. Leave it blank and the one who feeds it from then on is you.
+7. **Elimination needs an exit (optional, for a team running intake for several departments).** Every row concluding in elimination also gets a referral route, refer it to a standard tool, refer it to self-serve, or refer it to an outside purchase with ops ownership written down. Leave it blank and the one who feeds it from then on is you.
 
 **Worked example** (the three Anchor & Helm candidates, the full working is in Chapter 7):
 
@@ -106,7 +107,7 @@ All candidates summarized on one table:
 |------|--------|--------------------------------|------|------|----------|------|-----|------------------|------|----------|------------------|
 | Service chatbot | The board (forwarded by Grant Whitmore) | Top level, does not directly control your team's schedule | 3 | 1 | 2 | 1 | 3 | 1 (Data / Risk) | Eliminated | / (none of the three ready-made routes applies, gather evidence first) | Re-measure the call mix after exception handling is cured; the standard-answer library gets built (recheck owner, you; where, the team's quarterly ask review) |
 | Automated monthly reports | Kevin Doyle | Business unit head, does not control your team's budget | 1 | 3 | 4 | 4 | 2 | 1 (Pain) | Eliminated | Refer to self-serve (turned into a favor done in passing, forty minutes' worth) | No project approval (recheck owner, you; where, the team's quarterly ask review) |
-| Exceptions action queue | The Field MVP readout | Not applicable (produced inside the team, not an individual's proposal) | 5 | 3 | 4 | 4 | 4 | 3 (Data, conditional) | Winner | / | Finish the core system × Excel data reconciliation during discovery (recheck owner, you; where, a precondition for pilot launch) |
+| Exceptions action queue | The Field MVP readout | Not applicable (produced inside the team, not an individual's proposal) | 5 | 3 | 4 | 4 | 4 | 3 (Data, conditional) | Winner | / | Finish reconciling the core system against actual progress during discovery (recheck owner, you; where, a precondition for pilot launch) |
 
 ---
 
@@ -138,6 +139,20 @@ Opportunity cost, the other things this team is not doing because of it (the can
 - **Say it in person. Do not fire the table off by email.** Eliminating someone's idea is a trust event, not an information transfer (Chapter 5).
 - **One page, no more**, and the most an attachment may be is the 7.1 scorecard itself.
 - File the elimination table after the report. An internal elimination table has to live for years, not three months, so when the subject comes back up, what you open is the evidence and the re-evaluation condition from the time, not your memory.
+
+---
+
+## 7.4 Optional: Cross-Department Ranking
+
+Optional. Use it only when you run intake for several departments and two candidates both passed 7.2 in the same quarter. A single project does not need it.
+
+| Dimension | Question | How the Order Gets Set |
+|---|---|---|
+| Evidence maturity | Whose lowest score is a conditional 3, and can the condition be met this quarter? | Conditions that can be met this quarter go first, conditions six months out go behind |
+| Commitment hardness | Whose business owner has already claimed people and weekly hours by name? | Claimed goes first, verbal support goes behind (the first of the three resource gates, Chapter 14) |
+| Organizational timing | Whose outcome metric can make the next business review? | The one that can make it goes first, the one that cannot gets re-ranked next quarter |
+
+All three tie, go back to Pain's bleed rate, and whoever bleeds fastest goes first. After ranking, write the candidates that ranked behind into the opportunity cost line in 7.3.
 
 ---
 

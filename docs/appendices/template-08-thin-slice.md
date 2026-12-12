@@ -1,6 +1,7 @@
 # Template 8 · Thin Slice Definition Sheet and Scope Decision Log
 
 > Companion chapter(s): Chapter 8. The four tools work together. Fill in the definition sheet once at project approval and recheck it at every milestone. Draw the boundary map at the same time as the definition sheet. Keep the scope decision log continuously from project approval on. Run the no slice self-check after every narrowing.
+> When to use: Main chain. Use on every project.
 > License: Every template in this book may be modified freely and used in your work, no attribution needed.
 
 ---
@@ -62,7 +63,7 @@ Three entries per layer:
 - Moving up is a **milestone decision**, not routine tuning. "Let it just send this one automatically" is where the boundary starts to fall.
 - "Evidence needed to move up" takes two forms, a human acceptance record (e.g. the acceptance rate for one class of suggestion ≥ threshold for N consecutive weeks), or a deterministic verification loop on that layer's output (errors automatically detectable, enumerable, reversible, with proof of verification coverage). Both are written as measurable facts, never as "once results stabilize."
 - Every move up reruns the three oversight questions (Chapter 12). Does the overseer have time to look? The ability to judge? The authority to stop it?
-- A move up is written per action, not per layer. Four things for each action: the action's name (anything not listed may not be done), the tier (execute after confirmation / execute then notify / trail only), the daily cap, and how it is taken back. An action that cannot be taken back never leaves "execute after confirmation."
+- A move up is written per action, not per layer. A separate spec for each action is optional, depending on the size of your team. If you write one, four things for each action: the action's name (anything not listed may not be done), the tier (execute after confirmation / execute then notify / trail only), the daily cap, and how it is taken back. An action that cannot be taken back never leaves "execute after confirmation."
 - This map appears in at least three places, the scope decision log's attachment, the security review packet (Template 12), and the memo to decision makers (Template 19).
 
 ---

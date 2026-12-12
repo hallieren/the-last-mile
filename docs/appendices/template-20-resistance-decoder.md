@@ -1,6 +1,7 @@
 # Template 20 · Resistance Decoder, Hard Conversation Scripts, Visibility Governance Pledge
 
 > Companion chapter(s): Chapter 20. The three tools are in order of use. Decode first (20.1), then have the conversation (20.2), and when it hits the fear of visibility, give the governance pledge (20.3).
+> When to use: Use when someone pushes back in public, or one team's usage stalls.
 > License: Every template in this book may be modified freely and used in your work, no attribution needed.
 
 ## 20.1 Resistance Decoder

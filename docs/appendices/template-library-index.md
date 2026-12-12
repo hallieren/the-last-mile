@@ -44,3 +44,34 @@
 - **Part VI · Reuse and Growth** (Templates 23, 24, 25, plus the second half of Template 3). For closeout. The asset register in 23 and the recovery checklist in 24 share fields (mapping in Template 24).
 
 **The template main chain** (the minimum set for one full delivery cycle): Template 0 → 4 → 8 → 9 → 11 → 14 → 17 → 19 → 22. Take the rest as needed.
+
+## When Each Template Earns Its Place
+
+The nine main-chain templates are used on every project. Each of the other fifteen has a trigger, and until the trigger shows up there is no need to fill it in.
+
+| Template | When to Use It |
+|---|---|
+| Template 0 | Main chain. Use on every project. |
+| Template 2 | Use when people keep assigning you work under the wrong label (operations, demos), or you answer to more than one line. |
+| Template 3 | For your own growth, once a year. A project does not need it. |
+| Template 4 | Main chain. Use on every project. |
+| Template 5 | Use when access depends on more than three people outside your reporting line. |
+| Template 6 | Use whenever the work is done by people at desks today, which is most projects. The half day of shadowing matters more than the forms. |
+| Template 7 | Use when more than one candidate use case competes for the same team. |
+| Template 8 | Main chain. Use on every project. |
+| Template 9 | Main chain. Use on every project. |
+| Template 10 | Use when someone proposes an agent, fine-tuning, or any design with more than one model step. |
+| Template 11 | Main chain. Use on every project. |
+| Template 12 | Use when a security, risk, or compliance reviewer can stop the launch. In a regulated company that is every project, and it starts in week 2. |
+| Template 14 | Main chain. Use on every project. |
+| Template 15 | Use when another team will maintain the code. |
+| Template 16 | Use before real users depend on the system every day. |
+| Template 17 | Main chain. Use on every project. |
+| Template 18 | Use before the pilot starts. The baseline and the same-day notice cannot be made up afterwards. |
+| Template 19 | Main chain. Use on every project. |
+| Template 20 | Use when someone pushes back in public, or one team's usage stalls. |
+| Template 21 | Use when usage after launch falls short of what the kill criteria require. |
+| Template 22 | Main chain. Use on every project. |
+| Template 23 | Use when a second project starts. |
+| Template 24 | Use when the company has a platform team, or a shared repository with a named owner. |
+| Template 25 | Use when requests arrive faster than your team can take them. |

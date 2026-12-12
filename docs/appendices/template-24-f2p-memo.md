@@ -1,6 +1,7 @@
 # Template 24 · Field-to-Product Memo and Closeout Asset Recovery Checklist
 
 > Companion chapter(s): Chapter 24. The two tools are arranged in the direction the signal flows. At the asset inventory, run the recovery checklist (24.2) first to count the assets, then take the platform-level candidates it turns up across the river with the memo template (24.1). A signal that trips the three filters mid-project can go straight to 24.1.
+> When to use: Use when the company has a platform team, or a shared repository with a named owner.
 > License: Every template in this book may be modified freely and used in your work, no attribution needed.
 
 ## 24.1 Field-to-Product Memo Template

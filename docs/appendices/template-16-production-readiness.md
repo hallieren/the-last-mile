@@ -1,6 +1,7 @@
 # Template 16 · Production Readiness Checklist and Running Budget Sheet
 
 > Companion chapter(s): Chapter 16. The three tools are in order of use. Before launch (prototype up to pilot, pilot to production) run the gate item by item with 16.1. Fill in 16.2's four-ledger running budget sheet before launch and reconcile it weekly after. Register the fallback for every AI dependency point in 16.3, and only a drill that passes counts as "having a degradation path."
+> When to use: Use before real users depend on the system every day.
 > License: Every template in this book may be modified freely and used in your work, no attribution needed.
 
 ---
@@ -15,7 +16,7 @@ Tick item by item. Any "no" is either fixed, or accepted out loud at the escalat
 - [ ] Does the cost instrument produce numbers daily, split by step (extraction / priority / other call points)? The month-end bill should only ever be a confirmation, never news.
 - [ ] Do retries have a budget and a backoff (a per-claim cap on attempts, and where it goes over the limit, such as the "pending human" column)?
 - [ ] Is recomputation incremental, or does every refresh run the whole thing again?
-- [ ] Have the static blocks in the prompt (the manual, whole rule texts, piles of examples) been checked? Has everything that can move into retrieval or a cache been moved?
+- [ ] Have the static blocks in the prompt (the manual, whole rule texts, piles of examples) been checked? Is the static part cached? The order of moves is stop recomputation and cap retries first, then cache the static prefix, then batch the precompute, with retrieval last.
 - [ ] Are the results for stable inputs cached (the same email is not paid for twice)?
 - [ ] Are calls tiered? Are claims that do not need the big model using the big model? Is there eval evidence for where the split goes?
 
@@ -41,7 +42,7 @@ Tick item by item. Any "no" is either fixed, or accepted out loud at the escalat
 
 ### Observability
 
-- [ ] Can any single suggestion be replayed from the trace (input snapshot, what was retrieved, prompt and model version, which rules hit, final display)?
+- [ ] Can any single suggestion be replayed from the trace (input snapshot, what was retrieved, prompt and model version, which rules hit, final display, plus tokens in and out, latency, and each tool call with its arguments and result)?
 - [ ] Are the trace and the audit decision trail kept apart? The trail answers "who decided what" (an audit commitment, Chapter 12), the trace answers "why does this suggestion look the way it does" (engineering replay). You need both.
 - [ ] Are drift alerts configured (a sudden change in the input distribution, a sudden change in the override rate)?
 - [ ] Have the alerts been verified? An alert that has never fired needs one firing manufactured for it. An alarm that does not sound is more dangerous than no alarm.

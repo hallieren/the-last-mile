@@ -1,6 +1,7 @@
 # Template 17 · Action Queue Design Patterns, Decision Trail Schema, Before/After Workflow Map
 
 > Companion chapter(s): Chapter 17. The three tools are in design order. Set the column structure first (17.1), then the trail schema (17.2), and last, check the embedding points with the workflow map template (17.3).
+> When to use: Main chain. Use on every project.
 > License: Every template in this book may be modified freely and used in your work, no attribution needed.
 
 ## 17.1 Action Queue Column Structure Checklist

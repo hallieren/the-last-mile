@@ -1,6 +1,7 @@
 # Template 12 · Trust Constraint Matrix and Security Review Packet
 
 > Companion chapter(s): Chapter 12. The two tools are used in time order. The matrix (12.1) starts being filled after the week 2 constraint interview and updates all the way through the design, a living document of the design period. The packet (12.2) is assembled from the matrix and the design documents in the week before the review, a snapshot of the matrix at review time. Chapter 18's launch gate reuses the packet (updated to a launch version).
+> When to use: Use when a security, risk, or compliance reviewer can stop the launch. In a regulated company that is every project, and it starts in week 2.
 > License: Every template in this book may be modified freely and used in your work, no attribution needed.
 
 ---
@@ -38,7 +39,7 @@ Interview output, a first draft of the matrix's first column plus an open questi
 
 | Constraint | Ask Yourself for Column One | Common Qualifying Mechanisms | Anti-formality Check |
 |------|-----------|--------------|----------------|
-| **Privacy** | Whose information, and how far may it flow before the boundary stops it? | Note 1 | Spot-check whether de-identified data can re-identify a person; whether the right side of the line really has no plaintext |
+| **Privacy** | Whose information, and how far may it flow before the boundary stops it? | Note 1 | Spot-check whether de-identified data can re-identify a person; whether the listed identifiers appear only as placeholders to the right of the line |
 | **Security** | Who can access what, and change what? What attack surface is new? | Note 2 | Whether the new system's permissions exceed what the same person has in the source system |
 | **Audit** | When something goes wrong, can you reconstruct who did what, when, and on what basis? | Note 3 | Take one historical suggestion and actually rehearse a trace |
 | **Human oversight** | At which step is a person present, and in what way is that presence real? | Note 4 | **Three questions. Is there time to look? The ability to judge? The authority to stop it?** Daily volume × review time per row, do the division in front of the reviewer |
@@ -58,7 +59,7 @@ Interview output, a first draft of the matrix's first column plus an open questi
 
 | Constraint | The Specific Requirement for This Project | How the Design Satisfies It | Who Signs Off |
 |------|------------------|--------------|-----------|
-| Privacy | Customer-identifiable information may not enter the queue or any model call | Name / ID number / plate number / phone are replaced with placeholders at the extraction layer, no plaintext to the right of the line. Cost, same-name customers across claims are checked by hand, about 1 extra minute per claim in review | Victor Reyes |
+| Privacy | Customer-identifiable information may not enter the queue or any model call | The four identifiers (name / ID number / plate number / phone) are replaced with placeholders by a rule pass with no model, the extraction layer's first step, before any model call; data stays in Anchor & Helm's environment, and model calls go through the shared gateway. Cost, same-name customers across claims are checked by hand, about 1 extra minute per claim in review | Victor Reyes |
 | Security | The queue may not enlarge anyone's existing permissions | Permissions inherit core system roles, no separate accounts; email content is handled as data, not parsed as instructions. Cost, new members depend on the core system process for access, up to 3 days | Victor Reyes + the IT data team |
 | Audit | Every suggestion is fully traceable | The six end-to-end decision trail fields; the merged view is purely derived, purely read-only, no write-back. Cost, log storage and the hours for the quarterly spot check | Victor Reyes |
 | Human oversight | No action without human confirmation | Risk ranking with a daily volume cap (time); suggestions carry their reason (ability); the Human Call column names a person (authority). Cost, a cap on daily throughput, with the backlog going through the old manual process | Kevin Doyle |
@@ -84,13 +85,13 @@ The reviewer's top questions × a one-line answer × the section with the detail
 
 | The Reviewer's Question | One-Line Answer | See |
 |--------------|----------|------|
-| Does customer data leave the boundary? | No. Identifiable information is de-identified at the extraction layer, boundary shown as the red line on the data flow diagram | §2/§5 |
+| Does customer data leave the boundary? | No. The listed identifiers are replaced by a rule pass before any model call, data stays in the company's environment, model calls go through the shared gateway, boundary shown as the red line on the data flow diagram | §2/§5 |
 | Who audits the model's output? | Every suggestion carries a trail the whole way, schema and query permissions in the trail notes | §4 |
 | Who is responsible when it is wrong? | No action without human confirmation; the Human Call carries a real name | §3/§6 |
 
 ### §2 Data Flow Diagram (Figure Slot)
 
-[Figure slot: source systems → extraction and de-identification layer → merged view → queue → Human Call]. Must be labeled. The **de-identification boundary** (one solid line, plaintext on the left, none on the right); the **read-only / writable** attribute of every arrow; the **external call points** (model calls, outbound notices); and where data does not flow (draw "does not leave the boundary" explicitly).
+[Figure slot: source systems → extraction and de-identification layer → merged view → queue → Human Call]. Must be labeled. The **de-identification boundary** (one solid line, plaintext on the left, the listed identifiers only as placeholders on the right); the **read-only / writable** attribute of every arrow; the **external call points** (model calls, outbound notices); and where data does not flow (draw "does not leave the boundary" explicitly).
 
 ### §3 Permission Model
 
@@ -126,7 +127,7 @@ Unsettled item × suggested handling × what this meeting has to rule on. **Open
 
 ### §9 Attachments
 
-The full trust constraint matrix (12.1) + the signature page.
+The full trust constraint matrix (12.1) + results by segment (one line per segment from the per-category threshold table, weakest segment first) + the signature page.
 
 **Assembly discipline**. The packet writes nothing new. Every section should be a rearrangement of material already in the matrix and the design documents. A section you cannot write while assembling means the design has a hole. Fix it at the design layer, do not paper over it at the document layer.
 

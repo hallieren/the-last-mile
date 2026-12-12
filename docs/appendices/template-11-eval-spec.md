@@ -1,6 +1,7 @@
 # Template 11 · Eval Spec, Golden Case Collection List, Annotation Disagreement Log
 
 > Companion chapter(s): Chapter 11. The three tools are in order of use. Set up the spec skeleton first (11.1), then collect cases by the list to fill it (11.2), and record every disagreement during annotation in 11.3, rule on it, and settle it into a rule.
+> When to use: Main chain. Use on every project.
 > License: Every template in this book may be modified freely and used in your work, no attribution needed.
 
 ---
@@ -46,7 +47,7 @@ Size 50–200 cases. Register each one:
 | e.g., missed risk | 0 cases | 0 cases | Rerun on every update to the set |
 | e.g., material error | ≤10% | ≤10% and the trend does not rise over three consecutive replays | Monthly |
 
-**Rules**: **no overall score**. Any "overall accuracy X%" is the shortest path to burying the unsafe class. Thresholds and launch release conditions cite each other (Chapter 4).
+**Rules**: **no overall score**. Any "overall accuracy X%" is the shortest path to burying the unsafe class. Thresholds and launch release conditions cite each other (Chapter 4). Two optional lines. Read each row again by source type (typical / edge / historical incident, see 11.2) and lead the report with the weakest. If a model helps judge, record its agreement with human marks per category first, and its marks do not count before that calibration; any change to prompt, model version (the judge's included) or tool reruns the golden cases in full.
 
 ### 11.1.5 Human Review Path
 

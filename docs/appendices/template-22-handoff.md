@@ -1,6 +1,7 @@
 # Template 22 · Handoff Plan, Five Self-Sufficiency Tests, Handoff Cadence Sheet
 
 > Companion chapter(s): Chapter 22. The three tools are in order of use. Fill in the plan template (22.1) when the handoff starts, because until the owners are named, the two sheets after it have no subject. Run the test sheet (22.2) item by item in stage three. Lay out the cadence sheet (22.3) from handoff start to the closing of the response window. It picks up from the "handoff checklist" at the last beat of Template 15's cadence sheet.
+> When to use: Main chain. Use on every project.
 > License: Every template in this book may be modified freely and used in your work, no attribution needed.
 
 ---
@@ -50,6 +51,8 @@ The vocabulary of a traditional IT handoff does not have these three. They are t
 | Continuous eval updating | Who adds golden cases, who approves them? Who guards the per-category thresholds? | [business / ops / platform] | |
 | Re-verification on model and dependency changes | On a model version switch or dependency upgrade, who runs the golden cases replay? Who signs "safe to switch"? | [business / ops / platform] | |
 | Decision trail review | Who chairs the override review? Who analyzes the reason code distribution? Who runs the fairness spot check? | [business / ops / platform] | |
+
+When there is no PMO and no business-line engineer: the real name may be someone on your team, and the same row states the date support runs to and whose budget it sits on; of the five tests, hold run and exceptions first (Chapter 22, "When Nobody Can Take It All").
 
 **Anchor & Helm example**:
 

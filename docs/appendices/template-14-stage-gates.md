@@ -1,6 +1,7 @@
 # Template 14 · Stage Gate Checklist and Pilot Kill Criteria
 
 > Companion chapter(s): Chapter 14. The three tools are in order of use. Use 14.1 first to judge which game you are in and which rules you have to keep, rule item by item with 14.2 at the escalation decision meeting, and in the same meeting where the resolution passes, use 14.3 to write the stop standard hard.
+> When to use: Main chain. Use on every project.
 > License: Every template in this book may be modified freely and used in your work, no attribution needed.
 
 ---
@@ -10,7 +11,7 @@
 | | Prototype | Pilot | Production |
 |---|---|---|---|
 | **Optimizing for** | Learning speed, changing fast beats not erring | Evidence quality, measurable and attributable under real conditions | Operating reliability, not erring beats changing fast |
-| **Data** | De-identified samples / synthetic claims, read-only | Real data, controlled scope (one team, one claim type) | Full real data, decision trail, closed-loop write-back |
+| **Data** | De-identified samples first. For the daily-use trial, an approved read-only view, nothing written back, nothing sent | Real data, controlled scope (one team, one claim type) | Full real data, decision trail, closed-loop write-back |
 | **Users** | A few volunteers, using it and cursing it to your face | A named real user group that depends on it in daily work | All target users, the most unwilling group included |
 | **Change discipline** | Change anytime, ship the same day, redo it if wrong | Changes released in batches, announced ahead, rollback available | Changes follow the process, clear the eval regression before shipping |
 | **Typical way to die** | Over-polished into a deluxe demo | The zombie pilot, no definition of graduation or death | Demo code shipped carrying demo discipline |
@@ -34,6 +35,7 @@ Standing agenda for the escalation decision meeting. Go through the three gates 
 - [ ] Every concern-class item inside its threshold
 - [ ] The useless class inside its threshold, and the trend has not risen across three consecutive replays
 - [ ] The version replayed = the version that will enter the pilot (no "we tested the previous build")
+- [ ] Part of the golden cases was set aside in advance and not looked at during tuning, and the readings above come from that held-out part
 - [ ] For a system that executes actions itself: a shadow run (recorded, not sent) of two full weeks, compared item by item with what people actually did, unsafe-class mismatches **0**
 
 ### Gate Two: Willingness to Use It Daily
@@ -81,7 +83,7 @@ Same structure, three gates with different evidence sources. Eval over the line 
 | # | Trigger (the data appears, it stops) | Data Source | Action on Trigger | Recovery Condition | Recheck Cadence |
 |---|---|---|---|---|---|
 | 1 (Anchor & Helm example, unsafe) | Unsafe-class errors ≥2 in a single week | Weekly retrospective record of suspected unsafe claims | Pilot pauses for rework, that whole class of suggestion is degraded to human review, root cause retrospective | Golden case replay passes after the fix, owner signs the restart | Every Friday |
-| 2 (Anchor & Helm example, North Star) | Weekly median of first-touch handling time above the eight-week pre-pilot baseline, two consecutive weeks | Weekly points on the run chart (Template 18) | Pause the expansion, check the data source (fitness retest) before the system | Two consecutive weeks back below the baseline | Every Friday |
+| 2 (Anchor & Helm example, North Star) | Six consecutive weekly points of the weekly median of first-touch handling time above the median of the eight-week pre-pilot baseline (the run chart rule, Template 18); two consecutive weeks above the baseline trigger a look, not a stop | Weekly points on the run chart (Template 18) | Pause the expansion, check the data source (fitness retest) before the system | Cause located and fixed, and a weekly point back at or below the baseline median (the run is broken) | Every Friday |
 | 3 (Anchor & Helm example, cost) | System cost per claim above half the value of the labor hours that claim saves, two consecutive weeks | The cost page of the four ledgers (Template 16.2), not waiting for the month-end bill | Pause the expansion, cost review | Cost per claim back under half the value line and held two weeks | Every Friday |
 | 4 (candidate, rewrite as needed) | The target user group's weekly usage rate below the agreed line, two consecutive weeks | Usage logs | Pause the expansion, go back to users to locate the reason | The reason is closed out and usage recovers for a week | Weekly |
 | 5 (required, business-side input) | The business side's committed data access or people go two consecutive weeks unmet | Scheduling records | Triggers the charter's resource reassessment conditions (Template 4, element 7), handled at the matching tier | Input resumes | Weekly |

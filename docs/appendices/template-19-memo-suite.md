@@ -1,6 +1,7 @@
 # Template 19 · Three-Memo Set (with ADR)
 
 > Companion chapter(s): Chapters 13 and 19. The four tools are in project order. Fill the kickoff template (19.1) before a phase starts, the decision memo, which is the ADR memo (19.2), at any midpoint where an executive has to call something, and the impact template (19.3) before a phase closes. Run the shared rules list (19.4) before every send.
+> When to use: Main chain. Use on every project.
 > License: Every template in this book may be modified freely and used in your work, no attribution needed.
 
 ---

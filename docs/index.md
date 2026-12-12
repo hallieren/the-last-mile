@@ -34,6 +34,22 @@ Written for the people inside a company who are accountable for taking an AI pro
 | Costs out of control | Chapter 16 |
 | Handoff will not hand off | Chapter 22 plus Template 22 |
 
+## If You Can Only Do Seven Things
+
+The book asks for many documents, and most of them are for particular situations. With no PMO, no platform team, and a sponsor who is only your own manager, do these seven first. Each one matches what people doing this work reported in public talks in 2026, listed in [Sources](appendices/sources.md).
+
+| # | Do This | Chapter | Why It Is on the List |
+|---|---|---|---|
+| 1 | Have a real user grade real outputs line by line, before anything is built to last | 0 | The ask describes a solution. The problem is at the desk |
+| 2 | Before the pilot starts, write down the baseline, the target, and the conditions for stopping | 4, 14, 18 | A baseline supplied afterwards convinces nobody |
+| 3 | Find every person whose signature can stop the launch, and ask what they signed last time | 12 | Approval is slow because nobody owns it, not because of the technology |
+| 4 | Build the golden cases with the users, report results by category, weakest category first | 11 | An average hides the category that goes wrong |
+| 5 | Decide action by action how far the system may go: suggest, draft, act with approval, act | 8, 17 | Moving up takes evidence, and is negotiated one action at a time |
+| 6 | Keep a decision trail, read the overrides every week, and recheck a small sample of accepted suggestions | 17 | An error nobody objected to never shows up in the overrides |
+| 7 | Before launch, write down who owns it after launch and whose budget carries it | 15, 22 | A system with no named owner still pages you a year later |
+
+Everything else in the book is for when one of these seven gets stuck. The [Field Template Library](appendices/template-library-index.md) marks, for each template, the situation in which it earns its place.
+
 ## Template Main Chain
 
 The minimum set of templates for one full delivery cycle (take the rest as needed); the full entry point is the [Field Template Library](appendices/template-library-index.md):

@@ -1,6 +1,7 @@
 # Template 5 · Stakeholder Map
 
 > Companion chapter(s): Chapter 5. One map plus one self-check. Draw it in week 1 of the project, then update it every two weeks.
+> When to use: Use when access depends on more than three people outside your reporting line.
 > License: Every template in this book may be modified freely and used in your work, no attribution needed.
 
 ---

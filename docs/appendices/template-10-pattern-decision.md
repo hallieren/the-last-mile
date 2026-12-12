@@ -1,28 +1,29 @@
 # Template 10 · Pattern Decision Table and Anti-pattern List
 
 > Companion chapter(s): Chapter 10. The three tools are in the order you use them. Learn the spectrum first (10.1), then take every step where AI intervenes through the criteria card by card (10.2/10.3), and last, give the design a physical with the anti-pattern list (10.4).
+> When to use: Use when someone proposes an agent, fine-tuning, or any design with more than one model step.
 > License: Every template in this book may be modified freely and used in your work, no attribution needed.
 
 ---
 
 ## 10.1 The Pattern Spectrum at a Glance
 
-The six patterns are ordered from dumbest to smartest by how clear the error shape is. The further down, the higher the capability ceiling and the harder it is to draw a shape for the error.
+The first four are ordered from dumbest to smartest by who decides the next step. The further down, the higher the capability ceiling and the harder it is to draw a shape for the error. The last two answer where the knowledge comes from. They are outside this order and combine with any of the first four.
 
 | Pattern | In One Line | The Most Typical Misuse |
 |------|-----------|--------------|
 | **Rules** | Deterministic logic. Same input, necessarily the same output | Hardcoding a tacit judgment that will drift (Chapter 6, failure mode 4) |
 | **Structured extraction + rules** | The LLM does only the unstructured → fixed schema conversion, and everything downstream is deterministic logic | No schema validation, and the extraction output goes into the store as fact |
-| **RAG** | Retrieval over a trustworthy corpus + generation of an answer with citations | Nobody maintains the corpus itself, or it is used to answer exact-field questions (query the store when a query is what is called for) |
 | **Single-step LLM** | One call completes one judgment or conversion, and the output goes into a human review step | Output with no format limit and no reason attached, leaving the reviewer nothing to review |
-| **Agentic workflow** | Multi-step autonomous planning and execution, path decided at run time | Put into a step where the errors go outside and nobody backstops them |
-| **Fine-tuning** | Changing model weights with annotated data | Using it on a problem a prompt could solve |
+| **Agentic workflow** | Multiple steps. First a flow whose steps are fixed in code, then an agent where the model picks its own next step | Put into a step where the errors go outside and nobody backstops them |
+| **RAG** (knowledge source) | Retrieval over a trustworthy corpus + generation of an answer with citations | Nobody maintains the corpus itself, or it is used to answer exact-field questions (query the store when a query is what is called for) |
+| **Fine-tuning** (knowledge source) | Changing model weights with annotated data | Using it on a problem a prompt could solve |
 
 ---
 
 ## 10.2 Pattern Decision Cards (Six Patterns × Five Criteria, Full Version, Ready to Copy)
 
-**Usage**. This section re-lays Chapter 10's decision table as cards (one card per pattern, the five criteria as labels, judgments identical to the chapter's decision table, so the full content fits). Run it once per AI intervention step, not once per project. Read the judgments card by card in the 10.1 spectrum order and hold them against the reality of your step. Where a judgment plainly does not hold (the step's tolerance is zero, say, while the pattern's ways of failing are open-ended), that pattern is out for this step.
+**Usage**. This section re-lays Chapter 10's decision table as cards (one card per pattern, the five criteria as labels, judgments identical to the chapter's decision table, so the full content fits). Run it once per AI intervention step, not once per project. Read the cards in the 10.1 order. Cards One, Two, Four and Five are the ladder. Cards Three and Six are knowledge sources, read only when the step needs knowledge the model does not carry. Hold each judgment against the reality of your step. Where a judgment plainly does not hold (the step's tolerance is zero, say, while the pattern's ways of failing are open-ended), that pattern is out for this step.
 
 ### Card One · Rules
 
@@ -58,7 +59,7 @@ The six patterns are ordered from dumbest to smartest by how clear the error sha
 
 ### Card Five · Agentic Workflow
 
-- **Error tolerance**. Errors compound and amplify across steps (95% on one step leaves 77% over five). First sort every tool into read-only or able to write. A read-only tool that errs gives one wrong suggestion, and a tool that can write or send outside gives an action that cannot be taken back. If any step sends an action outside, the whole chain is reviewed as zero tolerance.
+- **Error tolerance**. Errors compound and amplify across steps (95% on one step leaves 77% over five, which is the arithmetic with no check between steps; a check after each step changes it, and that is the reason to put the model where its output can be checked). First sort every tool into read-only or able to write. A read-only tool that errs gives one wrong suggestion, and a tool that can write or send outside gives an action that cannot be taken back. If any step sends an action outside, the whole chain is reviewed as zero tolerance.
 - **Verifiability**. Many intermediate states. A multi-step flow fixed in code can be located step by step. An agent where the model picks its own next step has a path that varies, failures are hard to locate and hard to reproduce, and the same input may take a different path.
 - **Data requirements**. The data each step consumes has to pass fitness on its own, each step's output needs its own eval, and the cost multiplies by the number of steps.
 - **Latency and cost**. Multiplied by hops, and the number of steps is settled only at run time, so latency and spend are both unpredictable (Chapter 16 does this arithmetic).
@@ -68,7 +69,7 @@ The six patterns are ordered from dumbest to smartest by how clear the error sha
 
 - **Error tolerance**. Errors set into the weights. A newly found way of failing means retraining, and it cannot be patched.
 - **Verifiability**. Behavior changes globally and cannot be explained locally. Every retrain requires a full regression eval.
-- **Data requirements**. Thousands of high-quality annotations and up. Most sites cannot accumulate them, and once accumulated they drift out of date.
+- **Data requirements**. Hundreds to thousands of high-quality annotations, depending on the task. Most sites cannot accumulate them, and once accumulated they drift out of date.
 - **Latency and cost**. Training cost comes up front and recurs with every update. Inference may be cheaper, but ask first whether that training bill is worth it.
 - **Maintainability by the receiving side**. The receiving side can hardly take it over at all. A retraining pipeline, an annotation team, a regression eval, and not one of them is optional.
 

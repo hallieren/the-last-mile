@@ -36,15 +36,9 @@ By that standard a dashboard delivers "knowing," and clears none of the four gat
 
 ## Prior Art, and What AI Changed
 
-**The lean tradition. A kanban is a next action, not an information display.** A Toyota kanban card says who, fetch what, how many, deliver where. The card arrives, the action happens. The software industry took the cards and the swimlanes, and what it most often dropped was exactly this half. The action queue brings it back. Every row is a real kanban card.
+The lean tradition said it long ago. A kanban is a next action, not an information display. A Toyota kanban card says who, fetch what, how many, deliver where. The card arrives, the action happens. Every row of an action queue is such a card.
 
-The metrics tradition. Watch controllable inputs, not outputs on display. The controllable input metrics idea in *Working Backwards* splits metrics in two. Output metrics (revenue, total cycle time) are results and can only be watched. What today's action can change is the input metric (how early a missing document is found, chase response time). A big screen that shows only output metrics gives the action no handle, by definition.
-
-What did AI change? One thing removed an old excuse, and one thing created a new necessity.
-
-First, the cost of translating data into a suggested action collapsed. Stopping at display used to have a respectable reason. Translating "backlog is rising" into "chase these seven claims first" meant hard-coding rules for every kind of situation, too expensive for anyone to write. LLMs made that layer of translation cheap (the pattern selection in Chapter 10 does exactly this job). Stopping at display has had no excuse since.
-
-Second, the decision trail went from virtue to necessity. Traditional systems keep logs for audit, written for the day someone might look. An AI system's trail has one more recipient, and it shows up every day. Each person's accept or override of each suggestion, plus the reason, is the only continuous right-or-wrong signal produced outside eval, and it flows back into rule iteration and golden cases (Chapter 11). An AI system without a trail is pouring out its most expensive training data on the spot.
+What AI changed is the trail. Each person's accept or override of each suggestion, plus the reason, is a right-or-wrong signal produced every day outside eval, and it flows back into rule iteration and golden cases (Chapter 11). An AI system without a trail is pouring that signal out on the spot.
 
 ## Framework One: The Six-Level Action Integration Ladder
 
@@ -61,17 +55,11 @@ Read only the first two columns to place yourself. The last two are for a closer
 | **decision capture** | The decision is kept | Accept / override is recorded along with the reason | The front line's trust, willingness to put a real name on a decision (Chapter 12) |
 | **closed loop** | The loop closes | Someone reviews the trail data on a cadence, and it has actually changed a rule or an eval | Operating cadence, a review mechanism that stays alive long term (Chapter 18 takes it over) |
 
-The queue at Anchor & Helm stands at level five during the pilot. The owner column, the Human Call column, and reason codes have been in Linda Marsh's team's work entry point since day one of the pilot. Level six has been cashed in only once, the review in the second half of this chapter that changed one line of a condition and added golden cases. One catch is not a cadence. Only once the review grows into a fixed mechanism does the queue qualify for level six, and that last cell of the table is handed to the next chapter.
+The queue at Anchor & Helm stands at level five during the pilot. The owner column, the Human Call column, and reason codes have been in Linda Marsh's team's work entry point since day one of the pilot. Level six has been cashed in only once, the review in the second half of this chapter that changed one line of a condition and added golden cases. One catch is not a cadence. The queue stands on level six only once the review grows into a fixed mechanism, and that is the next chapter's business.
 
-Two rules for reading the table. First, most dashboards die at level one, and most "AI assistants" die at level three, with suggestions, no owner, no trail. Second, the higher you go, the less engineering and the more organization. The lower half can be reached by writing code. Every level of the upper half has to ask the organization for something.
+Two rules for reading the table. First, most dashboards die at level one, and most "AI assistants" die at level three, with suggestions, no owner, no trail. Second, the higher you go, the less engineering and the more organization. The lower half can be reached by writing code. Every level of the upper half has to ask the organization for something. This is the book's third ladder, after the outcome ladder (Chapter 1) and the data fitness ladder (Chapter 9). The three do not swap and do not convert.
 
-This makes three ladders in the book. The outcome ladder measures how far a project has gotten (Chapter 1). The data fitness ladder measures whether a data source deserves to drive an action (Chapter 9). The action integration ladder measures how deeply a deliverable is embedded in the workflow. Each measures its own dimension. They do not swap and do not convert.
-
-What the upper half asks of the organization, the internal reader can get, with a shortcut outsiders do not have. Level four stalls on owner negotiation because the person writing code has no authority to claim responsibility on someone else's behalf. You are inside the company, and you can push directly to change the SOP. Write "high-priority claims in the queue are handled by the on-duty team lead the same day" into the claims operations work standard, and level four drops from an organizational negotiation to a document revision, through the existing standards revision process, signed off by the business side's supervisor, not you. Institutional anchoring is the biggest lever in the internal reader's hands (Chapter 21).
-
-On the same stretch of ladder, being internal also adds a scheduling dependency. Level four requires the suggestion to appear in the work entry point he already uses, and inside a company that entry point is often the corporate portal or the core system, and the people who change those are the platform team, not you. You need two things from them, a slot on the portal, and one release window of the core system that carries your module. Both come on the platform team's own iteration schedule, usually counted in quarters, so ask one iteration cycle before your launch date. Do not wait until the pilot is running to remember.
-
-The level six review cadence is actually easier to keep alive long term from the inside. An external deliverer is gone by the exit date, and the review cadence leaves with him. You are still here. You can hang the action on a regular meeting the business side already holds, making it a line on the agenda rather than an extra step someone has to remember. Once it hangs there, the review's owner is whoever chairs that meeting.
+Inside the company you have three places to push on the upper half. Level four stalls on owner negotiation, so get "high-priority claims in the queue are handled by the on-duty team lead the same day" written into the claims operations work standard, signed off by the business side's supervisor, not you (Chapter 21). The work entry point he already uses belongs to the platform team, so ask for the portal slot and the release window one iteration cycle before your launch date. The level six review goes onto a meeting the business side already holds, and whoever chairs it owns the review.
 
 ## Framework Two: Queue Design Patterns
 
@@ -96,6 +84,22 @@ Turn the upper half of the ladder into a table and you have the action queue, th
 - On override, one more field, a reason code, a few enumerated values plus an optional note, chosen in two seconds. Anchor & Helm's version has six. Risk judgment differs, priority judgment differs, information outdated, already handled offline, suggested action not feasible, other. The reason code is the easiest to skip and the one that must not be skipped. It is the entrance to level six.
 
 Once the act layer hands any action to the system (week 29 in Chapter 22), the trail gains an action table. It records which action was called and with what arguments, which authorization released it or who confirmed it, what the result was, and whether it was taken back. The action table is append-only too. Without it, after an incident you can find "the system suggested" and you cannot find "the system did."
+
+## How the Act Layer Moves Up
+
+The act layer will not stay empty forever. What moves it up is not a smarter model. It is whether this step's output can be settled right or wrong on the spot (Chapter 10).
+
+**Move up one action at a time, and be able to move back down.** List the actions, and outside the list the system has no permission. Run in shadow first, recorded and not sent, compared item by item with what people actually did (Chapter 14). Set the tier, execute after a person confirms, execute then notify, execute with only a trail, one tier at a time. Set a daily cap, and anything over it goes back to the human queue. Demonstrate the take-back before release, and an action that cannot be taken back stops at the first tier. In a 2026 talk on deploying AI inside banks, a deployment engineer called the same climb suggest, draft, act with approval, act, and advised starting at the lowest step that creates value and deciding the next on evidence. In this book's terms the first two steps are still the advise layer, and the last two are tiers of the act layer. A talk on enterprise transformation the same year added the other direction, a committee that reads one page of evidence and can promote an agent, hold it, or step it back.
+
+**Tier by what an action can break, not by a blanket rule.** Netflix's enterprise AI platform weighs three classes. A read can be corrected, a reversible write needs a trail and a rollback, and an irreversible or outward-facing action, such as an email already sent, gets the highest bar. On Intuit Credit Karma's internal platform a read-only call executes, a write or sensitive operation waits for a person's approval, and both outcomes go to the audit log.
+
+**Approval is bound to content.** The person approves the exact content that will go out, and if the content changes, the approval is void. An action whose outcome is unknown is not retried automatically. Perpetual gives every external action its own gate, ties the approval to a hash of the exact payload, and rechecks it right before sending.
+
+**A person who approves every action stops reading.** In 2020 Citibank, paying interest on behalf of Revlon, sent about $900 million instead of about $8 million. Three approvers let it through, past an on-screen warning that looked correct to them. John Feminella of Two Sigma used the story in a 2026 talk on review fatigue. An approval answered yes nearly every time should be a rule, and people see only what is flagged as unclear or dangerous. A review also counts only if the reviewer has the source at hand and can check the work. The queue at Anchor & Helm has a person confirm every row. For a pilot with one team of eight that is right, and it is the thing to watch as volume grows. The symptom is high daily actives with overrides near zero (Chapter 21).
+
+**Reach is set by architecture, not by instructions.** A "wait for my approval" written into a prompt does not hold a system back. At Form3 a deterministic controller holds the credentials and does the commits, and the agent only edits files. At Watershed the agent writes code freely, but every edit has to go through one typed interface, after an agent had told users it had made edits it had not.
+
+**At Anchor & Helm.** The chase email stops at draft today. The system writes it, the reviewer sends it, and the red line of no automated outbound messages stands. The two forms of evidence for moving up are in Chapter 8. The week 29 proposal to auto-assign rule-hit claims is reviewed against this section (Chapter 22), and when Grant asks for full automation in week 28, the answer is this same ladder (Chapter 25).
 
 ## At Anchor & Helm: The Big Screen, the Fourteen Steps, and the Decision Trail's First Catch
 
@@ -146,13 +150,15 @@ Five steps absorbed, six transformed, three kept. Everything absorbed is informa
 
 ### Week 13, the Decision Trail's First Catch
 
-At the end of pilot week 3 (Monday of project week 13), with the cost scare just put out (Chapter 16), you review three weeks of decision trail for the first time. Overall override rate, somewhere in the teens. Split by suggestion category, one thorn jumps out. High-priority suggestions triggered by "prior claim linkage" were overridden by Linda's team 78% of the time. Ten times the system said "risky, escalate for review," eight times it was pushed back.
+With three pilot weeks complete (Monday of project week 13), with the cost scare just put out (Chapter 16), you review three weeks of decision trail for the first time. Overall override rate, somewhere in the teens. Split by suggestion category, one thorn jumps out. High-priority suggestions triggered by "prior claim linkage" were overridden by Linda's team 78% of the time. Ten times the system said "risky, escalate for review," eight times it was pushed back.
 
 The reason code distribution saved you half a day. Of the 78%, the great majority picked "risk judgment differs," and the notes kept repeating the same phrase, repair shop filing for the customer. Two hours of tracing back. Annotation guide section 4.2 (Chapter 11) had two layers. A repeated phone number counts as a linkage signal, but a repair shop filing on behalf of customers is an exception scenario, and the same number reporting for different customers is not high risk. In implementation the first layer made it into code, and the exception line was missed. So every repair shop that used its own number to file for customers was treated as a fraud ring.
 
-Why did eval not catch it? Of the fifty golden cases, only one had this shape, and it happened to overlap with other risk signals, so "high priority" counted as correct. Eval was not wrong. The ruler was not bent. This material was never put on it.
+Why did eval not catch it? Of the fifty golden cases, only one had a repeated phone number, the one the annotation meeting fought over (Chapter 11), and its ruled answer was already to trigger human review, so the system's escalation counted as correct. The exception shape, a repair shop filing from its own number, appeared in none of the fifty. Eval was not wrong. The ruler was not bent. This material was never put on it.
 
-> **Override data is the last net for the errors eval cannot catch.**
+> **Override data is the last net for the errors eval cannot catch and people push back on.**
+
+This net has a known hole. Overrides show only where people disagreed, and a wrong suggestion that was accepted as is does not appear in them. A 2026 talk on enterprise transformation put it plainly. A falling override rate does not automatically mean the system got smarter. The review may have gotten shallower, and only independent sampling tells you which. So each week a small random sample of accepted suggestions is re-checked by someone other than the person who accepted them. The lead AI engineer at NatWest described the same mix, a 5% random sample of live conversations by default, plus everything that looks unusual.
 
 The fix is one line of a condition. Claims with the wrong shape go into the golden cases, and "incidents go onto the ruler" becomes a fixed process in Chapter 18. The mechanism deserves the record more than the fix. This error set off no alarm, drew no customer complaint, and showed on no monitoring chart. It was fished out by Linda's team's two-second reason codes. Victor Reyes read the page of analysis and replied with one line, "The trail caught something live for the first time. That week on constraint engineering paid for itself."
 
@@ -164,16 +170,13 @@ The fix is one line of a condition. Claims with the wrong shape go into the gold
 
 The next four are pits you fall into after the queue is up.
 
-**3. Five tools stitched into one workflow.** Look in system A, act in system B, record in spreadsheet C, ask for the reason in group chat D. Each existing system has its own owner and its own cost of change, and "open a new interface" is always cheaper than "embed in the old entry point." The cost shifts from the project to the user, and every system switch drops usage by half. One test. How many systems does completing one suggestion touch? More than two and you are bleeding users.
+**3. Five tools stitched into one workflow.** Look in system A, act in system B, record in spreadsheet C, ask for the reason in group chat D. Each existing system has its own owner and its own cost of change, and "open a new interface" is always cheaper than "embed in the old entry point." The cost shifts from the project to the user, and every added system switch loses more users. One test. How many systems does completing one suggestion touch? More than two and you are bleeding users.
 
 **4. Alert fatigue, everything important equals nothing important.** Escalation rules keep getting added, the manager receives 40 "important alerts" a day, and from week 3 on he swipes them all away. Same structure as the scope creep of Chapter 8. Everyone has the power to add an entry to "important," nobody has the power to remove one. Adding one is free for the proposer, and the recipient pays the whole cost. The fix is a budget. First set how many the recipient is willing to look at per day (the time question of the three), then derive the escalation thresholds backward.
 
 **5. Not recording the override reason, the loop breaks at the last link.** The trail table has accept/override and no why. For the front line, writing the reason is pure expense, and the benefit goes to the system. Without design, the default is nobody writes. A free-text box equals forcing the front line to give up writing. Without reason codes, 78% tells you only that the system is not trusted, not which rule is wrong.
 
 **6. Stopping at level five, a trail nobody reviews.** Reason codes get filled in for months, and the trail table is never opened once. The front line paid the cost as designed, and nobody is at the receiving end. Review needs an owner and a cadence, neither of which writing code can produce, so it is the easiest thing to postpone indefinitely after launch. Anchor & Helm's first catch came from the act of reviewing, not from the trail table's existence. The test. Ask on what date the trail last changed a rule or the golden cases. No date, and the ladder stops at level five.
-
-!!! note "How the Act Layer Moves Up"
-    The act layer will not stay empty forever. What moves it up is not a smarter model. It is whether this step's output can be settled right or wrong on the spot. The denser the checks, the farther the system goes without a human stepping in, the same principle as "put the LLM where its output can be checked" (Chapter 10). A move up does five things, action by action. List the actions, and outside the list the system has no permission. Run in shadow first, recorded and not sent, compared item by item with what people actually did (Chapter 14). Set the tier, execute after a person confirms, execute then notify, execute with only a trail, one tier at a time. Set a daily cap, and anything over it goes back to the human queue. Demonstrate the take-back before release, and an action that cannot be taken back stops at the first tier. The two forms of evidence for moving up are in Chapter 8, and Anchor & Helm's first move up is in Chapter 22.
 
 ## Next Monday
 
@@ -202,5 +205,5 @@ Everything I paste is de-identified. If you see what looks like a real name, ID 
 - **Key judgments**
   - "A system's value is not in what it knows. It is in whose next action it changes."
   - "A dashboard leaves the four organizational things to the viewer to solve on his own, so the viewer chooses not to solve them."
-  - "Override data is the last net for the errors eval cannot catch."
+  - "Override data is the last net for the errors eval cannot catch and people push back on."
   - "Everything absorbed is information hauling. Everything kept is judgment and relationships."

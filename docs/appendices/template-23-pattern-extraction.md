@@ -1,6 +1,7 @@
 # Template 23 · Pattern Extraction Sheet, Asset Register, Library Admission Checklist
 
 > Companion chapter(s): Chapter 23. The three tools are arranged in flywheel order. At the closeout retrospective, use the extraction sheet to turn hero stories into candidate patterns (23.1), register them once they pass review (23.2), and let the review checklist keep the door (23.3).
+> When to use: Use when a second project starts.
 > License: Every template in this book may be modified freely and used in your work, no attribution needed.
 
 ## 23.1 Pattern Extraction Sheet

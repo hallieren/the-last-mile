@@ -1,6 +1,7 @@
 # Template 18 · Metric Tree, AI Incident Runbook, Same-Day Notice
 
 > Companion chapter(s): Chapter 18. The three tools are in launch order. Before launch, build the metric tree and baseline (18.1), write the incident runbook (18.2), and have the same-day notice template ready (18.3). All three must be done before the first incident happens.
+> When to use: Use before the pilot starts. The baseline and the same-day notice cannot be made up afterwards.
 > License: Every template in this book may be modified freely and used in your work, no attribution needed.
 
 ---
@@ -23,7 +24,7 @@ One row per metric. **The owner and "action on deviation" columns may not be lef
 
 | Layer | Metric | Definition and Measurement | Owner | Owner's Reporting Line | Action on Deviation |
 |----|------|-----------|-------|-----------------|----------|
-| North Star | First-touch handling time | From an auto exception claim entering exception status to first handling complete, weekly median, shown on a run chart | You + Kevin Doyle | Dual owner, inside your team + business side | Two consecutive points back above the baseline median → go through the process layer for the cause |
+| North Star | First-touch handling time | From an auto exception claim entering exception status to first handling complete, weekly median, shown on a run chart | You + Kevin Doyle | Dual owner, inside your team + business side | Two consecutive points back above the baseline median → go through the process layer for the cause; two points prompt a look, six on one side is a signal |
 | Process | Queue aging | Count of overdue claims in the queue not moved | Linda Marsh (team lead) | Business side, does not report to you | Over the line → claimed and cleared the same day |
 | Process | Missing-document detection lead time | Time from a claim entering exception status to the missing document being identified and a chase sent, against baseline | Your team's engineer (renamed line by line at handoff) | Inside your team | Lead time shrinks → check the extraction pipeline |
 | Process | Override rate | Split by suggestion category (per-category measurement, no overall average) | You | Inside your team | A sudden change in one category → trace back that category's rule implementation and list version |
@@ -39,7 +40,8 @@ One row per metric. **The owner and "action on deviation" columns may not be lef
 - [ ] **Every metric has an owner and an action on deviation**; the owner is a named person, not a department.
 - [ ] For metrics whose owner does not report to you, the action on deviation is written into their team SOP or weekly meeting agenda, not left hanging on your reminders; an action written into the SOP is their job at review time.
 - [ ] Balancing metrics ≥2, shown on the same page as the outcome metrics; a balancing metric on a separate page is always "next time."
-- [ ] Baseline: ≥8 weeks of data before launch, cleared through the data check claim by claim (whatever does not reconcile is corrected first, Chapter 9).
+- [ ] (Optional) Value line: where the freed hours were assigned, filled in by the business-side owner, or "not decided" if nobody can say; the outcome reported net of running cost per claim and of the review time the system itself takes up; usage treated as a gate, not an outcome.
+- [ ] Baseline: ≥8 weeks of data before launch, corrected in one batch to the reconciled definition, with no claim-by-claim recheck (whatever does not reconcile is corrected first, Chapter 9).
 - [ ] The run chart shows every point, no picking weeks; improvement is claimed only when a special cause signal appears (such as "six points on one side": six consecutive points on the same side of the baseline median, paraphrased from *The Health Care Data Guide*).
 - [ ] The monitoring surface (override alert thresholds, error category distribution, golden cases replay cadence) is maintained in the same table as the metric tree, with definitions citing the eval spec (Template 11).
 
@@ -51,7 +53,7 @@ One row per metric. **The owner and "action on deviation" columns may not be lef
 
 | Level | Definition | Response | Anchor & Helm Example |
 |------|------|------|----------|
-| **P1** | An unsafe-class error enters human view; **being caught by a person does not downgrade it** (what caught it was already the last line of defense) | Draft the same-day notice within two hours; retrospective within 48 hours; incident case into the golden cases within 24 hours | A risk claim suggested as routine |
+| **P1** | An unsafe-class error enters human view; **being caught by a person does not downgrade it** (what caught it was already the last line of defense). This ladder is set for pilot volume and is re-set once at full rollout | Draft the same-day notice within two hours; retrospective within 48 hours; incident case into the golden cases within 24 hours | A risk claim suggested as routine |
 | **P2** | Concern-class errors over threshold or appearing in batches | Retrospective the same week; trace back rules and data sources | Missing-document lists wrong in batches |
 | **P3** | A rising trend in useless-class errors | Folded into the monthly retrospective | Share of empty suggestions rising two weeks running |
 

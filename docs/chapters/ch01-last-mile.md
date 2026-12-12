@@ -13,7 +13,7 @@
 
 In Chapter 0 you built a Field MVP in two hours. Now rewind and watch the you in another universe, the one who took the second road and went straight to a demo. That road is worth walking end to end. It is what is happening in companies everywhere right now, and every step feels right.
 
-**Weeks 1 to 6.** You and two engineers build a claims knowledge chatbot. RAG (retrieval-augmented generation, the model looks things up before answering) is wired to the claims manual and the policy library. Clean interface, fluent answers. On demo day the room is full. Grant Whitmore asks it for "the deductible clause for storm damage to a vehicle," and it answers fast and right. Applause. Grant says, "Better than I expected. What is next?"
+**Weeks 1 to 6.** You and two engineers build a claims knowledge chatbot. The first version runs in an afternoon. The rest of the time goes to wiring RAG (retrieval-augmented generation, the model looks things up before answering) to the claims manual and the policy library, polishing the interface, and waiting for a demo day the executives can all make. Clean interface, fluent answers. On demo day the room is full. Grant Whitmore asks it for "the deductible clause for storm damage to a vehicle," and it answers fast and right. Applause. Grant says, "Better than I expected. What is next?"
 
 This is the project's peak. It will never be better than this moment.
 
@@ -41,15 +41,9 @@ The five gaps share one property. At the demo stage, all are invisible. A demo i
 
 ## Prior Art: This Pit Had a Name Fifty Years Ago
 
-Consulting calls this **"the report that dies on the shelf."** Peter Block's diagnosis in *Flawless Consulting* still holds word for word. The client receives the deliverable politely and never uses it. The root cause is that the client never truly committed, nobody inside owns the change, and no deliverable quality can save it.
+This pit is not unique to AI. Consulting calls it **"the report that dies on the shelf."** Peter Block's diagnosis in *Flawless Consulting* is that the other side never truly committed and nobody inside owns the change, so no deliverable quality can save it. Kotter makes the same point in *Leading Change*. Change mostly fails because people underestimate how hard it is to get others to work differently.
 
-Consulting developed three remedies. Contracting (the entry conversation that sets terms of engagement), turning the client into a co-builder, and designing implementation (getting it to land) as its own stage. These three are the skeleton of Chapters 4 to 7 and 19 to 22.
-
-Enterprise software calls it **shelfware**, software bought and never used. The SaaS era built a whole profession (Customer Success) just for adoption. Selling the software is only the start. Getting it used is what counts.
-
-In change management, Kotter makes one point over and over in *Leading Change*. Change mostly fails because people underestimate how hard it is to get others to work differently, far less often because the strategy was wrong. Putting an AI system live is, at bottom, asking a group of people to work differently. That has always been the hardest part. You need not memorize these remedies now. Just know that this pit is not unique to AI.
-
-What did the AI era change? The cost of a demo collapsed, and that set off demo inflation. A respectable enterprise software demo used to take months, so the demo itself was a filter. A team that could build one had real engineering capability. Today a stunning AI demo takes an afternoon. The demo has lost its signal value, and the organization's decision process has not caught up. It still treats "the demo was stunning" as evidence of "worth investing in." So the number of projects entering the last mile has exploded, and the last mile itself is not an inch shorter. That is the structural reason enterprise AI projects die en masse in pilot (real users, real use, inside a controlled scope). McKinsey's 2026 global survey shows one side of it. Eight in ten respondents say AI improved their individual productivity, and fewer than four in ten report a positive effect on the company's EBIT (see [Sources](../appendices/sources.md)).
+What the AI era changed is the cost of a demo, and that set off demo inflation. A stunning AI demo now takes an afternoon, so the demo has lost its signal value, while the organization's decision process still treats "the demo was stunning" as evidence of "worth investing in." More projects enter the last mile, and the last mile itself is not an inch shorter. McKinsey's 2026 global survey shows one side of it. Eight in ten respondents say AI improved their individual productivity, and fewer than four in ten report a positive effect on the company's EBIT (see [Sources](../appendices/sources.md)).
 
 Someone has to stake a professional identity on the last mile. The product engineer's achievement is "shipped." The salesperson's is "signed." The deliverer's achievement settles only one way. Vendors call this person the FDE (forward deployed engineer, the delivery engineer sent on site). Inside a company the person may be called an AI engineer, a digital specialist, or nothing in particular, just whoever got told "you go make it land." This book is written for the latter. Where the method comes from is Chapter 2.
 

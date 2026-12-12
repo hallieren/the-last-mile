@@ -1,6 +1,7 @@
 # Template 4 · Deployment Charter and Pre-mortem Memo
 
 > Companion chapter(s): Chapter 4 (the pre-mortem sections, Chapter 1). The fillable one-page charter with its seven elements, the 60-minute contracting meeting agenda, and the pre-mortem memo, ready to copy and modify.
+> When to use: Main chain. Use on every project.
 > License: Every template in this book may be modified freely and used in your work, no attribution needed.
 
 ---
@@ -18,9 +19,9 @@ Version: v[ ]  Date: [ ]  Drafted by: [ ]  Signed by: [business-side decision-ma
 
 | Item | Content |
 |---|---|
-| Metric definition | [the business outcome metric, precise down to how it is measured, e.g., first-touch handling time for auto exceptions (defined as calendar days from claim report to first handling completed)] |
+| Metric definition | [the business outcome metric, precise down to how it is measured, e.g., first-touch handling time for auto exceptions (defined as the time from a claim entering exception status to first handling complete)] |
 | Baseline | [current value plus data source; if the baseline data is still unverified, write "as set by discovery's reconciliation"] |
-| Target change | [e.g., -30%; state how this number was derived (cite the Field MVP / the data breakdown analysis)] |
+| Target change | [e.g., -30%; state how this number was derived (cite the Field MVP / the data breakdown analysis); if the sample is small, say it is a starting value, e.g., "30% is a starting value from ten cases, rechecked against the eight-week baseline"] |
 | Settlement point | [when it gets measured, over what window, and who produces the number] |
 
 **Self-Check**:

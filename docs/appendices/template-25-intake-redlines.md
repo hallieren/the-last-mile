@@ -1,6 +1,7 @@
 # Template 25 · Intake Rubric, Red Line List, Saying No Scripts, Kill Register
 
 > Companion chapter(s): Chapter 25. The four tools are in order of use. A candidate project clears the red lines first (25.2, any one vetoes), then gets scored (25.1). When the ruling is no, use the conversation script (25.3). Once it is said, it lands in the register (25.4) for a retrospective a year later.
+> When to use: Use when requests arrive faster than your team can take them.
 > License: Every template in this book may be modified freely and used in your work, no attribution needed.
 
 ## 25.1 Organization-Level Intake Rubric (Five-Dimension Scoring Table)
@@ -87,7 +88,7 @@
 
 | Project | Proposer | Kill Reason | Revival Condition (events, not dates) | Retrospective Conclusion a Year Later |
 |------|--------|-----------|---------------------------|----------------|
-| Full automation (loss assessment and payout approval) | Grant Whitmore | Red lines 1 and 3 triggered; data readiness 2 | Estimate assist override rate <10% and the regulator's line clear, re-argued layer by layer | (to fill) |
+| Full automation (loss assessment and payout approval) | Grant Whitmore | Red lines 1 and 3 triggered; data readiness 2 | Estimate assist override rate <10%, a re-checked sample of accepted suggestions agreeing at the level the risk owner sets, and the regulator's line clear, re-argued layer by layer, one action at a time | (to fill) |
 | Service chatbot | The board (forwarded by Grant Whitmore) | Eliminated in Chapter 7, Data 1 / Risk 1 | Re-measure the call mix after exception handling is cured; the standard-answer library gets built | (to fill) |
 
 **Retrospective discipline** (once a year, two questions per row):

@@ -1,6 +1,7 @@
 # Template 6 · Field Archaeology Kit
 
 > Companion chapter(s): Chapter 6. The three tools are in order of use. Use the half-day guide to book and complete one shadowing session, keep the friction log throughout, and switch on the three-layer probing script when you hear "I can tell at a glance."
+> When to use: Use whenever the work is done by people at desks today, which is most projects. The half day of shadowing matters more than the forms.
 > License: Every template in this book may be modified freely and used in your work, no attribution needed.
 
 ---
